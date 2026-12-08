@@ -1,0 +1,41 @@
+{
+  "episode_slug": "roman-concrete",
+  "host": {
+    "hostMode": "costumed",
+    "costumeSkin": "lab_coat"
+  },
+  "supporting_cast": [
+    {
+      "id": "mit_researcher",
+      "name": "Dr. Elena Vance (MIT)",
+      "build": "tall_lanky",
+      "coatColor": "#F4F1EA",
+      "accentColor": "#2C6B74",
+      "skinColor": "#F6E2CC",
+      "traits": ["spectacles", "clipboard"],
+      "voice_profile": {
+        "species": "human",
+        "gender": "female",
+        "age": "adult",
+        "accent": "neutral_us",
+        "archetype": "scientist"
+      }
+    },
+    {
+      "id": "roman_builder",
+      "name": "Master Roman Builder",
+      "build": "stout",
+      "coatColor": "#8C4A32",
+      "accentColor": "#D49B2A",
+      "skinColor": "#E8C7A5",
+      "traits": ["trowel", "tunic"],
+      "voice_profile": {
+        "species": "human",
+        "gender": "male",
+        "age": "elderly",
+        "accent": "italian",
+        "archetype": "storyteller"
+      }
+    }
+  ]
+}

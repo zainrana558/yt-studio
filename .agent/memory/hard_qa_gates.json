@@ -1,0 +1,15 @@
+{
+  "updated_at": "2026-12-08T10:46:45Z",
+  "promote_threshold": 3,
+  "episodes_analyzed": 4,
+  "all_flaw_counts": {
+    "asr_caption_typos_and_overlap": 2,
+    "broken_loop_and_audio_headroom": 2,
+    "llm_svg_art_ceiling_hardcoding": 2,
+    "rigid_puppet_jazz_hands": 2,
+    "static_stage_teleporting": 2,
+    "host_overlay_limb_clipping": 1,
+    "timer_eyelids_fake_lipsync": 1
+  },
+  "promoted_hard_gates": []
+}

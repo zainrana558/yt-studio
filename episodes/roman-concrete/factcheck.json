@@ -1,0 +1,18 @@
+{
+  "episode_slug": "roman-concrete",
+  "verified_date": "2026-12-08",
+  "sources": [
+    "Seymour et al., Science Advances (January 2023): Hot mixing: Mechanistic insights into the durability of ancient Roman concrete (MIT / Admir Masic lab)",
+    "Jackson et al., American Mineralogist (2017): Phillipsite and Al-tobermorite mineral cements produced through low-temperature water-rock reactions in Roman marine concrete"
+  ],
+  "facts": [
+    "The Pantheon's 43.3-meter dome remains the world's largest unreinforced concrete dome after nearly 2,000 years.",
+    "Modern steel-reinforced Portland cement piers often corrode and crumble in seawater within 50 years.",
+    "Ancient Roman marine concrete combined volcanic ash from Pozzuoli (pozzolana) with quicklime.",
+    "For decades, scientists assumed tiny millimeter-scale white lime clasts in Roman concrete were just sloppy mixing.",
+    "In 2023, MIT researchers led by Admir Masic discovered the Romans used hot mixing with reactive quicklime at high temperatures.",
+    "When rainwater or seawater enters a microscopic crack, it dissolves the reactive calcium-rich lime clasts.",
+    "The calcium solution recrystallizes as calcium carbonate and mineral bonds, sealing cracks within weeks.",
+    "In coastal harbors, seawater reacts with volcanic ash to grow interlocking Al-tobermorite and phillipsite crystals that strengthen the concrete over centuries."
+  ]
+}

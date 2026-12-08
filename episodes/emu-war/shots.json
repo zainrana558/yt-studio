@@ -1,0 +1,927 @@
+{
+  "schema_version": "2.0",
+  "episode_slug": "emu-war",
+  "title": "The Great Emu War",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "duration_sec": 62.116,
+  "audio": {
+    "vo": "episodes/emu-war/build/mix.wav",
+    "music": null
+  },
+  "hook_card": {
+    "line1": "Australia sent an army",
+    "line2": "to fight birds.",
+    "emoji": "\ud83e\udd14",
+    "duration_sec": 2.5
+  },
+  "end_card": {
+    "verb": "COMMENT",
+    "keyword": "EMU",
+    "subtext": "for the next story",
+    "duration_sec": 3.2
+  },
+  "shots": [
+    {
+      "id": "shot_01",
+      "start": 0.0,
+      "end": 1.3,
+      "kit": "wheat_farm",
+      "plate": "plates_diorama_v2/d01_aerial_farm/plate.mp4",
+      "anchors_file": "plates_diorama_v2/d01_aerial_farm/anchors.json",
+      "fg_matte": null,
+      "camera_preset": "aerial_tilt",
+      "lens_mm": 24,
+      "lighting_preset": "golden_hour",
+      "flash_cut_in": false,
+      "prop_gag": "GIANT EMU FOOTPRINT",
+      "label": null,
+      "sfx": "low_brass_stinger",
+      "scene_action": "none",
+      "anchors": [],
+      "caption_chunks": [
+        {
+          "text": "In 1932,",
+          "start": 0.02,
+          "end": 1.6,
+          "emphasis": false
+        }
+      ],
+      "fg_overlay": null
+    },
+    {
+      "id": "shot_02",
+      "start": 1.3,
+      "end": 5.741,
+      "kit": "wheat_farm",
+      "plate": "plates_diorama_v2/d02_meredith_hero/plate.mp4",
+      "anchors_file": "plates_diorama_v2/d02_meredith_hero/anchors.json",
+      "fg_matte": null,
+      "camera_preset": "face_push",
+      "lens_mm": 85,
+      "lighting_preset": "golden_hour",
+      "flash_cut_in": false,
+      "prop_gag": null,
+      "label": null,
+      "sfx": "trombone_wah",
+      "scene_action": "none",
+      "anchors": [],
+      "caption_chunks": [
+        {
+          "text": "Australia sent soldiers",
+          "start": 1.6,
+          "end": 3.6,
+          "emphasis": false
+        },
+        {
+          "text": "to fight birds,",
+          "start": 3.6,
+          "end": 4.82,
+          "emphasis": false
+        },
+        {
+          "text": "and lost 20,000",
+          "start": 4.82,
+          "end": 6.99,
+          "emphasis": true
+        }
+      ],
+      "fg_overlay": null
+    },
+    {
+      "id": "shot_03",
+      "start": 5.741,
+      "end": 7.388,
+      "kit": "wheat_farm",
+      "plate": "plates_diorama_v2/d03_wheat_stampede/plate.mp4",
+      "anchors_file": "plates_diorama_v2/d03_wheat_stampede/anchors.json",
+      "fg_matte": null,
+      "camera_preset": "dolly_out",
+      "lens_mm": 24,
+      "lighting_preset": "overcast",
+      "flash_cut_in": false,
+      "prop_gag": null,
+      "label": null,
+      "sfx": "emu_boom_stomps",
+      "scene_action": "none",
+      "anchors": [],
+      "caption_chunks": [
+        {
+          "text": "emus were wrecking",
+          "start": 6.99,
+          "end": 7.84,
+          "emphasis": false
+        }
+      ],
+      "fg_overlay": null
+    },
+    {
+      "id": "shot_04",
+      "start": 7.388,
+      "end": 10.219,
+      "kit": "wheat_farm",
+      "plate": "plates_diorama_v2/d04_farmer_hat/plate.mp4",
+      "anchors_file": "plates_diorama_v2/d04_farmer_hat/anchors.json",
+      "fg_matte": null,
+      "camera_preset": "orbit",
+      "lens_mm": 35,
+      "lighting_preset": "golden_hour",
+      "flash_cut_in": false,
+      "prop_gag": "STEALS HAT",
+      "label": "WESTERN AUSTRALIA, 1932",
+      "sfx": "sad_harmonica",
+      "scene_action": "none",
+      "anchors": [],
+      "caption_chunks": [
+        {
+          "text": "wheat farms in",
+          "start": 7.84,
+          "end": 8.95,
+          "emphasis": false
+        },
+        {
+          "text": "Western Australia.",
+          "start": 8.95,
+          "end": 10.22,
+          "emphasis": false
+        }
+      ],
+      "fg_overlay": null
+    },
+    {
+      "id": "shot_05",
+      "start": 10.219,
+      "end": 13.373,
+      "kit": "farm_lane",
+      "plate": "plates_diorama_v2/d05_vets_guns/plate.mp4",
+      "anchors_file": "plates_diorama_v2/d05_vets_guns/anchors.json",
+      "fg_matte": null,
+      "camera_preset": "corridor_dolly",
+      "lens_mm": 35,
+      "lighting_preset": "overcast",
+      "flash_cut_in": false,
+      "prop_gag": "GUNS, PLS",
+      "label": null,
+      "sfx": "marimba_march_in",
+      "scene_action": "none",
+      "anchors": [],
+      "caption_chunks": [
+        {
+          "text": "The farmers were",
+          "start": 10.22,
+          "end": 11.03,
+          "emphasis": false
+        },
+        {
+          "text": "veterans.",
+          "start": 11.03,
+          "end": 11.7,
+          "emphasis": false
+        },
+        {
+          "text": "They asked for",
+          "start": 11.7,
+          "end": 12.46,
+          "emphasis": false
+        },
+        {
+          "text": "machine guns.",
+          "start": 12.46,
+          "end": 13.38,
+          "emphasis": false
+        }
+      ],
+      "fg_overlay": null
+    },
+    {
+      "id": "shot_06",
+      "start": 13.373,
+      "end": 14.949,
+      "kit": "minister_office",
+      "plate": "plates_diorama_v2/d06_minister_desk/plate.mp4",
+      "anchors_file": "plates_diorama_v2/d06_minister_desk/anchors.json",
+      "fg_matte": null,
+      "camera_preset": "dolly_in",
+      "lens_mm": 50,
+      "lighting_preset": "lantern_night",
+      "flash_cut_in": false,
+      "prop_gag": "STAMP: YES!",
+      "label": null,
+      "sfx": "stamp_thunk",
+      "scene_action": "pearce_stamp_yes",
+      "anchors": [],
+      "caption_chunks": [
+        {
+          "text": "The government said",
+          "start": 13.38,
+          "end": 14.52,
+          "emphasis": false
+        },
+        {
+          "text": "yes.",
+          "start": 14.52,
+          "end": 14.94,
+          "emphasis": true
+        },
+        {
+          "text": "Three soldiers,",
+          "start": 14.94,
+          "end": 15.85,
+          "emphasis": false
+        }
+      ],
+      "fg_overlay": null
+    },
+    {
+      "id": "shot_07",
+      "start": 14.949,
+      "end": 18.321,
+      "kit": "army_camp_dam",
+      "plate": "plates_diorama_v2/d07_army_camp/plate.mp4",
+      "anchors_file": "plates_diorama_v2/d07_army_camp/anchors.json",
+      "fg_matte": null,
+      "camera_preset": "crane_up",
+      "lens_mm": 35,
+      "lighting_preset": "night_moon",
+      "flash_cut_in": false,
+      "prop_gag": "CRATE: 10,000",
+      "label": null,
+      "sfx": "three_pops",
+      "scene_action": "none",
+      "anchors": [],
+      "caption_chunks": [
+        {
+          "text": "two Lewis guns,",
+          "start": 15.85,
+          "end": 16.68,
+          "emphasis": false
+        },
+        {
+          "text": "10,000 bullets.",
+          "start": 16.68,
+          "end": 18.34,
+          "emphasis": false
+        }
+      ],
+      "fg_overlay": null
+    },
+    {
+      "id": "shot_08",
+      "start": 18.321,
+      "end": 21.127,
+      "kit": "army_camp_dam",
+      "plate": "plates_diorama_v2/d02_meredith_hero/plate.mp4",
+      "anchors_file": "plates_diorama_v2/d02_meredith_hero/anchors.json",
+      "fg_matte": null,
+      "camera_preset": "face_push",
+      "lens_mm": 85,
+      "lighting_preset": "golden_hour",
+      "flash_cut_in": false,
+      "prop_gag": "1. SHOOT EMUS / 2. ???",
+      "label": null,
+      "sfx": "tiny_bugle",
+      "scene_action": "none",
+      "anchors": [],
+      "caption_chunks": [
+        {
+          "text": "The leader Major",
+          "start": 18.34,
+          "end": 19.2,
+          "emphasis": false
+        },
+        {
+          "text": "Meredith,",
+          "start": 19.2,
+          "end": 19.82,
+          "emphasis": false
+        },
+        {
+          "text": "his plan simple.",
+          "start": 19.82,
+          "end": 21.14,
+          "emphasis": true
+        }
+      ],
+      "fg_overlay": null
+    },
+    {
+      "id": "shot_09",
+      "start": 21.127,
+      "end": 23.482,
+      "kit": "army_camp_dam",
+      "plate": "plates_diorama_v2/d08_nov4_dam/plate.mp4",
+      "anchors_file": "plates_diorama_v2/d08_nov4_dam/anchors.json",
+      "fg_matte": null,
+      "camera_preset": "aerial_tilt",
+      "lens_mm": 24,
+      "lighting_preset": "golden_hour",
+      "flash_cut_in": false,
+      "prop_gag": null,
+      "label": "NOV 4, 1932",
+      "sfx": "dust_whoosh",
+      "scene_action": "none",
+      "anchors": [],
+      "caption_chunks": [
+        {
+          "text": "November 4th,",
+          "start": 21.14,
+          "end": 22.26,
+          "emphasis": false
+        },
+        {
+          "text": "1000 emus,",
+          "start": 22.26,
+          "end": 23.5,
+          "emphasis": false
+        }
+      ],
+      "fg_overlay": null
+    },
+    {
+      "id": "shot_10",
+      "start": 23.482,
+      "end": 25.19,
+      "kit": "army_camp_dam",
+      "plate": "plates_diorama_v2/d09_ambush_corridor/plate.mp4",
+      "anchors_file": "plates_diorama_v2/d09_ambush_corridor/anchors.json",
+      "fg_matte": null,
+      "camera_preset": "corridor_dolly",
+      "lens_mm": 24,
+      "lighting_preset": "lantern_night",
+      "flash_cut_in": false,
+      "prop_gag": null,
+      "label": null,
+      "sfx": "soft_march_drums",
+      "scene_action": "none",
+      "anchors": [],
+      "caption_chunks": [
+        {
+          "text": "walk straight toward",
+          "start": 23.5,
+          "end": 24.54,
+          "emphasis": false
+        },
+        {
+          "text": "the ambush,",
+          "start": 24.54,
+          "end": 25.2,
+          "emphasis": false
+        }
+      ],
+      "fg_overlay": null
+    },
+    {
+      "id": "shot_11",
+      "start": 25.19,
+      "end": 26.519,
+      "kit": "army_camp_dam",
+      "plate": "plates_diorama_v2/d04_farmer_hat/plate.mp4",
+      "anchors_file": "plates_diorama_v2/d04_farmer_hat/anchors.json",
+      "fg_matte": null,
+      "camera_preset": "orbit",
+      "lens_mm": 35,
+      "lighting_preset": "golden_hour",
+      "flash_cut_in": false,
+      "prop_gag": "12",
+      "label": null,
+      "sfx": "bonk",
+      "scene_action": "none",
+      "anchors": [],
+      "caption_chunks": [
+        {
+          "text": "12 birds fall.",
+          "start": 25.2,
+          "end": 26.54,
+          "emphasis": false
+        }
+      ],
+      "fg_overlay": null
+    },
+    {
+      "id": "shot_12",
+      "start": 26.519,
+      "end": 28.01,
+      "kit": "army_camp_dam",
+      "plate": "plates_diorama_v2/d10_gun_jam/plate.mp4",
+      "anchors_file": "plates_diorama_v2/d10_gun_jam/anchors.json",
+      "fg_matte": null,
+      "camera_preset": "handheld",
+      "lens_mm": 50,
+      "lighting_preset": "lantern_night",
+      "flash_cut_in": false,
+      "prop_gag": "CLICK! JAM!",
+      "label": null,
+      "sfx": "click_scratch",
+      "scene_action": "none",
+      "anchors": [],
+      "caption_chunks": [
+        {
+          "text": "Then the gun",
+          "start": 26.56,
+          "end": 27.34,
+          "emphasis": false
+        },
+        {
+          "text": "jams,",
+          "start": 27.34,
+          "end": 27.91,
+          "emphasis": false
+        },
+        {
+          "text": "the rest scatter",
+          "start": 27.91,
+          "end": 28.97,
+          "emphasis": false
+        }
+      ],
+      "fg_overlay": null
+    },
+    {
+      "id": "shot_13",
+      "start": 28.01,
+      "end": 30.094,
+      "kit": "wheat_farm",
+      "plate": "plates_diorama_v2/d11_emu_scatter/plate.mp4",
+      "anchors_file": "plates_diorama_v2/d11_emu_scatter/anchors.json",
+      "fg_matte": null,
+      "camera_preset": "top_down",
+      "lens_mm": 24,
+      "lighting_preset": "overcast",
+      "flash_cut_in": false,
+      "prop_gag": null,
+      "label": null,
+      "sfx": "whoosh",
+      "scene_action": "none",
+      "anchors": [],
+      "caption_chunks": [
+        {
+          "text": "into small groups",
+          "start": 28.97,
+          "end": 30.14,
+          "emphasis": false
+        }
+      ],
+      "fg_overlay": null
+    },
+    {
+      "id": "shot_14",
+      "start": 30.094,
+      "end": 31.271,
+      "kit": "wheat_farm",
+      "plate": "plates_diorama_v2/d03_wheat_stampede/plate.mp4",
+      "anchors_file": "plates_diorama_v2/d03_wheat_stampede/anchors.json",
+      "fg_matte": null,
+      "camera_preset": "tracking",
+      "lens_mm": 35,
+      "lighting_preset": "golden_hour",
+      "flash_cut_in": false,
+      "prop_gag": null,
+      "label": null,
+      "sfx": "fast_footsteps",
+      "scene_action": "none",
+      "anchors": [],
+      "caption_chunks": [
+        {
+          "text": "and sprint away,",
+          "start": 30.14,
+          "end": 31.51,
+          "emphasis": false
+        }
+      ],
+      "fg_overlay": null
+    },
+    {
+      "id": "shot_15",
+      "start": 31.271,
+      "end": 33.235,
+      "kit": "truck_track",
+      "plate": "plates_diorama_v2/d12_truck_planb/plate.mp4",
+      "anchors_file": "plates_diorama_v2/d12_truck_planb/anchors.json",
+      "fg_matte": null,
+      "camera_preset": "crane_down",
+      "lens_mm": 35,
+      "lighting_preset": "golden_hour",
+      "flash_cut_in": false,
+      "prop_gag": "PLAN B",
+      "label": null,
+      "sfx": "engine_sputter",
+      "scene_action": "none",
+      "anchors": [],
+      "caption_chunks": [
+        {
+          "text": "plan B,",
+          "start": 31.51,
+          "end": 32.16,
+          "emphasis": false
+        },
+        {
+          "text": "a gun on",
+          "start": 32.16,
+          "end": 32.66,
+          "emphasis": false
+        },
+        {
+          "text": "a truck.",
+          "start": 32.66,
+          "end": 33.26,
+          "emphasis": false
+        }
+      ],
+      "fg_overlay": null
+    },
+    {
+      "id": "shot_16",
+      "start": 33.235,
+      "end": 35.976,
+      "kit": "truck_track",
+      "plate": "plates_diorama_v2/d11_emu_scatter/plate.mp4",
+      "anchors_file": "plates_diorama_v2/d11_emu_scatter/anchors.json",
+      "fg_matte": null,
+      "camera_preset": "handheld",
+      "lens_mm": 24,
+      "lighting_preset": "overcast",
+      "flash_cut_in": false,
+      "prop_gag": "BOING!",
+      "label": null,
+      "sfx": "rattle_boing",
+      "scene_action": "none",
+      "anchors": [],
+      "caption_chunks": [
+        {
+          "text": "But the ride",
+          "start": 33.26,
+          "end": 34.02,
+          "emphasis": false
+        },
+        {
+          "text": "is so bumpy,",
+          "start": 34.02,
+          "end": 34.86,
+          "emphasis": false
+        },
+        {
+          "text": "nobody can aim.",
+          "start": 34.86,
+          "end": 36.02,
+          "emphasis": false
+        }
+      ],
+      "fg_overlay": null
+    },
+    {
+      "id": "shot_17",
+      "start": 35.976,
+      "end": 38.346,
+      "kit": "army_camp_dam",
+      "plate": "plates_diorama_v2/d07_army_camp/plate.mp4",
+      "anchors_file": "plates_diorama_v2/d07_army_camp/anchors.json",
+      "fg_matte": null,
+      "camera_preset": "dolly_in",
+      "lens_mm": 35,
+      "lighting_preset": "night_moon",
+      "flash_cut_in": false,
+      "prop_gag": "6 DAYS",
+      "label": null,
+      "sfx": "page_flips",
+      "scene_action": "none",
+      "anchors": [],
+      "caption_chunks": [
+        {
+          "text": "Six days,",
+          "start": 36.02,
+          "end": 36.71,
+          "emphasis": false
+        },
+        {
+          "text": "2,500 bullets,",
+          "start": 36.71,
+          "end": 38.38,
+          "emphasis": false
+        }
+      ],
+      "fg_overlay": null
+    },
+    {
+      "id": "shot_18",
+      "start": 38.346,
+      "end": 41.268,
+      "kit": "army_camp_dam",
+      "plate": "plates_diorama_v2/d13_scoreboard_camp/plate.mp4",
+      "anchors_file": "plates_diorama_v2/d13_scoreboard_camp/anchors.json",
+      "fg_matte": null,
+      "camera_preset": "crane_up",
+      "lens_mm": 35,
+      "lighting_preset": "night_moon",
+      "flash_cut_in": false,
+      "prop_gag": "BULLETS 2,500 | EMUS 50-200?",
+      "label": "Figures vary by source.",
+      "sfx": "sad_trombone_short",
+      "scene_action": "scoreboard_insert",
+      "anchors": [],
+      "caption_chunks": [
+        {
+          "text": "somewhere between 50",
+          "start": 38.38,
+          "end": 39.89,
+          "emphasis": false
+        },
+        {
+          "text": "and 200 birds.",
+          "start": 39.89,
+          "end": 41.3,
+          "emphasis": false
+        }
+      ],
+      "fg_overlay": null
+    },
+    {
+      "id": "shot_19",
+      "start": 41.268,
+      "end": 43.018,
+      "kit": "army_camp_dam",
+      "plate": "plates_diorama_v2/d14_newspaper_mock/plate.mp4",
+      "anchors_file": "plates_diorama_v2/d14_newspaper_mock/anchors.json",
+      "fg_matte": null,
+      "camera_preset": "face_push",
+      "lens_mm": 50,
+      "lighting_preset": "overcast",
+      "flash_cut_in": false,
+      "prop_gag": "ARMY vs EMUS: ROUND 1",
+      "label": null,
+      "sfx": "paper_whoosh",
+      "scene_action": "newspaper_insert",
+      "anchors": [],
+      "caption_chunks": [
+        {
+          "text": "The newspapers mocked",
+          "start": 41.3,
+          "end": 42.67,
+          "emphasis": true
+        },
+        {
+          "text": "them.",
+          "start": 42.67,
+          "end": 43.06,
+          "emphasis": false
+        }
+      ],
+      "fg_overlay": null
+    },
+    {
+      "id": "shot_20",
+      "start": 43.018,
+      "end": 44.361,
+      "kit": "truck_track",
+      "plate": "plates_diorama_v2/d15_army_retreat/plate.mp4",
+      "anchors_file": "plates_diorama_v2/d15_army_retreat/anchors.json",
+      "fg_matte": null,
+      "camera_preset": "tracking",
+      "lens_mm": 35,
+      "lighting_preset": "golden_hour",
+      "flash_cut_in": false,
+      "prop_gag": null,
+      "label": null,
+      "sfx": "sad_harmonica",
+      "scene_action": "none",
+      "anchors": [],
+      "caption_chunks": [
+        {
+          "text": "The army pulled",
+          "start": 43.06,
+          "end": 44.0,
+          "emphasis": false
+        },
+        {
+          "text": "out,",
+          "start": 44.0,
+          "end": 44.43,
+          "emphasis": false
+        }
+      ],
+      "fg_overlay": null
+    },
+    {
+      "id": "shot_21",
+      "start": 44.361,
+      "end": 46.041,
+      "kit": "wheat_farm",
+      "plate": "plates_diorama_v2/d04_farmer_hat/plate.mp4",
+      "anchors_file": "plates_diorama_v2/d04_farmer_hat/anchors.json",
+      "fg_matte": null,
+      "camera_preset": "dolly_in",
+      "lens_mm": 50,
+      "lighting_preset": "golden_hour",
+      "flash_cut_in": false,
+      "prop_gag": null,
+      "label": null,
+      "sfx": "crunch",
+      "scene_action": "none",
+      "anchors": [],
+      "caption_chunks": [
+        {
+          "text": "the emus kept",
+          "start": 44.43,
+          "end": 45.49,
+          "emphasis": false
+        },
+        {
+          "text": "eating.",
+          "start": 45.49,
+          "end": 46.06,
+          "emphasis": true
+        }
+      ],
+      "fg_overlay": null
+    },
+    {
+      "id": "shot_22",
+      "start": 46.041,
+      "end": 47.864,
+      "kit": "farm_lane",
+      "plate": "plates_diorama_v2/d05_vets_guns/plate.mp4",
+      "anchors_file": "plates_diorama_v2/d05_vets_guns/anchors.json",
+      "fg_matte": null,
+      "camera_preset": "corridor_dolly",
+      "lens_mm": 35,
+      "lighting_preset": "overcast",
+      "flash_cut_in": false,
+      "prop_gag": null,
+      "label": null,
+      "sfx": "engine",
+      "scene_action": "none",
+      "anchors": [],
+      "caption_chunks": [
+        {
+          "text": "So the soldiers",
+          "start": 46.06,
+          "end": 47.05,
+          "emphasis": false
+        },
+        {
+          "text": "returned.",
+          "start": 47.05,
+          "end": 47.9,
+          "emphasis": false
+        }
+      ],
+      "fg_overlay": null
+    },
+    {
+      "id": "shot_23",
+      "start": 47.864,
+      "end": 52.856,
+      "kit": "army_camp_dam",
+      "plate": "plates_diorama_v2/d13_scoreboard_camp/plate.mp4",
+      "anchors_file": "plates_diorama_v2/d13_scoreboard_camp/anchors.json",
+      "fg_matte": null,
+      "camera_preset": "face_push",
+      "lens_mm": 85,
+      "lighting_preset": "night_moon",
+      "flash_cut_in": false,
+      "prop_gag": "986 / 9,860",
+      "label": null,
+      "sfx": "number_pops",
+      "scene_action": "report_numbers_pop",
+      "anchors": [],
+      "caption_chunks": [
+        {
+          "text": "Final report,",
+          "start": 47.9,
+          "end": 49.27,
+          "emphasis": false
+        },
+        {
+          "text": "986 birds,",
+          "start": 49.27,
+          "end": 50.83,
+          "emphasis": true
+        },
+        {
+          "text": "9,860 bullets.",
+          "start": 50.83,
+          "end": 52.9,
+          "emphasis": true
+        }
+      ],
+      "fg_overlay": null
+    },
+    {
+      "id": "shot_24",
+      "start": 52.856,
+      "end": 54.815,
+      "kit": "army_camp_dam",
+      "plate": "plates_diorama_v2/d10_gun_jam/plate.mp4",
+      "anchors_file": "plates_diorama_v2/d10_gun_jam/anchors.json",
+      "fg_matte": null,
+      "camera_preset": "orbit",
+      "lens_mm": 50,
+      "lighting_preset": "lantern_night",
+      "flash_cut_in": false,
+      "prop_gag": "CALC: 10",
+      "label": null,
+      "sfx": "ding",
+      "scene_action": "calculator_10",
+      "anchors": [],
+      "caption_chunks": [
+        {
+          "text": "Exactly 10 per",
+          "start": 52.9,
+          "end": 54.27,
+          "emphasis": false
+        },
+        {
+          "text": "bird.",
+          "start": 54.27,
+          "end": 54.86,
+          "emphasis": false
+        }
+      ],
+      "fg_overlay": null
+    },
+    {
+      "id": "shot_25",
+      "start": 54.815,
+      "end": 58.013,
+      "kit": "wheat_farm",
+      "plate": "plates_diorama_v2/d15_army_retreat/plate.mp4",
+      "anchors_file": "plates_diorama_v2/d15_army_retreat/anchors.json",
+      "fg_matte": null,
+      "camera_preset": "crane_up",
+      "lens_mm": 24,
+      "lighting_preset": "golden_hour",
+      "flash_cut_in": false,
+      "prop_gag": null,
+      "label": "DEC 10, 1932",
+      "sfx": "whoosh",
+      "scene_action": "none",
+      "anchors": [],
+      "caption_chunks": [
+        {
+          "text": "December 10th,",
+          "start": 54.88,
+          "end": 55.88,
+          "emphasis": false
+        },
+        {
+          "text": "the army went",
+          "start": 55.88,
+          "end": 56.51,
+          "emphasis": false
+        },
+        {
+          "text": "home,",
+          "start": 56.51,
+          "end": 56.9,
+          "emphasis": false
+        },
+        {
+          "text": "the emus stayed.",
+          "start": 56.9,
+          "end": 58.1,
+          "emphasis": false
+        }
+      ],
+      "fg_overlay": null
+    },
+    {
+      "id": "shot_26",
+      "start": 58.013,
+      "end": 62.116,
+      "kit": "wheat_farm",
+      "plate": "plates_diorama_v2/d16_emu_victory_crowd/plate.mp4",
+      "anchors_file": "plates_diorama_v2/d16_emu_victory_crowd/anchors.json",
+      "fg_matte": null,
+      "camera_preset": "top_down",
+      "lens_mm": 24,
+      "lighting_preset": "night_moon",
+      "flash_cut_in": false,
+      "prop_gag": null,
+      "label": null,
+      "sfx": "emu_boom_stinger",
+      "scene_action": "none",
+      "anchors": [],
+      "caption_chunks": [
+        {
+          "text": "Score emus one,",
+          "start": 58.1,
+          "end": 59.8,
+          "emphasis": false
+        },
+        {
+          "text": "army zero.",
+          "start": 59.8,
+          "end": 61.18,
+          "emphasis": true
+        },
+        {
+          "text": "Allegedly.",
+          "start": 61.18,
+          "end": 61.68,
+          "emphasis": true
+        }
+      ],
+      "fg_overlay": null
+    }
+  ]
+}

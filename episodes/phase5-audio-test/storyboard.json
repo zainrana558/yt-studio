@@ -1,0 +1,67 @@
+{
+  "id": "phase5-audio-test",
+  "fps": 30,
+  "durationSec": 21.0,
+  "beats": [
+    {
+      "id": "b1",
+      "startSec": 0.0,
+      "endSec": 4.2,
+      "beat_type": "hook",
+      "transition_in": "cut",
+      "sfx_cues": [
+        {
+          "cue": "bass_drop",
+          "offsetSec": 0.05,
+          "x_px": 540,
+          "volume": 0.55
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "startSec": 4.2,
+      "endSec": 10.5,
+      "beat_type": "setup",
+      "transition_in": "whipPan",
+      "sfx_cues": [
+        {
+          "cue": "crystal_chime",
+          "offsetSec": 0.4,
+          "x_px": 220,
+          "volume": 0.42
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "startSec": 10.5,
+      "endSec": 15.0,
+      "beat_type": "twist",
+      "transition_in": "zoomPush",
+      "sfx_cues": [
+        {
+          "cue": "stone_crack",
+          "offsetSec": 0.4,
+          "x_px": 540,
+          "volume": 0.6
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "startSec": 15.0,
+      "endSec": 21.0,
+      "beat_type": "payoff",
+      "transition_in": "whipPan",
+      "sfx_cues": [
+        {
+          "cue": "riser",
+          "offsetSec": 0.5,
+          "x_px": 860,
+          "volume": 0.45
+        }
+      ]
+    }
+  ]
+}

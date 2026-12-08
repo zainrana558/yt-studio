@@ -1,0 +1,41 @@
+{
+  "episodeSlug": "roman-concrete",
+  "title": "Why Roman Concrete Heals Itself After 2,000 Years",
+  "genre": "science",
+  "theme": "blueprint_science",
+  "palette_id": "volcanic_seawater_gold",
+  "shape_grammar": "drafted_blueprint",
+  "ink_style": "organic_ink_crosshatch",
+  "motionProfile": "precision_mechanical",
+  "motion_profile": "precision_mechanical",
+  "hostMode": "costumed",
+  "costumeSkin": "lab_coat",
+  "enableBoil": false,
+  "musical_key": "Em",
+  "twist_time": 18.0,
+  "act_palette_shifts": {
+    "act1_hook": {"bg": "#E8E2D8", "accent": "#4A4E54", "label": "Volcanic Ash"},
+    "act2_setup": {"bg": "#D9E8EC", "accent": "#2C6B74", "label": "Seawater Teal"},
+    "act3_payoff": {"bg": "#F5ECD4", "accent": "#D49B2A", "label": "Molten Gold"}
+  },
+  "thumbnail": {
+    "variantA": {
+      "hookText": "2,000 YEAR SECRET",
+      "accentWord": "2,000",
+      "propSlug": "prop_08_pantheon_dome",
+      "emotion": "explaining"
+    },
+    "variantB": {
+      "hookText": "IT HEALS ITSELF!",
+      "accentWord": "HEALS",
+      "propSlug": "prop_09_lime_crystal",
+      "emotion": "shock"
+    },
+    "variantC": {
+      "hookText": "MODERN CONCRETE FAILS",
+      "accentWord": "FAILS",
+      "propSlug": "prop_10_volcanic_ash",
+      "emotion": "skeptical"
+    }
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "episode_slug": "emu-war",
+  "title": "The Great Emu War",
+  "voice": {
+    "engine": "kokoro",
+    "voice_id": "bm_george",
+    "fallback": "am_adam",
+    "speed": 1.05,
+    "target_lufs": -16.0
+  },
+  "lines": [
+    {
+      "shot": 1,
+      "text": "In 1932, Australia sent...",
+      "delivery": "punchy, flat",
+      "pre_gap_sec": 0.05,
+      "post_gap_sec": 0.08
+    },
+    {
+      "shot": 2,
+      "text": "soldiers to fight birds. And lost.",
+      "delivery": "0.3s pause before 'And lost', drop pitch",
+      "pre_gap_sec": 0.05,
+      "post_gap_sec": 0.3
+    },
+    {
+      "shot": 3,
+      "text": "Twenty thousand emus...",
+      "delivery": "pause before Twenty",
+      "pre_gap_sec": 0.15,
+      "post_gap_sec": 0.1
+    },
+    {
+      "shot": 4,
+      "text": "were wrecking wheat farms in Western Australia.",
+      "delivery": "dry, flat",
+      "pre_gap_sec": 0.05,
+      "post_gap_sec": 0.25
+    },
+    {
+      "shot": 5,
+      "text": "The farmers were veterans. They asked for machine guns.",
+      "delivery": "matter-of-fact",
+      "pre_gap_sec": 0.1,
+      "post_gap_sec": 0.25
+    },
+    {
+      "shot": 6,
+      "text": "The government said yes.",
+      "delivery": "deadpan",
+      "pre_gap_sec": 0.1,
+      "post_gap_sec": 0.28
+    },
+    {
+      "shot": 7,
+      "text": "Three soldiers. Two Lewis guns. Ten thousand bullets.",
+      "delivery": "beat after each number",
+      "pre_gap_sec": 0.1,
+      "post_gap_sec": 0.25
+    },
+    {
+      "shot": 8,
+      "text": "Their leader: Major Meredith. His plan? Simple.",
+      "delivery": "smug documentary",
+      "pre_gap_sec": 0.1,
+      "post_gap_sec": 0.25
+    },
+    {
+      "shot": 9,
+      "text": "November fourth. A thousand emus...",
+      "delivery": "dry date stamp",
+      "pre_gap_sec": 0.1,
+      "post_gap_sec": 0.1
+    },
+    {
+      "shot": 10,
+      "text": "walk straight toward the ambush.",
+      "delivery": "calm, deadpan",
+      "pre_gap_sec": 0.05,
+      "post_gap_sec": 0.25
+    },
+    {
+      "shot": 11,
+      "text": "Twelve birds fall.",
+      "delivery": "soft, flat",
+      "pre_gap_sec": 0.1,
+      "post_gap_sec": 0.25
+    },
+    {
+      "shot": 12,
+      "text": "Then the gun jams.",
+      "delivery": "sharp deadpan",
+      "pre_gap_sec": 0.1,
+      "post_gap_sec": 0.25
+    },
+    {
+      "shot": 13,
+      "text": "The rest scatter into small groups...",
+      "delivery": "dry",
+      "pre_gap_sec": 0.08,
+      "post_gap_sec": 0.08
+    },
+    {
+      "shot": 14,
+      "text": "and sprint away.",
+      "delivery": "flat",
+      "pre_gap_sec": 0.05,
+      "post_gap_sec": 0.25
+    },
+    {
+      "shot": 15,
+      "text": "Plan B: a gun on a truck.",
+      "delivery": "deadpan",
+      "pre_gap_sec": 0.12,
+      "post_gap_sec": 0.25
+    },
+    {
+      "shot": 16,
+      "text": "But the ride is so bumpy, nobody can aim.",
+      "delivery": "dry amusement",
+      "pre_gap_sec": 0.08,
+      "post_gap_sec": 0.25
+    },
+    {
+      "shot": 17,
+      "text": "Six days. Twenty-five hundred bullets.",
+      "delivery": "beat before number",
+      "pre_gap_sec": 0.1,
+      "post_gap_sec": 0.25
+    },
+    {
+      "shot": 18,
+      "text": "Somewhere between fifty and two hundred birds.",
+      "delivery": "dry, skeptical",
+      "pre_gap_sec": 0.1,
+      "post_gap_sec": 0.25
+    },
+    {
+      "shot": 19,
+      "text": "The newspapers mocked them.",
+      "delivery": "flat",
+      "pre_gap_sec": 0.1,
+      "post_gap_sec": 0.25
+    },
+    {
+      "shot": 20,
+      "text": "The army pulled out.",
+      "delivery": "dry",
+      "pre_gap_sec": 0.1,
+      "post_gap_sec": 0.25
+    },
+    {
+      "shot": 21,
+      "text": "The emus kept eating.",
+      "delivery": "deadpan",
+      "pre_gap_sec": 0.1,
+      "post_gap_sec": 0.25
+    },
+    {
+      "shot": 22,
+      "text": "So the soldiers returned.",
+      "delivery": "matter-of-fact",
+      "pre_gap_sec": 0.1,
+      "post_gap_sec": 0.25
+    },
+    {
+      "shot": 23,
+      "text": "Final report: nine hundred eighty-six birds, nine thousand eight hundred sixty bullets.",
+      "delivery": "bureaucratic, flat",
+      "pre_gap_sec": 0.1,
+      "post_gap_sec": 0.35
+    },
+    {
+      "shot": 24,
+      "text": "Exactly ten per bird.",
+      "delivery": "slow, flat, drop pitch",
+      "pre_gap_sec": 0.15,
+      "post_gap_sec": 0.3
+    },
+    {
+      "shot": 25,
+      "text": "December tenth, the army went home. The emus stayed.",
+      "delivery": "calm documentary",
+      "pre_gap_sec": 0.1,
+      "post_gap_sec": 0.3
+    },
+    {
+      "shot": 26,
+      "text": "Score: emus one, army zero. Allegedly.",
+      "delivery": "last word flat & dry",
+      "pre_gap_sec": 0.15,
+      "post_gap_sec": 0.4
+    }
+  ]
+}

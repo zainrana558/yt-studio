@@ -7,3 +7,8 @@ node_modules/
 __pycache__/
 *.pyc
 .remotion/
+# Large rendered media & build artifacts (>100MB GitHub limit)
+episodes/*/final*.mp4
+episodes/*/plates*/
+episodes/*/build/
+remotion/public/episodes

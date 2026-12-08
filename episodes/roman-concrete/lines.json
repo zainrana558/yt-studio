@@ -1,0 +1,51 @@
+[
+  {
+    "id": "l01",
+    "speaker": "narrator",
+    "beat_type": "hook",
+    "delivery": "neutral",
+    "display_text": "Two thousand years later, Roman concrete is still stronger than modern steel-reinforced piers!"
+  },
+  {
+    "id": "l02",
+    "speaker": "narrator",
+    "beat_type": "setup",
+    "delivery": "whisper_secret",
+    "display_text": "Across the Mediterranean, modern harbor concrete rusts and crumbles in fifty years, yet Roman seawalls keep getting tougher."
+  },
+  {
+    "id": "l03",
+    "speaker": "roman_builder",
+    "beat_type": "setup",
+    "delivery": "slow",
+    "display_text": "Mix volcanic ash from Pozzuoli with fiery quicklime, and let the sea do the rest."
+  },
+  {
+    "id": "l04",
+    "speaker": "narrator",
+    "beat_type": "twist",
+    "delivery": "dramatic_drop",
+    "display_text": "For decades, engineers blamed tiny white lime chunks on sloppy ancient mixing. They were completely wrong."
+  },
+  {
+    "id": "l05",
+    "speaker": "mit_researcher",
+    "beat_type": "payoff",
+    "delivery": "neutral",
+    "display_text": "Hot mixing traps reactive lime capsules. When rainwater enters a crack, the lime dissolves and recrystallizes, sealing the fracture in weeks."
+  },
+  {
+    "id": "l06",
+    "speaker": "narrator",
+    "beat_type": "payoff",
+    "delivery": "whisper_secret",
+    "display_text": "Even better, seawater grows interlocking mineral crystals right inside the stone, making the Pantheon and ancient harbors heal themselves,"
+  },
+  {
+    "id": "l07",
+    "speaker": "narrator",
+    "beat_type": "loop",
+    "delivery": "neutral",
+    "display_text": "which is the ancient secret behind"
+  }
+]

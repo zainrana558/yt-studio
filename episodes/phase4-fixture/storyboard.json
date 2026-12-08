@@ -1,0 +1,216 @@
+{
+  "id": "phase4-fixture",
+  "title": "Phase 4 Nine-Archetype Fixture",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationSec": 31.5,
+  "beats": [
+    {
+      "id": "b1_map",
+      "archetype": "MapCampaignScene",
+      "startSec": 0.0,
+      "endSec": 3.5,
+      "framing": "offscreen",
+      "emotion": "explaining",
+      "verb": "explain_one_hand",
+      "beat_type": "hook",
+      "camera_move": "pushIn",
+      "transition_in": "cut",
+      "params": {
+        "region": "europe",
+        "headline": "1807 \u00b7 EUROPE",
+        "highlightIds": [
+          "250",
+          "276",
+          "616"
+        ],
+        "routeWaypoints": [
+          [
+            2.35,
+            48.85
+          ],
+          [
+            13.4,
+            52.52
+          ],
+          [
+            21.88,
+            55.08
+          ]
+        ],
+        "pins": [
+          {
+            "name": "PARIS",
+            "coords": [
+              2.35,
+              48.85
+            ],
+            "revealAt": 0.05
+          },
+          {
+            "name": "TILSIT",
+            "coords": [
+              21.88,
+              55.08
+            ],
+            "revealAt": 0.7
+          }
+        ]
+      }
+    },
+    {
+      "id": "b2_doc",
+      "archetype": "DocumentRevealScene",
+      "startSec": 3.5,
+      "endSec": 7.0,
+      "framing": "waistUp",
+      "emotion": "explaining",
+      "verb": "explain_one_hand",
+      "beat_type": "setup",
+      "camera_move": "pullOut",
+      "transition_in": "whipPan",
+      "params": {
+        "heading": "TREATIES OF TILSIT",
+        "subheading": "JULY 1807 \u00b7 IMPERIAL ARCHIVE",
+        "lines": [
+          "Signed with Russia & Prussia",
+          "Grand celebration ordered",
+          "Chief of Staff: A. Berthier"
+        ],
+        "stampText": "VERIFIED",
+        "style": "parchment"
+      }
+    },
+    {
+      "id": "b3_counter",
+      "archetype": "EscalatingCounterScene",
+      "startSec": 7.0,
+      "endSec": 10.5,
+      "framing": "offscreen",
+      "emotion": "excited",
+      "verb": "point_reveal",
+      "beat_type": "setup",
+      "camera_move": "pushIn",
+      "transition_in": "zoomPush",
+      "params": {
+        "targetNumber": 1000,
+        "suffix": "+",
+        "subtitle": "TAME RABBITS GATHERED",
+        "propSlug": "prop_02_fluffy_rabbit",
+        "propPrompt": "white farm rabbit",
+        "propCount": 6
+      }
+    },
+    {
+      "id": "b4_split",
+      "archetype": "SplitContrastScene",
+      "startSec": 10.5,
+      "endSec": 14.0,
+      "framing": "waistUp",
+      "emotion": "skeptical",
+      "verb": "chin_think",
+      "beat_type": "setup",
+      "camera_move": "hold",
+      "transition_in": "whipPan",
+      "params": {
+        "leftTitle": "WILD HARE",
+        "leftSubtitle": "RUNS AWAY",
+        "leftPropSlug": "prop_03_wild_hare",
+        "rightTitle": "FARM RABBIT",
+        "rightSubtitle": "DINNER TIME!",
+        "rightPropSlug": "prop_02_fluffy_rabbit",
+        "diagonal": true,
+        "stampText": "BIG MISTAKE!"
+      }
+    },
+    {
+      "id": "b5_confront",
+      "archetype": "CharacterConfrontationScene",
+      "startSec": 14.0,
+      "endSec": 17.5,
+      "framing": "full",
+      "emotion": "worried",
+      "verb": "explain_one_hand",
+      "beat_type": "setup",
+      "camera_move": "panLeft",
+      "transition_in": "cut",
+      "castIds": [
+        "napoleon"
+      ],
+      "castVerbs": [
+        "march_proud"
+      ],
+      "params": {
+        "headline": "EMPEROR VS. CHIEF OF STAFF"
+      }
+    },
+    {
+      "id": "b6_diagram",
+      "archetype": "DiagramCutawayScene",
+      "startSec": 17.5,
+      "endSec": 21.0,
+      "framing": "offscreen",
+      "emotion": "explaining",
+      "verb": "point_reveal",
+      "beat_type": "payoff",
+      "camera_move": "pushIn",
+      "transition_in": "zoomPush",
+      "params": {
+        "headline": "ANATOMY OF A STAMPEDE",
+        "calloutLeft": "CAGES OPEN",
+        "calloutRight": "ZERO FEAR",
+        "loupeLabel": "MORPHING REACTION"
+      }
+    },
+    {
+      "id": "b7_chaos",
+      "archetype": "ChaosSwarmScene",
+      "startSec": 21.0,
+      "endSec": 24.5,
+      "framing": "full",
+      "emotion": "shock",
+      "verb": "hands_up_panic",
+      "beat_type": "payoff",
+      "camera_move": "panRight",
+      "transition_in": "whipPan",
+      "castIds": [
+        "farm_rabbit"
+      ],
+      "params": {
+        "headline": "DINNER CHARGE!!",
+        "swarmCount": 6
+      }
+    },
+    {
+      "id": "b8_freeze",
+      "archetype": "FreezeFrameTwistScene",
+      "startSec": 24.5,
+      "endSec": 28.0,
+      "framing": "waistUp",
+      "emotion": "smug",
+      "verb": "arms_crossed_smug",
+      "beat_type": "twist",
+      "camera_move": "pushIn",
+      "transition_in": "zoomPush",
+      "params": {
+        "stampText": "TOTALLY WRONG!",
+        "sublabel": "THEY CHARGED STRAIGHT AT HIM",
+        "sepia": true
+      }
+    },
+    {
+      "id": "b9_punchline",
+      "archetype": "ReactionPunchlineScene",
+      "startSec": 28.0,
+      "endSec": 31.5,
+      "framing": "closeupBust",
+      "emotion": "shock",
+      "verb": "double_take_shock",
+      "beat_type": "loop",
+      "camera_move": "hold",
+      "transition_in": "cut",
+      "params": {}
+    }
+  ]
+}

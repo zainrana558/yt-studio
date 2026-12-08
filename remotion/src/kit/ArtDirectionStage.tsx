@@ -1,8 +1,8 @@
 import React from 'react';
-import {AbsoluteFill, useCurrentFrame, useVideoConfig} from 'remotion';
+import {AbsoluteFill, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 
 export interface ArtDirectionStageProps {
-  /** Main animated 2D scene content (receives hand-drawn boiled-line SVG filter when enableBoil=true). */
+  /** Main animated 2D scene content (receives optional hand-drawn boiled-line SVG filter). */
   children: React.ReactNode;
   /** Crisp UI/caption/title layer rendered OUTSIDE the boiled-line filter so text stays razor-sharp. */
   crispOverlay?: React.ReactNode;
@@ -10,20 +10,29 @@ export interface ArtDirectionStageProps {
   enableBoil?: boolean;
   /** Displacement intensity for hand-drawn boil in px (default: 2.0). */
   boilScale?: number;
-  /** Opacity of procedural fractal-noise paper grain overlay (default: 0.07). */
+  /** Opacity of pre-baked lightweight paper grain PNG overlay (default: 0.08). */
   grainOpacity?: number;
+  /** Cycle pre-baked grain PNG tiles at ~7.5 fps for subtle organic film texture (default: false = grounded paper). */
+  animateGrain?: boolean;
   /** Edge opacity of warm radial vignette (default: 0.22). */
   vignetteOpacity?: number;
   /** Background fill behind the stage (default: Espresso Ink #221B24). */
   backgroundColor?: string;
 }
 
+const GRAIN_TILES = [
+  'textures/grain_0.png',
+  'textures/grain_1.png',
+  'textures/grain_2.png',
+  'textures/grain_3.png',
+];
+
 /**
- * Global Post-Processing & Hand-Crafted 2D Art Direction Wrapper:
- * 1. Global SVG `<filter id="handDrawnBoil">` (fractalNoise baseFrequency=0.018, numOctaves=2,
- *    seed stepped at ~7.5 fps, feDisplacementMap scale=2.0) applied ONLY to scene art.
- * 2. Opt-out `crispOverlay` slot so captions & typography stay razor-sharp without displacement.
- * 3. Procedural tileable SVG fractal-noise paper grain (`opacity: 0.07`, `mixBlendMode: "multiply"`).
+ * Global Post-Processing & Hand-Crafted 2D Art Direction Wrapper (4 vCPU Optimized):
+ * 1. Pre-baked lightweight 256x256 warm paper grain PNG tiles (replaces heavy per-frame
+ *    1080x1920 SVG fractalNoise turbulence for dramatically faster CPU renders).
+ * 2. Optional SVG `<filter id="handDrawnBoil">` (~7.5 fps) applied ONLY to scene art.
+ * 3. Opt-out `crispOverlay` slot strictly OUTSIDE boil filters so captions & text stay razor-sharp.
  * 4. Soft warm radial vignette (`rgba(15, 10, 5, 0.22)` at edges).
  */
 export const ArtDirectionStage: React.FC<ArtDirectionStageProps> = ({
@@ -31,64 +40,51 @@ export const ArtDirectionStage: React.FC<ArtDirectionStageProps> = ({
   crispOverlay,
   enableBoil = true,
   boilScale = 2.0,
-  grainOpacity = 0.07,
+  grainOpacity = 0.08,
+  animateGrain = false,
   vignetteOpacity = 0.22,
   backgroundColor = '#221B24',
 }) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
 
-  // Step boil seed at ~7.5 fps (every 4 frames @ 30fps, every 8 frames @ 60fps)
   const boilHoldFrames = Math.max(1, Math.round(fps / 7.5));
-  const boilSeed = Math.floor(frame / boilHoldFrames) + 1;
+  const boilStep = Math.floor(frame / boilHoldFrames);
+  const boilSeed = boilStep + 1;
+  const grainFile = GRAIN_TILES[animateGrain ? boilStep % GRAIN_TILES.length : 0];
 
   return (
     <AbsoluteFill style={{backgroundColor, overflow: 'hidden'}}>
-      {/* Global SVG Filter Definitions (zero layout footprint) */}
-      <svg
-        width={0}
-        height={0}
-        style={{position: 'absolute', width: 0, height: 0, pointerEvents: 'none'}}
-        aria-hidden="true"
-      >
-        <defs>
-          <filter id="handDrawnBoil" x="-4%" y="-4%" width="108%" height="108%" colorInterpolationFilters="sRGB">
-            <feTurbulence
-              type="fractalNoise"
-              baseFrequency="0.018"
-              numOctaves={2}
-              seed={boilSeed}
-              result="boilNoise"
-            />
-            <feDisplacementMap
-              in="SourceGraphic"
-              in2="boilNoise"
-              scale={boilScale}
-              xChannelSelector="R"
-              yChannelSelector="G"
-            />
-          </filter>
+      {/* Optional lightweight hand-drawn boil filter (only mounted when enableBoil=true) */}
+      {enableBoil && (
+        <svg
+          width={0}
+          height={0}
+          style={{position: 'absolute', width: 0, height: 0, pointerEvents: 'none'}}
+          aria-hidden="true"
+        >
+          <defs>
+            <filter id="handDrawnBoil" x="-4%" y="-4%" width="108%" height="108%" colorInterpolationFilters="sRGB">
+              <feTurbulence
+                type="fractalNoise"
+                baseFrequency="0.018"
+                numOctaves={2}
+                seed={boilSeed}
+                result="boilNoise"
+              />
+              <feDisplacementMap
+                in="SourceGraphic"
+                in2="boilNoise"
+                scale={boilScale}
+                xChannelSelector="R"
+                yChannelSelector="G"
+              />
+            </filter>
+          </defs>
+        </svg>
+      )}
 
-          <filter id="proceduralPaperGrain" x="0%" y="0%" width="100%" height="100%">
-            <feTurbulence
-              type="fractalNoise"
-              baseFrequency="0.72"
-              numOctaves={3}
-              stitchTiles="stitch"
-              seed={17}
-              result="grain"
-            />
-            <feColorMatrix type="saturate" values="0" in="grain" result="monoGrain" />
-            <feComponentTransfer in="monoGrain">
-              <feFuncR type="linear" slope={1.35} intercept={-0.12} />
-              <feFuncG type="linear" slope={1.32} intercept={-0.12} />
-              <feFuncB type="linear" slope={1.24} intercept={-0.12} />
-            </feComponentTransfer>
-          </filter>
-        </defs>
-      </svg>
-
-      {/* SCENE ART LAYER (Hand-drawn boiled-line displacement applied here!) */}
+      {/* SCENE ART LAYER */}
       <AbsoluteFill
         style={{
           filter: enableBoil ? 'url(#handDrawnBoil)' : undefined,
@@ -98,19 +94,18 @@ export const ArtDirectionStage: React.FC<ArtDirectionStageProps> = ({
         {children}
       </AbsoluteFill>
 
-      {/* PROCEDURAL PAPER GRAIN OVERLAY (multiply blend, static seed so paper texture stays grounded) */}
+      {/* PRE-BAKED LIGHTWEIGHT PAPER GRAIN PNG OVERLAY (fast 4 vCPU tile!) */}
       {grainOpacity > 0 && (
         <AbsoluteFill
           style={{
             opacity: grainOpacity,
             mixBlendMode: 'multiply',
+            backgroundImage: `url(${staticFile(grainFile)})`,
+            backgroundRepeat: 'repeat',
+            backgroundSize: '256px 256px',
             pointerEvents: 'none',
           }}
-        >
-          <svg width="100%" height="100%" viewBox="0 0 1080 1920" preserveAspectRatio="none">
-            <rect width={1080} height={1920} filter="url(#proceduralPaperGrain)" />
-          </svg>
-        </AbsoluteFill>
+        />
       )}
 
       {/* SOFT WARM RADIAL VIGNETTE */}
@@ -123,7 +118,7 @@ export const ArtDirectionStage: React.FC<ArtDirectionStageProps> = ({
         />
       )}
 
-      {/* CRISP OPT-OUT OVERLAY (Captions, callout stamps & UI stay razor-sharp!) */}
+      {/* CRISP OPT-OUT OVERLAY (Captions & typography stay strictly outside boil filters!) */}
       {crispOverlay && (
         <AbsoluteFill style={{pointerEvents: 'none'}}>
           {crispOverlay}

@@ -1,0 +1,23 @@
+{
+  "max_words_per_chunk": 3,
+  "break_on_punctuation": true,
+  "font_family": "Montserrat ExtraBold",
+  "color": "#FFFFFF",
+  "outline_px": 6,
+  "highlight_color": null,
+  "vertical_position_pct": 70,
+  "safe_margin_px": 60,
+  "hook_card": {
+    "line1": "Australia sent an army",
+    "line2": "to fight birds.",
+    "emoji": "",
+    "duration_sec": 2.5
+  },
+  "end_card": {
+    "verb": "COMMENT",
+    "keyword": "EMU",
+    "subtext": "for the next story",
+    "duration_sec": 3.0
+  },
+  "shot_18_footnote": "Figures vary by source."
+}

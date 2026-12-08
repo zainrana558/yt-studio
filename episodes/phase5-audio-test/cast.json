@@ -1,0 +1,30 @@
+{
+  "supporting_cast": [
+    {
+      "id": "napoleon",
+      "name": "Napoleon",
+      "voice_profile": {
+        "gender": "male",
+        "accent": "french",
+        "archetype": "ruler"
+      }
+    },
+    {
+      "id": "berthier",
+      "name": "Alexandre Berthier",
+      "voice_profile": {
+        "gender": "male",
+        "accent": "british_rp",
+        "archetype": "clerk"
+      }
+    },
+    {
+      "id": "rabbit",
+      "name": "Farm Rabbit",
+      "voice_profile": {
+        "species": "small_animal",
+        "archetype": "hyper_sidekick"
+      }
+    }
+  ]
+}

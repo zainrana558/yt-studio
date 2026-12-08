@@ -1,0 +1,245 @@
+{
+  "id": "napoleon-rabbits",
+  "title": "The Day 1,000 Rabbits Defeated Napoleon",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationSec": 42.155,
+  "beats": [
+    {
+      "id": "nr_01_map",
+      "archetype": "MapCampaignScene",
+      "startSec": 0.0,
+      "endSec": 3.643,
+      "framing": "offscreen",
+      "emotion": "excited",
+      "verb": "explain_one_hand",
+      "beat_type": "hook",
+      "camera_move": "pushIn",
+      "transition_in": "cut",
+      "params": {
+        "region": "europe",
+        "headline": "1807 \u00b7 EUROPE",
+        "highlightIds": [
+          "250",
+          "276",
+          "616"
+        ],
+        "routeWaypoints": [
+          [
+            2.35,
+            48.85
+          ],
+          [
+            13.4,
+            52.52
+          ],
+          [
+            21.88,
+            55.08
+          ]
+        ],
+        "pins": [
+          {
+            "name": "PARIS",
+            "coords": [
+              2.35,
+              48.85
+            ],
+            "revealAt": 0.05
+          },
+          {
+            "name": "TILSIT",
+            "coords": [
+              21.88,
+              55.08
+            ],
+            "revealAt": 0.65
+          }
+        ]
+      }
+    },
+    {
+      "id": "nr_02_doc",
+      "archetype": "DocumentRevealScene",
+      "startSec": 3.643,
+      "endSec": 7.286,
+      "framing": "waistUp",
+      "emotion": "explaining",
+      "verb": "point_reveal",
+      "beat_type": "setup",
+      "camera_move": "pullOut",
+      "transition_in": "whipPan",
+      "params": {
+        "heading": "TREATIES OF TILSIT",
+        "subheading": "JULY 1807 \u00b7 IMPERIAL ARCHIVE",
+        "lines": [
+          "Peace with Russia & Prussia",
+          "Grand victory hunt ordered",
+          "Organizer: Alexandre Berthier"
+        ],
+        "stampText": "SIGNED",
+        "style": "parchment"
+      }
+    },
+    {
+      "id": "nr_03_confront",
+      "archetype": "CharacterConfrontationScene",
+      "startSec": 7.286,
+      "endSec": 11.97,
+      "framing": "full",
+      "emotion": "smug",
+      "verb": "explain_one_hand",
+      "beat_type": "setup",
+      "camera_move": "panLeft",
+      "transition_in": "cut",
+      "castIds": [
+        "napoleon",
+        "berthier"
+      ],
+      "castVerbs": [
+        "march_proud",
+        "hands_up_panic"
+      ],
+      "params": {
+        "headline": "BRING 1,000 WILD HARES!"
+      }
+    },
+    {
+      "id": "nr_04_counter",
+      "archetype": "EscalatingCounterScene",
+      "startSec": 11.97,
+      "endSec": 15.613,
+      "framing": "offscreen",
+      "emotion": "excited",
+      "verb": "point_reveal",
+      "beat_type": "setup",
+      "camera_move": "pushIn",
+      "transition_in": "zoomPush",
+      "params": {
+        "targetNumber": 1000,
+        "suffix": "+",
+        "subtitle": "FARM RABBITS BOUGHT",
+        "propSlug": "prop_02_fluffy_rabbit",
+        "propPrompt": "white farm rabbit",
+        "propCount": 6
+      }
+    },
+    {
+      "id": "nr_05_twist",
+      "archetype": "FreezeFrameTwistScene",
+      "startSec": 15.613,
+      "endSec": 20.297,
+      "framing": "waistUp",
+      "emotion": "skeptical",
+      "verb": "chin_think",
+      "beat_type": "twist",
+      "camera_move": "pushIn",
+      "transition_in": "zoomPush",
+      "params": {
+        "stampText": "ONE HILARIOUS MISTAKE",
+        "sublabel": "TAME FARM RABBITS, NOT WILD HARES",
+        "sepia": true
+      }
+    },
+    {
+      "id": "nr_06_berthier_panic",
+      "archetype": "CharacterConfrontationScene",
+      "startSec": 20.297,
+      "endSec": 23.94,
+      "framing": "full",
+      "emotion": "worried",
+      "verb": "facepalm_sigh",
+      "beat_type": "twist",
+      "camera_move": "panRight",
+      "transition_in": "whipPan",
+      "castIds": [
+        "berthier"
+      ],
+      "castVerbs": [
+        "hands_up_panic"
+      ],
+      "params": {
+        "headline": "CHEAPER AT THE FARM"
+      }
+    },
+    {
+      "id": "nr_07_split",
+      "archetype": "SplitContrastScene",
+      "startSec": 23.94,
+      "endSec": 28.624,
+      "framing": "offscreen",
+      "emotion": "explaining",
+      "verb": "explain_one_hand",
+      "beat_type": "payoff",
+      "camera_move": "hold",
+      "transition_in": "whipPan",
+      "params": {
+        "leftTitle": "WILD HARES",
+        "leftSubtitle": "RUN AWAY",
+        "leftPropSlug": "prop_03_wild_hare",
+        "rightTitle": "FARM RABBITS",
+        "rightSubtitle": "DINNER TIME!",
+        "rightPropSlug": "prop_02_fluffy_rabbit",
+        "diagonal": true,
+        "stampText": "BIG DIFFERENCE"
+      }
+    },
+    {
+      "id": "nr_08_chaos",
+      "archetype": "ChaosSwarmScene",
+      "startSec": 28.624,
+      "endSec": 34.87,
+      "framing": "full",
+      "emotion": "shock",
+      "verb": "hands_up_panic",
+      "beat_type": "payoff",
+      "camera_move": "pushIn",
+      "transition_in": "zoomPush",
+      "castIds": [
+        "farm_rabbit",
+        "napoleon"
+      ],
+      "params": {
+        "headline": "FURRY AVALANCHE!",
+        "swarmCount": 7
+      }
+    },
+    {
+      "id": "nr_09_retreat",
+      "archetype": "DocumentRevealScene",
+      "startSec": 34.87,
+      "endSec": 38.512,
+      "framing": "offscreen",
+      "emotion": "smug",
+      "verb": "arms_crossed_smug",
+      "beat_type": "payoff",
+      "camera_move": "pullOut",
+      "transition_in": "whipPan",
+      "params": {
+        "heading": "IMPERIAL RETREAT",
+        "subheading": "BARON THIEBAULT'S MEMOIRS",
+        "lines": [
+          "Rabbits swarmed his boots",
+          "Officers swung riding crops",
+          "Napoleon fled to his carriage"
+        ],
+        "stampText": "DEFEATED!",
+        "style": "parchment"
+      }
+    },
+    {
+      "id": "nr_10_loop",
+      "archetype": "ReactionPunchlineScene",
+      "startSec": 38.512,
+      "endSec": 42.155,
+      "framing": "closeupBust",
+      "emotion": "shock",
+      "verb": "double_take_shock",
+      "beat_type": "loop",
+      "camera_move": "hold",
+      "transition_in": "cut",
+      "params": {}
+    }
+  ]
+}

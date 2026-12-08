@@ -1,0 +1,41 @@
+{
+  "episodeSlug": "napoleon-rabbits",
+  "title": "The Day 1,000 Rabbits Defeated Napoleon",
+  "genre": "history",
+  "theme": "archival_history",
+  "palette_id": "ochre_prussian_crimson",
+  "shape_grammar": "cut_paper",
+  "ink_style": "angular_woodcut",
+  "motionProfile": "snappy_comic",
+  "motion_profile": "snappy_comic",
+  "hostMode": "cameo",
+  "costumeSkin": "archival_vest",
+  "enableBoil": false,
+  "musical_key": "Dm",
+  "twist_time": 17.5,
+  "act_palette_shifts": {
+    "act1_hook": {"bg": "#F5E7CE", "accent": "#D49B35", "label": "Warm Ochre"},
+    "act2_setup": {"bg": "#DCE6F0", "accent": "#223B6B", "label": "Prussian Blue"},
+    "act3_chaos": {"bg": "#F4DDD8", "accent": "#B8332A", "label": "Imperial Crimson"}
+  },
+  "thumbnail": {
+    "variantA": {
+      "hookText": "LOST TO BUNNIES",
+      "accentWord": "BUNNIES",
+      "propSlug": "prop_02_fluffy_rabbit",
+      "emotion": "shock"
+    },
+    "variantB": {
+      "hookText": "1,000 RABBITS WON",
+      "accentWord": "1,000",
+      "propSlug": "prop_01_bicorne_hat",
+      "emotion": "excited"
+    },
+    "variantC": {
+      "hookText": "EMPEROR RETREATED!",
+      "accentWord": "RETREATED!",
+      "propSlug": "prop_05_imperial_carriage",
+      "emotion": "smug"
+    }
+  }
+}

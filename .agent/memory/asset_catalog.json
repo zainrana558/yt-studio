@@ -1,0 +1,1072 @@
+{
+  "generated_at": "2026-12-08T12:00:08Z",
+  "total_assets": 66,
+  "counts": {
+    "backdrop": 8,
+    "image": 1,
+    "music": 2,
+    "prop": 24,
+    "sfx": 24,
+    "vo": 7
+  },
+  "assets": [
+    {
+      "id": "vo:motion_test_vo",
+      "path": "assets/motion_test_vo.wav",
+      "category": "vo",
+      "ext": ".wav",
+      "size_bytes": 285852,
+      "tags": [
+        "motion",
+        "test",
+        "vo"
+      ],
+      "commercial_safe": true,
+      "duration_sec": 5.954
+    },
+    {
+      "id": "music:curiosity_bed",
+      "path": "assets/music/curiosity_bed.wav",
+      "category": "music",
+      "ext": ".wav",
+      "size_bytes": 10584044,
+      "tags": [
+        "bed",
+        "curiosity",
+        "music"
+      ],
+      "commercial_safe": true,
+      "duration_sec": 60.0
+    },
+    {
+      "id": "music:procedural_bed_v2",
+      "path": "assets/music/procedural_bed_v2.wav",
+      "category": "music",
+      "ext": ".wav",
+      "size_bytes": 9550902,
+      "tags": [
+        "bed",
+        "music",
+        "procedural",
+        "v2"
+      ],
+      "commercial_safe": true,
+      "duration_sec": 54.143
+    },
+    {
+      "id": "vo:vo",
+      "path": "assets/napoleon/vo.wav",
+      "category": "vo",
+      "ext": ".wav",
+      "size_bytes": 2385542,
+      "tags": [
+        "napoleon",
+        "vo"
+      ],
+      "commercial_safe": true,
+      "duration_sec": 49.697
+    },
+    {
+      "id": "vo:setdress_vo",
+      "path": "assets/setdress_vo.wav",
+      "category": "vo",
+      "ext": ".wav",
+      "size_bytes": 765768,
+      "tags": [
+        "setdress",
+        "vo"
+      ],
+      "commercial_safe": true,
+      "duration_sec": 15.952
+    },
+    {
+      "id": "sfx:bass_drop",
+      "path": "assets/sfx/bass_drop.wav",
+      "category": "sfx",
+      "ext": ".wav",
+      "size_bytes": 124878,
+      "tags": [
+        "bass",
+        "drop",
+        "sfx"
+      ],
+      "commercial_safe": true,
+      "duration_sec": 1.3
+    },
+    {
+      "id": "sfx:crystal_chime",
+      "path": "assets/sfx/crystal_chime.wav",
+      "category": "sfx",
+      "ext": ".wav",
+      "size_bytes": 144078,
+      "tags": [
+        "chime",
+        "crystal",
+        "sfx"
+      ],
+      "commercial_safe": true,
+      "duration_sec": 1.5
+    },
+    {
+      "id": "sfx:fire_roar",
+      "path": "assets/sfx/fire_roar.wav",
+      "category": "sfx",
+      "ext": ".wav",
+      "size_bytes": 230478,
+      "tags": [
+        "fire",
+        "roar",
+        "sfx"
+      ],
+      "commercial_safe": true,
+      "duration_sec": 2.4
+    },
+    {
+      "id": "sfx:footstep",
+      "path": "assets/sfx/footstep.wav",
+      "category": "sfx",
+      "ext": ".wav",
+      "size_bytes": 8718,
+      "tags": [
+        "footstep",
+        "sfx"
+      ],
+      "commercial_safe": true,
+      "duration_sec": 0.09
+    },
+    {
+      "id": "sfx:impact",
+      "path": "assets/sfx/impact.wav",
+      "category": "sfx",
+      "ext": ".wav",
+      "size_bytes": 62478,
+      "tags": [
+        "impact",
+        "sfx"
+      ],
+      "commercial_safe": true,
+      "duration_sec": 0.65
+    },
+    {
+      "id": "sfx:pop",
+      "path": "assets/sfx/pop.wav",
+      "category": "sfx",
+      "ext": ".wav",
+      "size_bytes": 9678,
+      "tags": [
+        "pop",
+        "sfx"
+      ],
+      "commercial_safe": true,
+      "duration_sec": 0.1
+    },
+    {
+      "id": "sfx:rain_pour",
+      "path": "assets/sfx/rain_pour.wav",
+      "category": "sfx",
+      "ext": ".wav",
+      "size_bytes": 288078,
+      "tags": [
+        "pour",
+        "rain",
+        "sfx"
+      ],
+      "commercial_safe": true,
+      "duration_sec": 3.0
+    },
+    {
+      "id": "sfx:riser",
+      "path": "assets/sfx/riser.wav",
+      "category": "sfx",
+      "ext": ".wav",
+      "size_bytes": 211278,
+      "tags": [
+        "riser",
+        "sfx"
+      ],
+      "commercial_safe": true,
+      "duration_sec": 2.2
+    },
+    {
+      "id": "sfx:stone_crack",
+      "path": "assets/sfx/stone_crack.wav",
+      "category": "sfx",
+      "ext": ".wav",
+      "size_bytes": 86478,
+      "tags": [
+        "crack",
+        "sfx",
+        "stone"
+      ],
+      "commercial_safe": true,
+      "duration_sec": 0.9
+    },
+    {
+      "id": "sfx:tick",
+      "path": "assets/sfx/tick.wav",
+      "category": "sfx",
+      "ext": ".wav",
+      "size_bytes": 3918,
+      "tags": [
+        "sfx",
+        "tick"
+      ],
+      "commercial_safe": true,
+      "duration_sec": 0.04
+    },
+    {
+      "id": "sfx:whip_whoosh",
+      "path": "assets/sfx/whip_whoosh.wav",
+      "category": "sfx",
+      "ext": ".wav",
+      "size_bytes": 38478,
+      "tags": [
+        "sfx",
+        "whip",
+        "whoosh"
+      ],
+      "commercial_safe": true,
+      "duration_sec": 0.4
+    },
+    {
+      "id": "sfx:whoosh",
+      "path": "assets/sfx/whoosh.wav",
+      "category": "sfx",
+      "ext": ".wav",
+      "size_bytes": 43278,
+      "tags": [
+        "sfx",
+        "whoosh"
+      ],
+      "commercial_safe": true,
+      "duration_sec": 0.45
+    },
+    {
+      "id": "vo:tts_sample_female",
+      "path": "assets/tts_sample_female.wav",
+      "category": "vo",
+      "ext": ".wav",
+      "size_bytes": 455516,
+      "tags": [
+        "female",
+        "sample",
+        "tts"
+      ],
+      "commercial_safe": true,
+      "duration_sec": 9.488
+    },
+    {
+      "id": "vo:tts_sample_male",
+      "path": "assets/tts_sample_male.wav",
+      "category": "vo",
+      "ext": ".wav",
+      "size_bytes": 505368,
+      "tags": [
+        "male",
+        "sample",
+        "tts"
+      ],
+      "commercial_safe": true,
+      "duration_sec": 10.527
+    },
+    {
+      "id": "vo:vo",
+      "path": "assets/vo.wav",
+      "category": "vo",
+      "ext": ".wav",
+      "size_bytes": 2526956,
+      "tags": [
+        "vo"
+      ],
+      "commercial_safe": true,
+      "duration_sec": 52.643
+    },
+    {
+      "id": "vo:vo_ref",
+      "path": "assets/vo_ref.wav",
+      "category": "vo",
+      "ext": ".wav",
+      "size_bytes": 2606978,
+      "tags": [
+        "ref",
+        "vo"
+      ],
+      "commercial_safe": true,
+      "duration_sec": 54.31
+    },
+    {
+      "id": "backdrop:bg_01_french_meadow_day",
+      "path": "remotion/public/vault/backdrops/bg_01_french_meadow_day.png",
+      "category": "backdrop",
+      "ext": ".png",
+      "size_bytes": 2445821,
+      "tags": [
+        "01",
+        "backdrops",
+        "bg",
+        "day",
+        "french",
+        "meadow",
+        "vault"
+      ],
+      "commercial_safe": true,
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "backdrop:bg_02_europe_parchment_warm",
+      "path": "remotion/public/vault/backdrops/bg_02_europe_parchment_warm.png",
+      "category": "backdrop",
+      "ext": ".png",
+      "size_bytes": 3121761,
+      "tags": [
+        "02",
+        "backdrops",
+        "bg",
+        "europe",
+        "parchment",
+        "vault",
+        "warm"
+      ],
+      "commercial_safe": true,
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "backdrop:bg_03_roman_piazza_sunlit",
+      "path": "remotion/public/vault/backdrops/bg_03_roman_piazza_sunlit.png",
+      "category": "backdrop",
+      "ext": ".png",
+      "size_bytes": 2312550,
+      "tags": [
+        "03",
+        "backdrops",
+        "bg",
+        "piazza",
+        "roman",
+        "sunlit",
+        "vault"
+      ],
+      "commercial_safe": true,
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "backdrop:bg_04_roman_kiln_twilight",
+      "path": "remotion/public/vault/backdrops/bg_04_roman_kiln_twilight.png",
+      "category": "backdrop",
+      "ext": ".png",
+      "size_bytes": 2681667,
+      "tags": [
+        "04",
+        "backdrops",
+        "bg",
+        "kiln",
+        "roman",
+        "twilight",
+        "vault"
+      ],
+      "commercial_safe": true,
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "backdrop:bg_05_mit_lab_interior",
+      "path": "remotion/public/vault/backdrops/bg_05_mit_lab_interior.png",
+      "category": "backdrop",
+      "ext": ".png",
+      "size_bytes": 2348133,
+      "tags": [
+        "05",
+        "backdrops",
+        "bg",
+        "interior",
+        "lab",
+        "mit",
+        "vault"
+      ],
+      "commercial_safe": true,
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "backdrop:bg_06_stormy_roman_street",
+      "path": "remotion/public/vault/backdrops/bg_06_stormy_roman_street.png",
+      "category": "backdrop",
+      "ext": ".png",
+      "size_bytes": 2889124,
+      "tags": [
+        "06",
+        "backdrops",
+        "bg",
+        "roman",
+        "stormy",
+        "street",
+        "vault"
+      ],
+      "commercial_safe": true,
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "backdrop:bg_07_mediterranean_harbor",
+      "path": "remotion/public/vault/backdrops/bg_07_mediterranean_harbor.png",
+      "category": "backdrop",
+      "ext": ".png",
+      "size_bytes": 2139845,
+      "tags": [
+        "07",
+        "backdrops",
+        "bg",
+        "harbor",
+        "mediterranean",
+        "vault"
+      ],
+      "commercial_safe": true,
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "backdrop:bg_31_storybook_clouds_day",
+      "path": "remotion/public/vault/backdrops/bg_31_storybook_clouds_day.png",
+      "category": "backdrop",
+      "ext": ".png",
+      "size_bytes": 1481893,
+      "tags": [
+        "31",
+        "backdrops",
+        "bg",
+        "clouds",
+        "day",
+        "storybook",
+        "vault"
+      ],
+      "commercial_safe": true,
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "image:forge_qa_contact_sheet",
+      "path": "remotion/public/vault/forge_qa_contact_sheet.jpg",
+      "category": "image",
+      "ext": ".jpg",
+      "size_bytes": 442052,
+      "tags": [
+        "contact",
+        "forge",
+        "qa",
+        "sheet",
+        "vault"
+      ],
+      "commercial_safe": true
+    },
+    {
+      "id": "prop:prop_001_napoleon_bicorne_hat",
+      "path": "remotion/public/vault/props_png/prop_001_napoleon_bicorne_hat.png",
+      "category": "prop",
+      "ext": ".png",
+      "size_bytes": 399721,
+      "tags": [
+        "001",
+        "bicorne",
+        "hat",
+        "napoleon",
+        "png",
+        "prop",
+        "props",
+        "vault"
+      ],
+      "commercial_safe": true,
+      "width": 768,
+      "height": 768
+    },
+    {
+      "id": "prop:prop_002_imperial_carriage",
+      "path": "remotion/public/vault/props_png/prop_002_imperial_carriage.png",
+      "category": "prop",
+      "ext": ".png",
+      "size_bytes": 482132,
+      "tags": [
+        "002",
+        "carriage",
+        "imperial",
+        "png",
+        "prop",
+        "props",
+        "vault"
+      ],
+      "commercial_safe": true,
+      "width": 768,
+      "height": 768
+    },
+    {
+      "id": "prop:prop_003_wax_treaty_scroll",
+      "path": "remotion/public/vault/props_png/prop_003_wax_treaty_scroll.png",
+      "category": "prop",
+      "ext": ".png",
+      "size_bytes": 401427,
+      "tags": [
+        "003",
+        "png",
+        "prop",
+        "props",
+        "scroll",
+        "treaty",
+        "vault",
+        "wax"
+      ],
+      "commercial_safe": true,
+      "width": 768,
+      "height": 768
+    },
+    {
+      "id": "prop:prop_004_equestrian_riding_crop",
+      "path": "remotion/public/vault/props_png/prop_004_equestrian_riding_crop.png",
+      "category": "prop",
+      "ext": ".png",
+      "size_bytes": 183155,
+      "tags": [
+        "004",
+        "crop",
+        "equestrian",
+        "png",
+        "prop",
+        "props",
+        "riding",
+        "vault"
+      ],
+      "commercial_safe": true,
+      "width": 768,
+      "height": 768
+    },
+    {
+      "id": "prop:prop_005_french_tricolor_flag",
+      "path": "remotion/public/vault/props_png/prop_005_french_tricolor_flag.png",
+      "category": "prop",
+      "ext": ".png",
+      "size_bytes": 376275,
+      "tags": [
+        "005",
+        "flag",
+        "french",
+        "png",
+        "prop",
+        "props",
+        "tricolor",
+        "vault"
+      ],
+      "commercial_safe": true,
+      "width": 768,
+      "height": 768
+    },
+    {
+      "id": "prop:prop_006_roman_marble_column",
+      "path": "remotion/public/vault/props_png/prop_006_roman_marble_column.png",
+      "category": "prop",
+      "ext": ".png",
+      "size_bytes": 243272,
+      "tags": [
+        "006",
+        "column",
+        "marble",
+        "png",
+        "prop",
+        "props",
+        "roman",
+        "vault"
+      ],
+      "commercial_safe": true,
+      "width": 768,
+      "height": 768
+    },
+    {
+      "id": "prop:prop_007_pantheon_dome_cutaway",
+      "path": "remotion/public/vault/props_png/prop_007_pantheon_dome_cutaway.png",
+      "category": "prop",
+      "ext": ".png",
+      "size_bytes": 758765,
+      "tags": [
+        "007",
+        "cutaway",
+        "dome",
+        "pantheon",
+        "png",
+        "prop",
+        "props",
+        "vault"
+      ],
+      "commercial_safe": true,
+      "width": 768,
+      "height": 768
+    },
+    {
+      "id": "prop:prop_008_roman_aqueduct_arch",
+      "path": "remotion/public/vault/props_png/prop_008_roman_aqueduct_arch.png",
+      "category": "prop",
+      "ext": ".png",
+      "size_bytes": 538306,
+      "tags": [
+        "008",
+        "aqueduct",
+        "arch",
+        "png",
+        "prop",
+        "props",
+        "roman",
+        "vault"
+      ],
+      "commercial_safe": true,
+      "width": 768,
+      "height": 768
+    },
+    {
+      "id": "prop:prop_02_fluffy_rabbit",
+      "path": "remotion/public/vault/props_png/prop_02_fluffy_rabbit.png",
+      "category": "prop",
+      "ext": ".png",
+      "size_bytes": 430023,
+      "tags": [
+        "02",
+        "fluffy",
+        "png",
+        "prop",
+        "props",
+        "rabbit",
+        "vault"
+      ],
+      "commercial_safe": true,
+      "width": 768,
+      "height": 768
+    },
+    {
+      "id": "prop:prop_03_wild_hare",
+      "path": "remotion/public/vault/props_png/prop_03_wild_hare.png",
+      "category": "prop",
+      "ext": ".png",
+      "size_bytes": 470184,
+      "tags": [
+        "03",
+        "hare",
+        "png",
+        "prop",
+        "props",
+        "vault",
+        "wild"
+      ],
+      "commercial_safe": true,
+      "width": 768,
+      "height": 768
+    },
+    {
+      "id": "prop:prop_08_pantheon_dome",
+      "path": "remotion/public/vault/props_png/prop_08_pantheon_dome.png",
+      "category": "prop",
+      "ext": ".png",
+      "size_bytes": 903803,
+      "tags": [
+        "08",
+        "dome",
+        "pantheon",
+        "png",
+        "prop",
+        "props",
+        "vault"
+      ],
+      "commercial_safe": true,
+      "width": 768,
+      "height": 768
+    },
+    {
+      "id": "prop:prop_11_rusted_rebar",
+      "path": "remotion/public/vault/props_png/prop_11_rusted_rebar.png",
+      "category": "prop",
+      "ext": ".png",
+      "size_bytes": 492829,
+      "tags": [
+        "11",
+        "png",
+        "prop",
+        "props",
+        "rebar",
+        "rusted",
+        "vault"
+      ],
+      "commercial_safe": true,
+      "width": 768,
+      "height": 768
+    },
+    {
+      "id": "prop:prop_001_napoleon_bicorne_hat",
+      "path": "remotion/public/vault/props_svg/prop_001_napoleon_bicorne_hat.svg",
+      "category": "prop",
+      "ext": ".svg",
+      "size_bytes": 27571,
+      "tags": [
+        "001",
+        "bicorne",
+        "hat",
+        "napoleon",
+        "prop",
+        "props",
+        "svg",
+        "vault"
+      ],
+      "commercial_safe": true
+    },
+    {
+      "id": "prop:prop_002_imperial_carriage",
+      "path": "remotion/public/vault/props_svg/prop_002_imperial_carriage.svg",
+      "category": "prop",
+      "ext": ".svg",
+      "size_bytes": 26071,
+      "tags": [
+        "002",
+        "carriage",
+        "imperial",
+        "prop",
+        "props",
+        "svg",
+        "vault"
+      ],
+      "commercial_safe": true
+    },
+    {
+      "id": "prop:prop_003_wax_treaty_scroll",
+      "path": "remotion/public/vault/props_svg/prop_003_wax_treaty_scroll.svg",
+      "category": "prop",
+      "ext": ".svg",
+      "size_bytes": 34319,
+      "tags": [
+        "003",
+        "prop",
+        "props",
+        "scroll",
+        "svg",
+        "treaty",
+        "vault",
+        "wax"
+      ],
+      "commercial_safe": true
+    },
+    {
+      "id": "prop:prop_004_equestrian_riding_crop",
+      "path": "remotion/public/vault/props_svg/prop_004_equestrian_riding_crop.svg",
+      "category": "prop",
+      "ext": ".svg",
+      "size_bytes": 17795,
+      "tags": [
+        "004",
+        "crop",
+        "equestrian",
+        "prop",
+        "props",
+        "riding",
+        "svg",
+        "vault"
+      ],
+      "commercial_safe": true
+    },
+    {
+      "id": "prop:prop_005_french_tricolor_flag",
+      "path": "remotion/public/vault/props_svg/prop_005_french_tricolor_flag.svg",
+      "category": "prop",
+      "ext": ".svg",
+      "size_bytes": 23626,
+      "tags": [
+        "005",
+        "flag",
+        "french",
+        "prop",
+        "props",
+        "svg",
+        "tricolor",
+        "vault"
+      ],
+      "commercial_safe": true
+    },
+    {
+      "id": "prop:prop_006_roman_marble_column",
+      "path": "remotion/public/vault/props_svg/prop_006_roman_marble_column.svg",
+      "category": "prop",
+      "ext": ".svg",
+      "size_bytes": 21755,
+      "tags": [
+        "006",
+        "column",
+        "marble",
+        "prop",
+        "props",
+        "roman",
+        "svg",
+        "vault"
+      ],
+      "commercial_safe": true
+    },
+    {
+      "id": "prop:prop_007_pantheon_dome_cutaway",
+      "path": "remotion/public/vault/props_svg/prop_007_pantheon_dome_cutaway.svg",
+      "category": "prop",
+      "ext": ".svg",
+      "size_bytes": 36882,
+      "tags": [
+        "007",
+        "cutaway",
+        "dome",
+        "pantheon",
+        "prop",
+        "props",
+        "svg",
+        "vault"
+      ],
+      "commercial_safe": true
+    },
+    {
+      "id": "prop:prop_008_roman_aqueduct_arch",
+      "path": "remotion/public/vault/props_svg/prop_008_roman_aqueduct_arch.svg",
+      "category": "prop",
+      "ext": ".svg",
+      "size_bytes": 29506,
+      "tags": [
+        "008",
+        "aqueduct",
+        "arch",
+        "prop",
+        "props",
+        "roman",
+        "svg",
+        "vault"
+      ],
+      "commercial_safe": true
+    },
+    {
+      "id": "prop:prop_02_fluffy_rabbit",
+      "path": "remotion/public/vault/props_svg/prop_02_fluffy_rabbit.svg",
+      "category": "prop",
+      "ext": ".svg",
+      "size_bytes": 34758,
+      "tags": [
+        "02",
+        "fluffy",
+        "prop",
+        "props",
+        "rabbit",
+        "svg",
+        "vault"
+      ],
+      "commercial_safe": true
+    },
+    {
+      "id": "prop:prop_03_wild_hare",
+      "path": "remotion/public/vault/props_svg/prop_03_wild_hare.svg",
+      "category": "prop",
+      "ext": ".svg",
+      "size_bytes": 42929,
+      "tags": [
+        "03",
+        "hare",
+        "prop",
+        "props",
+        "svg",
+        "vault",
+        "wild"
+      ],
+      "commercial_safe": true
+    },
+    {
+      "id": "prop:prop_08_pantheon_dome",
+      "path": "remotion/public/vault/props_svg/prop_08_pantheon_dome.svg",
+      "category": "prop",
+      "ext": ".svg",
+      "size_bytes": 41883,
+      "tags": [
+        "08",
+        "dome",
+        "pantheon",
+        "prop",
+        "props",
+        "svg",
+        "vault"
+      ],
+      "commercial_safe": true
+    },
+    {
+      "id": "prop:prop_11_rusted_rebar",
+      "path": "remotion/public/vault/props_svg/prop_11_rusted_rebar.svg",
+      "category": "prop",
+      "ext": ".svg",
+      "size_bytes": 42768,
+      "tags": [
+        "11",
+        "prop",
+        "props",
+        "rebar",
+        "rusted",
+        "svg",
+        "vault"
+      ],
+      "commercial_safe": true
+    },
+    {
+      "id": "sfx:bass_drop",
+      "path": "remotion/public/sfx/bass_drop.wav",
+      "category": "sfx",
+      "ext": ".wav",
+      "size_bytes": 124878,
+      "tags": [
+        "bass",
+        "drop",
+        "sfx"
+      ],
+      "commercial_safe": true,
+      "duration_sec": 1.3
+    },
+    {
+      "id": "sfx:crystal_chime",
+      "path": "remotion/public/sfx/crystal_chime.wav",
+      "category": "sfx",
+      "ext": ".wav",
+      "size_bytes": 144078,
+      "tags": [
+        "chime",
+        "crystal",
+        "sfx"
+      ],
+      "commercial_safe": true,
+      "duration_sec": 1.5
+    },
+    {
+      "id": "sfx:fire_roar",
+      "path": "remotion/public/sfx/fire_roar.wav",
+      "category": "sfx",
+      "ext": ".wav",
+      "size_bytes": 230478,
+      "tags": [
+        "fire",
+        "roar",
+        "sfx"
+      ],
+      "commercial_safe": true,
+      "duration_sec": 2.4
+    },
+    {
+      "id": "sfx:footstep",
+      "path": "remotion/public/sfx/footstep.wav",
+      "category": "sfx",
+      "ext": ".wav",
+      "size_bytes": 8718,
+      "tags": [
+        "footstep",
+        "sfx"
+      ],
+      "commercial_safe": true,
+      "duration_sec": 0.09
+    },
+    {
+      "id": "sfx:impact",
+      "path": "remotion/public/sfx/impact.wav",
+      "category": "sfx",
+      "ext": ".wav",
+      "size_bytes": 62478,
+      "tags": [
+        "impact",
+        "sfx"
+      ],
+      "commercial_safe": true,
+      "duration_sec": 0.65
+    },
+    {
+      "id": "sfx:pop",
+      "path": "remotion/public/sfx/pop.wav",
+      "category": "sfx",
+      "ext": ".wav",
+      "size_bytes": 9678,
+      "tags": [
+        "pop",
+        "sfx"
+      ],
+      "commercial_safe": true,
+      "duration_sec": 0.1
+    },
+    {
+      "id": "sfx:rain_pour",
+      "path": "remotion/public/sfx/rain_pour.wav",
+      "category": "sfx",
+      "ext": ".wav",
+      "size_bytes": 288078,
+      "tags": [
+        "pour",
+        "rain",
+        "sfx"
+      ],
+      "commercial_safe": true,
+      "duration_sec": 3.0
+    },
+    {
+      "id": "sfx:riser",
+      "path": "remotion/public/sfx/riser.wav",
+      "category": "sfx",
+      "ext": ".wav",
+      "size_bytes": 211278,
+      "tags": [
+        "riser",
+        "sfx"
+      ],
+      "commercial_safe": true,
+      "duration_sec": 2.2
+    },
+    {
+      "id": "sfx:stone_crack",
+      "path": "remotion/public/sfx/stone_crack.wav",
+      "category": "sfx",
+      "ext": ".wav",
+      "size_bytes": 86478,
+      "tags": [
+        "crack",
+        "sfx",
+        "stone"
+      ],
+      "commercial_safe": true,
+      "duration_sec": 0.9
+    },
+    {
+      "id": "sfx:tick",
+      "path": "remotion/public/sfx/tick.wav",
+      "category": "sfx",
+      "ext": ".wav",
+      "size_bytes": 3918,
+      "tags": [
+        "sfx",
+        "tick"
+      ],
+      "commercial_safe": true,
+      "duration_sec": 0.04
+    },
+    {
+      "id": "sfx:whip_whoosh",
+      "path": "remotion/public/sfx/whip_whoosh.wav",
+      "category": "sfx",
+      "ext": ".wav",
+      "size_bytes": 38478,
+      "tags": [
+        "sfx",
+        "whip",
+        "whoosh"
+      ],
+      "commercial_safe": true,
+      "duration_sec": 0.4
+    },
+    {
+      "id": "sfx:whoosh",
+      "path": "remotion/public/sfx/whoosh.wav",
+      "category": "sfx",
+      "ext": ".wav",
+      "size_bytes": 43278,
+      "tags": [
+        "sfx",
+        "whoosh"
+      ],
+      "commercial_safe": true,
+      "duration_sec": 0.45
+    }
+  ]
+}

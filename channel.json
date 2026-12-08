@@ -1,0 +1,13 @@
+{
+  "channel_name": "HISTORY VAULT",
+  "watermark": {
+    "text": "@HISTORYVAULT",
+    "opacity": 0.42,
+    "position": "top-left"
+  },
+  "end_card": {
+    "verb": "COMMENT",
+    "keyword": "VAULT",
+    "subtext": "for the full untold story"
+  }
+}

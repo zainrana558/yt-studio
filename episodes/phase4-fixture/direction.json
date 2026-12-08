@@ -1,0 +1,30 @@
+{
+  "episodeSlug": "phase4-fixture",
+  "title": "Phase 4 Nine-Archetype Fixture",
+  "genre": "history",
+  "theme": "archival_history",
+  "motionProfile": "snappy_comic",
+  "hostMode": "costumed",
+  "costumeSkin": "archival_vest",
+  "enableBoil": false,
+  "thumbnail": {
+    "variantA": {
+      "hookText": "LOST TO BUNNIES",
+      "accentWord": "BUNNIES",
+      "propSlug": "prop_02_fluffy_rabbit",
+      "emotion": "shock"
+    },
+    "variantB": {
+      "hookText": "1,000 RABBITS WON",
+      "accentWord": "1,000",
+      "propSlug": "prop_01_bicorne_hat",
+      "emotion": "excited"
+    },
+    "variantC": {
+      "hookText": "EMPEROR RETREATED!",
+      "accentWord": "RETREATED!",
+      "propSlug": "prop_05_imperial_carriage",
+      "emotion": "smug"
+    }
+  }
+}

@@ -1,0 +1,65 @@
+[
+  {
+    "id": "l01",
+    "speaker": "narrator",
+    "beat_type": "hook",
+    "delivery": "high_energy_hook",
+    "display_text": "In 1807, Napoleon Bonaparte lost a real battle to a swarm of fluffy rabbits!"
+  },
+  {
+    "id": "l02",
+    "speaker": "narrator",
+    "beat_type": "setup",
+    "delivery": "deadpan_comic",
+    "display_text": "Fresh off signing the Treaties of Tilsit across Europe, the Emperor wanted a grand celebration hunt."
+  },
+  {
+    "id": "l03",
+    "speaker": "napoleon",
+    "beat_type": "setup",
+    "delivery": "neutral",
+    "display_text": "Alexandre Berthier! Bring me a thousand wild hares for my glorious victory!"
+  },
+  {
+    "id": "l04",
+    "speaker": "narrator",
+    "beat_type": "twist",
+    "delivery": "dramatic_drop",
+    "display_text": "Berthier obeyed, except he made one hilarious mistake."
+  },
+  {
+    "id": "l05",
+    "speaker": "berthier",
+    "beat_type": "twist",
+    "delivery": "panic",
+    "display_text": "Wait, I bought cheap tame farm rabbits instead of wild hares!"
+  },
+  {
+    "id": "l06",
+    "speaker": "narrator",
+    "beat_type": "payoff",
+    "delivery": "deadpan_comic",
+    "display_text": "Wild hares run away from humans. Tame rabbits think humans mean dinner."
+  },
+  {
+    "id": "l07",
+    "speaker": "farm_rabbit",
+    "beat_type": "payoff",
+    "delivery": "fast_chaos",
+    "display_text": "Carrots! Charge straight for the tiny Emperor's boots!"
+  },
+  {
+    "id": "l08",
+    "speaker": "narrator",
+    "beat_type": "payoff",
+    "delivery": "fast_chaos",
+    "display_text": "When the cages opened, a furry avalanche stampeded straight over Napoleon, forcing him to retreat into his carriage,"
+  },
+  {
+    "id": "l09",
+    "speaker": "narrator",
+    "beat_type": "loop",
+    "delivery": "high_energy_hook",
+    "display_text": "which is the unbelievable reason why"
+  }
+]

@@ -1,0 +1,175 @@
+{
+  "description": "Missing voice forge queue auto-populated by scripts/voice_resolver.py when an exact voice/accent/species/delivery state is absent from assets/voice_bank/.",
+  "missing_voices": [
+    {
+      "speaker": "narrator",
+      "gender": "male",
+      "age": "adult",
+      "species": "human",
+      "accent": "british_rp",
+      "archetype": "storyteller",
+      "delivery": "hook",
+      "reason": "missing_safetensors_state"
+    },
+    {
+      "speaker": "narrator",
+      "gender": "male",
+      "age": "adult",
+      "species": "human",
+      "accent": "british_rp",
+      "archetype": "storyteller",
+      "delivery": "whisper",
+      "reason": "missing_safetensors_state"
+    },
+    {
+      "speaker": "napoleon",
+      "gender": "male",
+      "age": "adult",
+      "species": "human",
+      "accent": "french",
+      "archetype": "ruler",
+      "delivery": "neutral",
+      "reason": "missing_safetensors_state"
+    },
+    {
+      "speaker": "narrator",
+      "gender": "male",
+      "age": "adult",
+      "species": "human",
+      "accent": "british_rp",
+      "archetype": "storyteller",
+      "delivery": "slow",
+      "reason": "missing_safetensors_state"
+    },
+    {
+      "speaker": "berthier",
+      "gender": "male",
+      "age": "adult",
+      "species": "human",
+      "accent": "british_rp",
+      "archetype": "clerk",
+      "delivery": "deadpan",
+      "reason": "missing_safetensors_state"
+    },
+    {
+      "speaker": "rabbit",
+      "gender": "neutral",
+      "age": "adult",
+      "species": "small_animal",
+      "accent": "neutral_us",
+      "archetype": "hyper_sidekick",
+      "delivery": "fast",
+      "reason": "missing_safetensors_state"
+    },
+    {
+      "speaker": "napoleon",
+      "gender": "male",
+      "age": "adult",
+      "species": "human",
+      "accent": "french",
+      "archetype": "ruler",
+      "delivery": "slow",
+      "reason": "no_exact_tag_match"
+    },
+    {
+      "speaker": "narrator",
+      "gender": "male",
+      "age": "adult",
+      "species": "human",
+      "accent": "british_rp",
+      "archetype": "storyteller",
+      "delivery": "deadpan",
+      "reason": "missing_safetensors_state"
+    },
+    {
+      "speaker": "napoleon",
+      "gender": "neutral",
+      "age": "adult",
+      "species": "human",
+      "accent": "neutral_us",
+      "archetype": "storyteller",
+      "delivery": "neutral",
+      "reason": "missing_safetensors_state"
+    },
+    {
+      "speaker": "berthier",
+      "gender": "neutral",
+      "age": "adult",
+      "species": "human",
+      "accent": "neutral_us",
+      "archetype": "storyteller",
+      "delivery": "panic",
+      "reason": "no_exact_tag_match"
+    },
+    {
+      "speaker": "farm_rabbit",
+      "gender": "neutral",
+      "age": "adult",
+      "species": "human",
+      "accent": "neutral_us",
+      "archetype": "storyteller",
+      "delivery": "fast",
+      "reason": "no_exact_tag_match"
+    },
+    {
+      "speaker": "narrator",
+      "gender": "male",
+      "age": "adult",
+      "species": "human",
+      "accent": "british_rp",
+      "archetype": "storyteller",
+      "delivery": "fast",
+      "reason": "missing_safetensors_state"
+    },
+    {
+      "speaker": "berthier",
+      "gender": "male",
+      "age": "adult",
+      "species": "human",
+      "accent": "british_rp",
+      "archetype": "clerk",
+      "delivery": "panic",
+      "reason": "no_exact_tag_match"
+    },
+    {
+      "speaker": "farm_rabbit",
+      "gender": "neutral",
+      "age": "young",
+      "species": "small_animal",
+      "accent": "neutral_us",
+      "archetype": "hyper_sidekick",
+      "delivery": "fast",
+      "reason": "missing_safetensors_state"
+    },
+    {
+      "speaker": "narrator",
+      "gender": "male",
+      "age": "adult",
+      "species": "human",
+      "accent": "british_rp",
+      "archetype": "storyteller",
+      "delivery": "neutral",
+      "reason": "missing_safetensors_state"
+    },
+    {
+      "speaker": "roman_builder",
+      "gender": "male",
+      "age": "elderly",
+      "species": "human",
+      "accent": "italian",
+      "archetype": "storyteller",
+      "delivery": "slow",
+      "reason": "missing_safetensors_state"
+    },
+    {
+      "speaker": "mit_researcher",
+      "gender": "female",
+      "age": "adult",
+      "species": "human",
+      "accent": "neutral_us",
+      "archetype": "scientist",
+      "delivery": "neutral",
+      "reason": "missing_safetensors_state"
+    }
+  ]
+}

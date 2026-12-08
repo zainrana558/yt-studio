@@ -1,0 +1,121 @@
+{
+  "voice_lufs": -16.0,
+  "music": {
+    "style": "playful marimba and pizzicato military march, 105 bpm",
+    "enter_shot": 5,
+    "bed_db_under_voice": -22.0,
+    "duck_db_on_voice": -12.0,
+    "dropout_on_phrase": {
+      "phrase": "And lost",
+      "duration_sec": 0.3
+    },
+    "fade_out_final_sec": 1.0
+  },
+  "sfx_peak_db": -20.0,
+  "sfx_events": [
+    {
+      "shot": 1,
+      "sfx": "low_brass_stinger"
+    },
+    {
+      "shot": 2,
+      "sfx": "trombone_wah"
+    },
+    {
+      "shot": 3,
+      "sfx": "emu_boom_stomps"
+    },
+    {
+      "shot": 4,
+      "sfx": "sad_harmonica"
+    },
+    {
+      "shot": 5,
+      "sfx": "marimba_march_in"
+    },
+    {
+      "shot": 6,
+      "sfx": "stamp_thunk"
+    },
+    {
+      "shot": 7,
+      "sfx": "three_pops"
+    },
+    {
+      "shot": 8,
+      "sfx": "tiny_bugle"
+    },
+    {
+      "shot": 9,
+      "sfx": "dust_whoosh"
+    },
+    {
+      "shot": 10,
+      "sfx": "soft_march_drums"
+    },
+    {
+      "shot": 11,
+      "sfx": "bonk"
+    },
+    {
+      "shot": 12,
+      "sfx": "click_scratch"
+    },
+    {
+      "shot": 13,
+      "sfx": "whoosh"
+    },
+    {
+      "shot": 14,
+      "sfx": "fast_footsteps"
+    },
+    {
+      "shot": 15,
+      "sfx": "engine_sputter"
+    },
+    {
+      "shot": 16,
+      "sfx": "rattle_boing"
+    },
+    {
+      "shot": 17,
+      "sfx": "page_flips"
+    },
+    {
+      "shot": 18,
+      "sfx": "sad_trombone_short"
+    },
+    {
+      "shot": 19,
+      "sfx": "paper_whoosh"
+    },
+    {
+      "shot": 20,
+      "sfx": "sad_harmonica"
+    },
+    {
+      "shot": 21,
+      "sfx": "crunch"
+    },
+    {
+      "shot": 22,
+      "sfx": "engine"
+    },
+    {
+      "shot": 23,
+      "sfx": "number_pops"
+    },
+    {
+      "shot": 24,
+      "sfx": "ding"
+    },
+    {
+      "shot": 25,
+      "sfx": "whoosh"
+    },
+    {
+      "shot": 26,
+      "sfx": "emu_boom_stinger"
+    }
+  ]
+}

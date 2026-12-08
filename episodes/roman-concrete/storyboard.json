@@ -1,0 +1,212 @@
+{
+  "id": "roman-concrete",
+  "title": "Why Roman Concrete Heals Itself After 2,000 Years",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationSec": 56.852,
+  "beats": [
+    {
+      "id": "rc_01_map",
+      "archetype": "MapCampaignScene",
+      "startSec": 0.0,
+      "endSec": 5.615,
+      "framing": "offscreen",
+      "emotion": "explaining",
+      "verb": "explain_one_hand",
+      "beat_type": "hook",
+      "camera_move": "pushIn",
+      "transition_in": "cut",
+      "params": {
+        "region": "mediterranean",
+        "headline": "ROME \u00b7 POZZUOLI",
+        "highlightIds": [
+          "380"
+        ],
+        "routeWaypoints": [
+          [
+            12.49,
+            41.9
+          ],
+          [
+            14.12,
+            40.82
+          ]
+        ],
+        "pins": [
+          {
+            "name": "ROME",
+            "coords": [
+              12.49,
+              41.9
+            ],
+            "revealAt": 0.05
+          },
+          {
+            "name": "POZZUOLI",
+            "coords": [
+              14.12,
+              40.82
+            ],
+            "revealAt": 0.6
+          }
+        ]
+      }
+    },
+    {
+      "id": "rc_02_counter",
+      "archetype": "EscalatingCounterScene",
+      "startSec": 5.615,
+      "endSec": 11.23,
+      "framing": "waistUp",
+      "emotion": "excited",
+      "verb": "point_reveal",
+      "beat_type": "setup",
+      "camera_move": "pushIn",
+      "transition_in": "zoomPush",
+      "params": {
+        "targetNumber": 2000,
+        "suffix": " YRS",
+        "subtitle": "STILL STANDING STRONG",
+        "propSlug": "prop_08_pantheon_dome",
+        "propPrompt": "roman pantheon architectural dome",
+        "propCount": 4
+      }
+    },
+    {
+      "id": "rc_03_split",
+      "archetype": "SplitContrastScene",
+      "startSec": 11.23,
+      "endSec": 16.845,
+      "framing": "offscreen",
+      "emotion": "skeptical",
+      "verb": "chin_think",
+      "beat_type": "setup",
+      "camera_move": "hold",
+      "transition_in": "whipPan",
+      "params": {
+        "leftTitle": "MODERN PIER",
+        "leftSubtitle": "RUSTS IN 50 YRS",
+        "leftPropSlug": "prop_11_rusted_rebar",
+        "rightTitle": "ROMAN HARBOR",
+        "rightSubtitle": "GROWS STRONGER",
+        "rightPropSlug": "prop_08_pantheon_dome",
+        "diagonal": false,
+        "stampText": "40X LONGER"
+      }
+    },
+    {
+      "id": "rc_04_builder",
+      "archetype": "CharacterConfrontationScene",
+      "startSec": 16.845,
+      "endSec": 23.162,
+      "framing": "full",
+      "emotion": "explaining",
+      "verb": "explain_one_hand",
+      "beat_type": "setup",
+      "camera_move": "panLeft",
+      "transition_in": "cut",
+      "castIds": [
+        "roman_builder"
+      ],
+      "castVerbs": [
+        "point_reveal"
+      ],
+      "params": {
+        "headline": "VOLCANIC ASH + QUICKLIME"
+      }
+    },
+    {
+      "id": "rc_05_twist",
+      "archetype": "FreezeFrameTwistScene",
+      "startSec": 23.162,
+      "endSec": 29.479,
+      "framing": "waistUp",
+      "emotion": "shock",
+      "verb": "double_take_shock",
+      "beat_type": "twist",
+      "camera_move": "pushIn",
+      "transition_in": "zoomPush",
+      "params": {
+        "stampText": "NOT A MISTAKE!",
+        "sublabel": "HOT-MIXED SELF-HEALING LIME CLASTS",
+        "sepia": false
+      }
+    },
+    {
+      "id": "rc_06_cutaway",
+      "archetype": "DiagramCutawayScene",
+      "startSec": 29.479,
+      "endSec": 37.199,
+      "framing": "offscreen",
+      "emotion": "explaining",
+      "verb": "point_reveal",
+      "beat_type": "payoff",
+      "camera_move": "pushIn",
+      "transition_in": "zoomPush",
+      "params": {
+        "headline": "SELF-HEALING CRYSTAL MATRIX",
+        "calloutLeft": "WATER DISSOLVES LIME",
+        "calloutRight": "CRACK SEALS IN WEEKS",
+        "loupeLabel": "CRYSTAL MORPH"
+      }
+    },
+    {
+      "id": "rc_07_researcher",
+      "archetype": "CharacterConfrontationScene",
+      "startSec": 37.199,
+      "endSec": 44.218,
+      "framing": "full",
+      "emotion": "excited",
+      "verb": "explain_one_hand",
+      "beat_type": "payoff",
+      "camera_move": "panRight",
+      "transition_in": "whipPan",
+      "castIds": [
+        "mit_researcher"
+      ],
+      "castVerbs": [
+        "explain_one_hand"
+      ],
+      "params": {
+        "headline": "MIT 2023 BREAKTHROUGH"
+      }
+    },
+    {
+      "id": "rc_08_blueprint",
+      "archetype": "DocumentRevealScene",
+      "startSec": 44.218,
+      "endSec": 51.237,
+      "framing": "offscreen",
+      "emotion": "smug",
+      "verb": "arms_crossed_smug",
+      "beat_type": "payoff",
+      "camera_move": "pullOut",
+      "transition_in": "whipPan",
+      "params": {
+        "heading": "MARINE CRYSTAL FORMULA",
+        "subheading": "SCIENCE ADVANCES \u00b7 2023",
+        "lines": [
+          "Hot-mixed reactive quicklime",
+          "Seawater grows Al-tobermorite",
+          "Zero rusting steel rebar"
+        ],
+        "stampText": "VERIFIED",
+        "style": "blueprint"
+      }
+    },
+    {
+      "id": "rc_09_loop",
+      "archetype": "ReactionPunchlineScene",
+      "startSec": 51.237,
+      "endSec": 56.852,
+      "framing": "closeupBust",
+      "emotion": "excited",
+      "verb": "nod_confident",
+      "beat_type": "loop",
+      "camera_move": "hold",
+      "transition_in": "cut",
+      "params": {}
+    }
+  ]
+}

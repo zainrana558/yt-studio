@@ -1,0 +1,563 @@
+{
+  "format": "openbone",
+  "version": 1,
+  "name": "human_base",
+  "width": 480,
+  "height": 520,
+  "originX": 240,
+  "originY": 460,
+  "background": null,
+  "fps": 30,
+  "images": [],
+  "skeleton": {
+    "bones": [
+      {
+        "id": "bone_5ka5u01",
+        "name": "root",
+        "parent": null,
+        "length": 0,
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "shearX": 0,
+        "shearY": 0,
+        "inherit": "normal"
+      },
+      {
+        "id": "b_pelvis",
+        "name": "pelvis",
+        "parent": "bone_5ka5u01",
+        "x": 0,
+        "y": 150,
+        "length": 40,
+        "rotation": 90,
+        "scaleX": 1,
+        "scaleY": 1,
+        "shearX": 0,
+        "shearY": 0,
+        "inherit": "normal"
+      },
+      {
+        "id": "b_torso",
+        "name": "torso",
+        "parent": "b_pelvis",
+        "x": 40,
+        "y": 0,
+        "length": 105,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "shearX": 0,
+        "shearY": 0,
+        "inherit": "normal"
+      },
+      {
+        "id": "b_head",
+        "name": "head",
+        "parent": "b_torso",
+        "x": 105,
+        "y": 0,
+        "length": 95,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "shearX": 0,
+        "shearY": 0,
+        "inherit": "normal"
+      },
+      {
+        "id": "b_arm_l_up",
+        "name": "arm_l_up",
+        "parent": "b_torso",
+        "x": 90,
+        "y": 48,
+        "length": 66,
+        "rotation": -155,
+        "scaleX": 1,
+        "scaleY": 1,
+        "shearX": 0,
+        "shearY": 0,
+        "inherit": "normal"
+      },
+      {
+        "id": "b_arm_l_lo",
+        "name": "arm_l_lo",
+        "parent": "b_arm_l_up",
+        "x": 66,
+        "y": 0,
+        "length": 62,
+        "rotation": 18,
+        "scaleX": 1,
+        "scaleY": 1,
+        "shearX": 0,
+        "shearY": 0,
+        "inherit": "normal"
+      },
+      {
+        "id": "b_arm_r_up",
+        "name": "arm_r_up",
+        "parent": "b_torso",
+        "x": 90,
+        "y": -48,
+        "length": 66,
+        "rotation": 155,
+        "scaleX": 1,
+        "scaleY": 1,
+        "shearX": 0,
+        "shearY": 0,
+        "inherit": "normal"
+      },
+      {
+        "id": "b_arm_r_lo",
+        "name": "arm_r_lo",
+        "parent": "b_arm_r_up",
+        "x": 66,
+        "y": 0,
+        "length": 62,
+        "rotation": -18,
+        "scaleX": 1,
+        "scaleY": 1,
+        "shearX": 0,
+        "shearY": 0,
+        "inherit": "normal"
+      },
+      {
+        "id": "b_leg_l_up",
+        "name": "leg_l_up",
+        "parent": "b_pelvis",
+        "x": 0,
+        "y": 24,
+        "length": 72,
+        "rotation": -172,
+        "scaleX": 1,
+        "scaleY": 1,
+        "shearX": 0,
+        "shearY": 0,
+        "inherit": "normal"
+      },
+      {
+        "id": "b_leg_l_lo",
+        "name": "leg_l_lo",
+        "parent": "b_leg_l_up",
+        "x": 72,
+        "y": 0,
+        "length": 72,
+        "rotation": -10,
+        "scaleX": 1,
+        "scaleY": 1,
+        "shearX": 0,
+        "shearY": 0,
+        "inherit": "normal"
+      },
+      {
+        "id": "b_leg_r_up",
+        "name": "leg_r_up",
+        "parent": "b_pelvis",
+        "x": 0,
+        "y": -24,
+        "length": 72,
+        "rotation": 172,
+        "scaleX": 1,
+        "scaleY": 1,
+        "shearX": 0,
+        "shearY": 0,
+        "inherit": "normal"
+      },
+      {
+        "id": "b_leg_r_lo",
+        "name": "leg_r_lo",
+        "parent": "b_leg_r_up",
+        "x": 72,
+        "y": 0,
+        "length": 72,
+        "rotation": 10,
+        "scaleX": 1,
+        "scaleY": 1,
+        "shearX": 0,
+        "shearY": 0,
+        "inherit": "normal"
+      },
+      {
+        "id": "b_ik_foot_l",
+        "name": "ik_foot_l",
+        "parent": "bone_5ka5u01",
+        "x": -28,
+        "y": 8,
+        "length": 20,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "shearX": 0,
+        "shearY": 0,
+        "inherit": "normal"
+      },
+      {
+        "id": "b_ik_foot_r",
+        "name": "ik_foot_r",
+        "parent": "bone_5ka5u01",
+        "x": 28,
+        "y": 8,
+        "length": 20,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "shearX": 0,
+        "shearY": 0,
+        "inherit": "normal"
+      },
+      {
+        "id": "b_ik_hand_l",
+        "name": "ik_hand_l",
+        "parent": "bone_5ka5u01",
+        "x": -95,
+        "y": 220,
+        "length": 16,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "shearX": 0,
+        "shearY": 0,
+        "inherit": "normal"
+      },
+      {
+        "id": "b_ik_hand_r",
+        "name": "ik_hand_r",
+        "parent": "bone_5ka5u01",
+        "x": 95,
+        "y": 220,
+        "length": 16,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "shearX": 0,
+        "shearY": 0,
+        "inherit": "normal"
+      },
+      {
+        "id": "b_coat_tail",
+        "name": "coat_tail",
+        "parent": "b_pelvis",
+        "x": -8,
+        "y": 0,
+        "length": 78,
+        "rotation": 180,
+        "scaleX": 1,
+        "scaleY": 1,
+        "shearX": 0,
+        "shearY": 0,
+        "inherit": "normal"
+      },
+      {
+        "id": "b_scarf_1",
+        "name": "scarf_1",
+        "parent": "b_torso",
+        "x": 96,
+        "y": 22,
+        "length": 48,
+        "rotation": 165,
+        "scaleX": 1,
+        "scaleY": 1,
+        "shearX": 0,
+        "shearY": 0,
+        "inherit": "normal"
+      },
+      {
+        "id": "b_scarf_2",
+        "name": "scarf_2",
+        "parent": "b_scarf_1",
+        "x": 48,
+        "y": 0,
+        "length": 44,
+        "rotation": 10,
+        "scaleX": 1,
+        "scaleY": 1,
+        "shearX": 0,
+        "shearY": 0,
+        "inherit": "normal"
+      }
+    ],
+    "slots": [
+      {
+        "id": "s_coat",
+        "name": "coat",
+        "bone": "b_coat_tail",
+        "color": "#2E5B9A",
+        "attachment": "coat",
+        "blend": "normal"
+      },
+      {
+        "id": "s_torso",
+        "name": "torso",
+        "bone": "b_torso",
+        "color": "#2E5B9A",
+        "attachment": "torso",
+        "blend": "normal"
+      },
+      {
+        "id": "s_head",
+        "name": "head",
+        "bone": "b_head",
+        "color": "#FFF4E4",
+        "attachment": "head",
+        "blend": "normal"
+      },
+      {
+        "id": "s_scarf",
+        "name": "scarf",
+        "bone": "b_scarf_1",
+        "color": "#D95D39",
+        "attachment": "scarf",
+        "blend": "normal"
+      }
+    ],
+    "skins": [
+      {
+        "id": "skin_default",
+        "name": "default",
+        "attachments": {
+          "s_coat": {
+            "coat": {
+              "type": "shape",
+              "name": "coat",
+              "shape": "polygon",
+              "points": [
+                0,
+                -48,
+                76,
+                -58,
+                84,
+                58,
+                0,
+                48
+              ],
+              "fill": "#2E5B9A",
+              "stroke": {
+                "color": "#221B24",
+                "width": 5,
+                "cap": "round",
+                "join": "round"
+              },
+              "closed": true
+            }
+          },
+          "s_torso": {
+            "torso": {
+              "type": "shape",
+              "name": "torso",
+              "shape": "polygon",
+              "points": [
+                -12,
+                -52,
+                108,
+                -46,
+                108,
+                46,
+                -12,
+                52
+              ],
+              "fill": "#2E5B9A",
+              "stroke": {
+                "color": "#221B24",
+                "width": 5,
+                "cap": "round",
+                "join": "round"
+              },
+              "closed": true
+            }
+          },
+          "s_head": {
+            "head": {
+              "type": "shape",
+              "name": "head",
+              "shape": "polygon",
+              "points": [
+                0,
+                -42,
+                48,
+                -52,
+                92,
+                -36,
+                98,
+                0,
+                92,
+                36,
+                48,
+                52,
+                0,
+                42
+              ],
+              "fill": "#FFF4E4",
+              "stroke": {
+                "color": "#221B24",
+                "width": 5,
+                "cap": "round",
+                "join": "round"
+              },
+              "closed": true
+            }
+          },
+          "s_scarf": {
+            "scarf": {
+              "type": "shape",
+              "name": "scarf",
+              "shape": "polygon",
+              "points": [
+                0,
+                -14,
+                52,
+                -10,
+                52,
+                10,
+                0,
+                14
+              ],
+              "fill": "#D95D39",
+              "stroke": {
+                "color": "#221B24",
+                "width": 5,
+                "cap": "round",
+                "join": "round"
+              },
+              "closed": true
+            }
+          }
+        }
+      },
+      {
+        "id": "skin_imperial",
+        "name": "imperial_general",
+        "attachments": {}
+      },
+      {
+        "id": "skin_scholar",
+        "name": "scholar_robes",
+        "attachments": {}
+      }
+    ],
+    "ik": [
+      {
+        "id": "ik_leg_l",
+        "name": "ik_leg_l",
+        "bones": [
+          "b_leg_l_up",
+          "b_leg_l_lo"
+        ],
+        "target": "b_ik_foot_l",
+        "mix": 1,
+        "bendPositive": true,
+        "softness": 4,
+        "stretch": false,
+        "compress": false
+      },
+      {
+        "id": "ik_leg_r",
+        "name": "ik_leg_r",
+        "bones": [
+          "b_leg_r_up",
+          "b_leg_r_lo"
+        ],
+        "target": "b_ik_foot_r",
+        "mix": 1,
+        "bendPositive": false,
+        "softness": 4,
+        "stretch": false,
+        "compress": false
+      },
+      {
+        "id": "ik_arm_l",
+        "name": "ik_arm_l",
+        "bones": [
+          "b_arm_l_up",
+          "b_arm_l_lo"
+        ],
+        "target": "b_ik_hand_l",
+        "mix": 0.85,
+        "bendPositive": false,
+        "softness": 3,
+        "stretch": false,
+        "compress": false
+      },
+      {
+        "id": "ik_arm_r",
+        "name": "ik_arm_r",
+        "bones": [
+          "b_arm_r_up",
+          "b_arm_r_lo"
+        ],
+        "target": "b_ik_hand_r",
+        "mix": 0.85,
+        "bendPositive": true,
+        "softness": 3,
+        "stretch": false,
+        "compress": false
+      }
+    ],
+    "transform": [],
+    "path": [],
+    "physics": [
+      {
+        "id": "phys_coat",
+        "name": "phys_coat",
+        "bone": "b_coat_tail",
+        "x": 0.2,
+        "y": 0.1,
+        "rotate": 0.85,
+        "scaleX": 0,
+        "shearX": 0.15,
+        "limit": 45,
+        "step": 0.016666666666666666,
+        "inertia": 0.8,
+        "strength": 65,
+        "damping": 0.82,
+        "massInverse": 1,
+        "wind": 0,
+        "gravity": -9.8,
+        "mix": 1
+      },
+      {
+        "id": "phys_scarf1",
+        "name": "phys_scarf1",
+        "bone": "b_scarf_1",
+        "x": 0.15,
+        "y": 0.1,
+        "rotate": 0.9,
+        "scaleX": 0,
+        "shearX": 0.1,
+        "limit": 55,
+        "step": 0.016666666666666666,
+        "inertia": 0.75,
+        "strength": 70,
+        "damping": 0.8,
+        "massInverse": 1.2,
+        "wind": 0.4,
+        "gravity": -9.8,
+        "mix": 1
+      },
+      {
+        "id": "phys_scarf2",
+        "name": "phys_scarf2",
+        "bone": "b_scarf_2",
+        "x": 0.15,
+        "y": 0.1,
+        "rotate": 0.95,
+        "scaleX": 0,
+        "shearX": 0.15,
+        "limit": 65,
+        "step": 0.016666666666666666,
+        "inertia": 0.7,
+        "strength": 60,
+        "damping": 0.78,
+        "massInverse": 1.4,
+        "wind": 0.6,
+        "gravity": -9.8,
+        "mix": 1
+      }
+    ]
+  },
+  "events": [],
+  "animations": [],
+  "stateMachines": [],
+  "scripts": []
+}

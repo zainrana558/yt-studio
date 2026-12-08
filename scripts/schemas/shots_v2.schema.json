@@ -1,0 +1,283 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "YT-Studio 3D Hybrid Shots Schema v2",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "episode_slug",
+    "title",
+    "fps",
+    "width",
+    "height",
+    "duration_sec",
+    "shots"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "2.0"
+    },
+    "episode_slug": {
+      "type": "string",
+      "minLength": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "fps": {
+      "type": "integer",
+      "const": 30
+    },
+    "width": {
+      "type": "integer",
+      "const": 720
+    },
+    "height": {
+      "type": "integer",
+      "const": 1280
+    },
+    "duration_sec": {
+      "type": "number",
+      "minimum": 1.0,
+      "maximum": 120.0
+    },
+    "audio": {
+      "type": "object",
+      "properties": {
+        "vo": {
+          "type": "string"
+        },
+        "music": {
+          "type": "string"
+        },
+        "sfx": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        }
+      }
+    },
+    "hook_card": {
+      "type": "object",
+      "required": [
+        "line1",
+        "line2",
+        "emoji"
+      ],
+      "properties": {
+        "line1": {
+          "type": "string"
+        },
+        "line2": {
+          "type": "string"
+        },
+        "emoji": {
+          "type": "string"
+        },
+        "duration_sec": {
+          "type": "number",
+          "default": 2.5
+        }
+      }
+    },
+    "end_card": {
+      "type": "object",
+      "properties": {
+        "verb": {
+          "type": "string"
+        },
+        "keyword": {
+          "type": "string"
+        },
+        "subtext": {
+          "type": "string"
+        },
+        "duration_sec": {
+          "type": "number",
+          "default": 3.0
+        }
+      }
+    },
+    "shots": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "start",
+          "end",
+          "kit",
+          "plate",
+          "camera_preset",
+          "lighting_preset",
+          "anchors",
+          "caption_chunks"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "start": {
+            "type": "number",
+            "minimum": 0
+          },
+          "end": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "kit": {
+            "type": "string",
+            "enum": [
+              "night_sky_plane",
+              "trench",
+              "castle_courtyard",
+              "desert_ruins"
+            ]
+          },
+          "plate": {
+            "type": "string"
+          },
+          "anchors_file": {
+            "type": "string"
+          },
+          "fg_matte": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "camera_preset": {
+            "type": "string",
+            "enum": [
+              "aerial_tilt",
+              "dolly_in",
+              "corridor_dolly",
+              "orbit",
+              "face_push",
+              "top_down"
+            ]
+          },
+          "lighting_preset": {
+            "type": "string",
+            "enum": [
+              "night_moon",
+              "golden_hour",
+              "lantern_night",
+              "overcast"
+            ]
+          },
+          "flash_cut_in": {
+            "type": "boolean",
+            "default": false
+          },
+          "prop_gag": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "anchors": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "name",
+                "char",
+                "emotion",
+                "action"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "pattern": "^anchor_"
+                },
+                "char": {
+                  "type": "string"
+                },
+                "emotion": {
+                  "type": "string",
+                  "enum": [
+                    "neutral_lidded",
+                    "smug",
+                    "angry",
+                    "shocked",
+                    "laugh",
+                    "panic_sweat",
+                    "sad",
+                    "smirk"
+                  ]
+                },
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "idle",
+                    "talk",
+                    "point",
+                    "wave",
+                    "hold_prop",
+                    "shrug",
+                    "cower"
+                  ]
+                },
+                "facing": {
+                  "type": "string",
+                  "enum": [
+                    "left",
+                    "right"
+                  ],
+                  "default": "right"
+                },
+                "blush": {
+                  "type": "boolean",
+                  "default": false
+                },
+                "speaking": {
+                  "type": "boolean",
+                  "default": false
+                },
+                "prop_label": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              }
+            }
+          },
+          "caption_chunks": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "text",
+                "start",
+                "end"
+              ],
+              "properties": {
+                "text": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "start": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "end": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                "emphasis": {
+                  "type": "boolean",
+                  "default": false
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

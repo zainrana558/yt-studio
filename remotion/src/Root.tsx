@@ -1,3 +1,6 @@
+import {PuppetExportStill, PuppetExportSchema} from './compositions/PuppetExportStill';
+import {PuppetGridTest} from './compositions/PuppetGridTest';
+import {Reel3D, Reel3DSchema, calculateReel3DMetadata} from './compositions/Reel3D';
 import React from 'react';
 import {Composition, Still} from 'remotion';
 import {CharacterSheet} from './compositions/CharacterSheet';
@@ -33,6 +36,26 @@ import {
   NapoleonRabbitsSchema,
   NapoleonRabbitsShort,
 } from './compositions/NapoleonRabbitsShort';
+import {
+  PHASE2_TEST_FPS,
+  PHASE2_TEST_FRAMES,
+  Phase2VisualKitTest,
+} from './compositions/Phase2VisualKitTest';
+import {
+  PHASE3_CAST_FPS,
+  PHASE3_CAST_FRAMES,
+  Phase3CastTest,
+} from './compositions/Phase3CastTest';
+import {
+  calculateUniversalShortMetadata,
+  UniversalShort,
+  UniversalShortSchema,
+} from './compositions/UniversalShort';
+import {
+  calculateThumbnailABMetadata,
+  ThumbnailAB,
+  ThumbnailABSchema,
+} from './compositions/ThumbnailAB';
 import {
   MOTION_TEST_DURATION,
   MotionTest,
@@ -189,6 +212,51 @@ export const RemotionRoot: React.FC = () => {
         }}
       />
       <Composition
+        id="UniversalShort"
+        component={UniversalShort}
+        calculateMetadata={calculateUniversalShortMetadata}
+        durationInFrames={945}
+        fps={30}
+        width={1080}
+        height={1920}
+        schema={UniversalShortSchema}
+        defaultProps={{
+          episodeSlug: 'phase4-fixture',
+          debugCaptionPass: false,
+        }}
+      />
+      <Composition
+        id="ThumbnailAB"
+        component={ThumbnailAB}
+        calculateMetadata={calculateThumbnailABMetadata}
+        durationInFrames={1}
+        fps={30}
+        width={1080}
+        height={1920}
+        schema={ThumbnailABSchema}
+        defaultProps={{
+          episodeSlug: 'phase4-fixture',
+          variant: 'variant_a',
+          aspect: 'vertical_9_16',
+        }}
+      />
+      <Composition
+        id="Phase3CastTest"
+        component={Phase3CastTest}
+        durationInFrames={PHASE3_CAST_FRAMES}
+        fps={PHASE3_CAST_FPS}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Phase2VisualKitTest"
+        component={Phase2VisualKitTest}
+        durationInFrames={PHASE2_TEST_FRAMES}
+        fps={PHASE2_TEST_FPS}
+        width={1080}
+        height={1920}
+      />
+      <Composition
         id="NapoleonRabbitsShort"
         component={NapoleonRabbitsShort}
         durationInFrames={NAPOLEON_DURATION_FRAMES}
@@ -216,6 +284,33 @@ export const RemotionRoot: React.FC = () => {
           musicVolume: 0.34,
           enableBoil: true,
         }}
+      />
+      <Still
+        id="PuppetGridTest"
+        component={PuppetGridTest}
+        width={1920}
+        height={1400}
+      />
+      <Composition
+        id="Reel3D"
+        component={Reel3D}
+        calculateMetadata={calculateReel3DMetadata}
+        durationInFrames={1740}
+        fps={30}
+        width={720}
+        height={1280}
+        schema={Reel3DSchema}
+        defaultProps={{
+          episodeSlug: 'napoleon-rabbits',
+        }}
+      />
+      <Still
+        id="PuppetExportStill"
+        component={PuppetExportStill}
+        width={512}
+        height={640}
+        schema={PuppetExportSchema}
+        defaultProps={{char: 'farmer_jack', emotion: 'angry', action: 'idle', facing: 'right'}}
       />
     </>
   );

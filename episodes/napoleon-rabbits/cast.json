@@ -1,0 +1,56 @@
+{
+  "episode_slug": "napoleon-rabbits",
+  "host": {
+    "hostMode": "cameo",
+    "costumeSkin": "archival_vest"
+  },
+  "supporting_cast": [
+    {
+      "id": "napoleon",
+      "name": "Napoleon Bonaparte",
+      "build": "stout",
+      "coatColor": "#223B6B",
+      "accentColor": "#D95D39",
+      "skinColor": "#FFF4E4",
+      "traits": ["bicorne_hat", "gold_epaulettes", "riding_crop"],
+      "voice_profile": {
+        "species": "human",
+        "gender": "male",
+        "age": "adult",
+        "accent": "french",
+        "archetype": "ruler"
+      }
+    },
+    {
+      "id": "berthier",
+      "name": "Alexandre Berthier",
+      "build": "tall_lanky",
+      "coatColor": "#3D6B7D",
+      "accentColor": "#F4B942",
+      "skinColor": "#F8E8D4",
+      "traits": ["spectacles", "clipboard"],
+      "voice_profile": {
+        "species": "human",
+        "gender": "male",
+        "age": "adult",
+        "accent": "british_rp",
+        "archetype": "clerk"
+      }
+    },
+    {
+      "id": "farm_rabbit",
+      "name": "Hungry Farm Rabbit",
+      "build": "animal_rabbit",
+      "coatColor": "#FFF4E4",
+      "accentColor": "#D95D39",
+      "traits": ["floppy_ears", "carrot"],
+      "voice_profile": {
+        "species": "small_animal",
+        "gender": "neutral",
+        "age": "young",
+        "accent": "neutral_us",
+        "archetype": "hyper_sidekick"
+      }
+    }
+  ]
+}

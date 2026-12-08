@@ -1,0 +1,15 @@
+{
+  "video": "episodes/emu-war/final_720.mp4",
+  "shots_json": "episodes/emu-war/shots.json",
+  "pass": true,
+  "probe": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30.0,
+    "duration": 62.1
+  },
+  "shot_count": 26,
+  "ffprobe_scene_cuts": 8,
+  "caption_height_pct": 70.0,
+  "failures": []
+}

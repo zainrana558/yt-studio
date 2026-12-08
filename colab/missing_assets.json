@@ -1,0 +1,25 @@
+{
+  "description": "Unattended missing-asset queue populated when VaultAssetLoader falls back to a code-drawn stand-in. Consumed by colab/asset_forge.ipynb.",
+  "missing_assets": [
+    {
+      "slug": "prop_02_fluffy_rabbit",
+      "prompt": "white farm rabbit",
+      "requested_by": "phase4-fixture"
+    },
+    {
+      "slug": "prop_03_wild_hare",
+      "prompt": "prop 03 wild hare",
+      "requested_by": "phase4-fixture"
+    },
+    {
+      "slug": "prop_08_pantheon_dome",
+      "prompt": "roman pantheon architectural dome",
+      "requested_by": "roman-concrete"
+    },
+    {
+      "slug": "prop_11_rusted_rebar",
+      "prompt": "prop 11 rusted rebar",
+      "requested_by": "roman-concrete"
+    }
+  ]
+}

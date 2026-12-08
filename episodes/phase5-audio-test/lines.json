@@ -1,0 +1,45 @@
+[
+  {
+    "id": "l01",
+    "speaker": "narrator",
+    "beat_type": "hook",
+    "delivery": "high_energy_hook",
+    "display_text": "In 1807, Napoleon lost a real battle to a horde of fluffy rabbits."
+  },
+  {
+    "id": "l02",
+    "speaker": "narrator",
+    "beat_type": "setup",
+    "delivery": "whisper_secret",
+    "display_text": "After the Treaties of Tilsit, Alexandre Berthier made one secret mistake."
+  },
+  {
+    "id": "l03",
+    "speaker": "napoleon",
+    "beat_type": "setup",
+    "delivery": "neutral",
+    "display_text": "Bring me hundreds of wild hares for my grand victory hunt!"
+  },
+  {
+    "id": "l04",
+    "speaker": "narrator",
+    "beat_type": "twist",
+    "delivery": "dramatic_drop",
+    "display_text": "He was completely wrong. Those were tame farm rabbits."
+  },
+  {
+    "id": "l05",
+    "speaker": "berthier",
+    "beat_type": "payoff",
+    "delivery": "deadpan_comic",
+    "display_text": "Well, they were much cheaper at the local farm.",
+    "tts_text": "[chuckle] Well, they were much cheaper at the local farm."
+  },
+  {
+    "id": "l06",
+    "speaker": "rabbit",
+    "beat_type": "payoff",
+    "delivery": "fast_chaos",
+    "display_text": "Dinner is served! Charge straight for the Emperor's boots!"
+  }
+]

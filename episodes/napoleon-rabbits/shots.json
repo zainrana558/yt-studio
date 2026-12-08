@@ -1,0 +1,1469 @@
+{
+  "schema_version": "2.0",
+  "episode_slug": "napoleon-rabbits",
+  "title": "The Day 1,000 Rabbits Defeated Napoleon",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "duration_sec": 58.0,
+  "audio": {
+    "vo": "episodes/napoleon-rabbits/build/vo.wav",
+    "music": "music_bed_ducked.wav"
+  },
+  "hook_card": {
+    "line1": "Why did 1,000 rabbits",
+    "line2": "DEFEAT Napoleon?!",
+    "emoji": "",
+    "duration_sec": 2.5
+  },
+  "end_card": {
+    "verb": "COMMENT",
+    "keyword": "BUNNY",
+    "subtext": "for more absurd history",
+    "duration_sec": 3.0
+  },
+  "shots": [
+    {
+      "id": "shot_01",
+      "start": 0.0,
+      "end": 1.2,
+      "kit": "castle_courtyard",
+      "plate": "plates_cartoon/scene_01_aerial_meadow/plate.mp4",
+      "anchors_file": "plates_cartoon/scene_01_aerial_meadow/anchors.json",
+      "fg_matte": null,
+      "camera_preset": "aerial_tilt",
+      "lighting_preset": "golden_hour",
+      "flash_cut_in": false,
+      "prop_gag": null,
+      "scene_action": "rabbit_charge",
+      "anchors": [
+        {
+          "name": "anchor_1",
+          "char": "napoleon",
+          "emotion": "panic_sweat",
+          "action": "run_away",
+          "facing": "right",
+          "speaking": false,
+          "move_x": 65
+        },
+        {
+          "name": "anchor_2",
+          "char": "berthier",
+          "emotion": "shocked",
+          "action": "cower",
+          "facing": "left",
+          "speaking": false,
+          "move_x": 0
+        }
+      ],
+      "caption_chunks": [
+        {
+          "text": "Why did one",
+          "start": 0.05,
+          "end": 0.752,
+          "emphasis": false
+        },
+        {
+          "text": "thousand rabbits defeat",
+          "start": 0.771,
+          "end": 1.473,
+          "emphasis": true
+        }
+      ]
+    },
+    {
+      "id": "shot_02",
+      "start": 1.2,
+      "end": 3.442,
+      "kit": "castle_courtyard",
+      "plate": "plates_cartoon/scene_02_hunting_line/plate.mp4",
+      "anchors_file": "plates_cartoon/scene_02_hunting_line/anchors.json",
+      "fg_matte": null,
+      "camera_preset": "dolly_in",
+      "lighting_preset": "golden_hour",
+      "flash_cut_in": false,
+      "prop_gag": "1807 \u00b7 TILSIT",
+      "scene_action": "treaty_celebration",
+      "anchors": [
+        {
+          "name": "anchor_1",
+          "char": "napoleon",
+          "emotion": "smug",
+          "action": "point",
+          "facing": "right",
+          "speaking": true,
+          "move_x": 0
+        },
+        {
+          "name": "anchor_2",
+          "char": "berthier",
+          "emotion": "smirk",
+          "action": "hold_prop",
+          "facing": "left",
+          "speaking": false,
+          "move_x": 0
+        }
+      ],
+      "caption_chunks": [
+        {
+          "text": "Napoleon Bonaparte?",
+          "start": 1.492,
+          "end": 1.954,
+          "emphasis": false
+        },
+        {
+          "text": "July 1807.",
+          "start": 1.973,
+          "end": 2.434,
+          "emphasis": false
+        },
+        {
+          "text": "Napoleon just conquered",
+          "start": 2.454,
+          "end": 3.155,
+          "emphasis": false
+        },
+        {
+          "text": "half of Europe.",
+          "start": 3.175,
+          "end": 3.876,
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "id": "shot_03",
+      "start": 3.442,
+      "end": 5.684,
+      "kit": "castle_courtyard",
+      "plate": "plates_cartoon/scene_03_cage_corridor/plate.mp4",
+      "anchors_file": "plates_cartoon/scene_03_cage_corridor/anchors.json",
+      "fg_matte": null,
+      "camera_preset": "corridor_dolly",
+      "lighting_preset": "golden_hour",
+      "flash_cut_in": false,
+      "prop_gag": "ROYAL HUNT",
+      "scene_action": "none",
+      "anchors": [
+        {
+          "name": "anchor_1",
+          "char": "berthier",
+          "emotion": "laugh",
+          "action": "wave",
+          "facing": "right",
+          "speaking": true,
+          "move_x": 0
+        },
+        {
+          "name": "anchor_2",
+          "char": "napoleon",
+          "emotion": "smug",
+          "action": "idle",
+          "facing": "left",
+          "speaking": false,
+          "move_x": 0
+        }
+      ],
+      "caption_chunks": [
+        {
+          "text": "To celebrate,",
+          "start": 3.896,
+          "end": 4.357,
+          "emphasis": false
+        },
+        {
+          "text": "his chief of",
+          "start": 4.376,
+          "end": 5.078,
+          "emphasis": false
+        },
+        {
+          "text": "staff Berthier planned",
+          "start": 5.097,
+          "end": 5.799,
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "id": "shot_04",
+      "start": 5.684,
+      "end": 7.926,
+      "kit": "castle_courtyard",
+      "plate": "plates_cartoon/scene_02_hunting_line/plate.mp4",
+      "anchors_file": "plates_cartoon/scene_02_hunting_line/anchors.json",
+      "fg_matte": null,
+      "camera_preset": "dolly_in",
+      "lighting_preset": "golden_hour",
+      "flash_cut_in": false,
+      "prop_gag": "1,000 RABBITS",
+      "scene_action": "none",
+      "anchors": [
+        {
+          "name": "anchor_1",
+          "char": "berthier",
+          "emotion": "smug",
+          "action": "point",
+          "facing": "right",
+          "speaking": true,
+          "move_x": 0
+        },
+        {
+          "name": "anchor_2",
+          "char": "rookie",
+          "emotion": "neutral_lidded",
+          "action": "hold_prop",
+          "facing": "left",
+          "speaking": false,
+          "move_x": 0
+        },
+        {
+          "name": "anchor_3",
+          "char": "sergeant",
+          "emotion": "neutral_lidded",
+          "action": "idle",
+          "facing": "right",
+          "speaking": false,
+          "move_x": 0
+        }
+      ],
+      "caption_chunks": [
+        {
+          "text": "a royal hunt.",
+          "start": 5.818,
+          "end": 6.52,
+          "emphasis": false
+        },
+        {
+          "text": "He ordered one",
+          "start": 6.539,
+          "end": 7.241,
+          "emphasis": false
+        },
+        {
+          "text": "thousand rabbits for",
+          "start": 7.261,
+          "end": 7.962,
+          "emphasis": true
+        }
+      ]
+    },
+    {
+      "id": "shot_05",
+      "start": 7.926,
+      "end": 10.168,
+      "kit": "castle_courtyard",
+      "plate": "plates_cartoon/scene_06_carriage_escape/plate.mp4",
+      "anchors_file": "plates_cartoon/scene_06_carriage_escape/anchors.json",
+      "fg_matte": null,
+      "camera_preset": "orbit",
+      "lighting_preset": "golden_hour",
+      "flash_cut_in": false,
+      "prop_gag": null,
+      "scene_action": "treaty_celebration",
+      "anchors": [
+        {
+          "name": "anchor_1",
+          "char": "napoleon",
+          "emotion": "smug",
+          "action": "wave",
+          "facing": "right",
+          "speaking": true,
+          "move_x": 0
+        }
+      ],
+      "caption_chunks": [
+        {
+          "text": "the grand meadow.",
+          "start": 7.982,
+          "end": 8.683,
+          "emphasis": false
+        },
+        {
+          "text": "Napoleon stepped out",
+          "start": 8.703,
+          "end": 9.404,
+          "emphasis": false
+        },
+        {
+          "text": "in his golden",
+          "start": 9.424,
+          "end": 10.126,
+          "emphasis": false
+        },
+        {
+          "text": "carriage,",
+          "start": 10.145,
+          "end": 10.366,
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "id": "shot_06",
+      "start": 10.168,
+      "end": 12.41,
+      "kit": "castle_courtyard",
+      "plate": "plates_cartoon/scene_02_hunting_line/plate.mp4",
+      "anchors_file": "plates_cartoon/scene_02_hunting_line/anchors.json",
+      "fg_matte": null,
+      "camera_preset": "dolly_in",
+      "lighting_preset": "golden_hour",
+      "flash_cut_in": false,
+      "prop_gag": null,
+      "scene_action": "none",
+      "anchors": [
+        {
+          "name": "anchor_1",
+          "char": "sergeant",
+          "emotion": "smirk",
+          "action": "point",
+          "facing": "right",
+          "speaking": true,
+          "move_x": 0
+        },
+        {
+          "name": "anchor_2",
+          "char": "rookie",
+          "emotion": "neutral_lidded",
+          "action": "idle",
+          "facing": "left",
+          "speaking": false,
+          "move_x": 0
+        },
+        {
+          "name": "anchor_3",
+          "char": "napoleon",
+          "emotion": "smug",
+          "action": "idle",
+          "facing": "right",
+          "speaking": false,
+          "move_x": 0
+        }
+      ],
+      "caption_chunks": [
+        {
+          "text": "smiling smugly.",
+          "start": 10.385,
+          "end": 10.847,
+          "emphasis": false
+        },
+        {
+          "text": "His generals lined",
+          "start": 10.866,
+          "end": 11.568,
+          "emphasis": false
+        },
+        {
+          "text": "up with polished",
+          "start": 11.587,
+          "end": 12.289,
+          "emphasis": false
+        },
+        {
+          "text": "brass rifles.",
+          "start": 12.308,
+          "end": 12.769,
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "id": "shot_07",
+      "start": 12.41,
+      "end": 14.652,
+      "kit": "castle_courtyard",
+      "plate": "plates_cartoon/scene_03_cage_corridor/plate.mp4",
+      "anchors_file": "plates_cartoon/scene_03_cage_corridor/anchors.json",
+      "fg_matte": null,
+      "camera_preset": "corridor_dolly",
+      "lighting_preset": "golden_hour",
+      "flash_cut_in": false,
+      "prop_gag": "OPEN CAGES!",
+      "scene_action": "cages_pop",
+      "anchors": [
+        {
+          "name": "anchor_1",
+          "char": "berthier",
+          "emotion": "laugh",
+          "action": "wave",
+          "facing": "right",
+          "speaking": true,
+          "move_x": 0
+        },
+        {
+          "name": "anchor_2",
+          "char": "napoleon",
+          "emotion": "smug",
+          "action": "idle",
+          "facing": "left",
+          "speaking": false,
+          "move_x": 0
+        }
+      ],
+      "caption_chunks": [
+        {
+          "text": "Berthier gave the",
+          "start": 12.789,
+          "end": 13.49,
+          "emphasis": false
+        },
+        {
+          "text": "signal and popped",
+          "start": 13.51,
+          "end": 14.211,
+          "emphasis": false
+        },
+        {
+          "text": "open the wooden",
+          "start": 14.231,
+          "end": 14.933,
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "id": "shot_08",
+      "start": 14.652,
+      "end": 16.894,
+      "kit": "castle_courtyard",
+      "plate": "plates_cartoon/scene_02_hunting_line/plate.mp4",
+      "anchors_file": "plates_cartoon/scene_02_hunting_line/anchors.json",
+      "fg_matte": null,
+      "camera_preset": "dolly_in",
+      "lighting_preset": "overcast",
+      "flash_cut_in": false,
+      "prop_gag": null,
+      "scene_action": "wild_hare_rejected",
+      "anchors": [
+        {
+          "name": "anchor_1",
+          "char": "rookie",
+          "emotion": "neutral_lidded",
+          "action": "shrug",
+          "facing": "right",
+          "speaking": true,
+          "move_x": 0
+        },
+        {
+          "name": "anchor_2",
+          "char": "sergeant",
+          "emotion": "neutral_lidded",
+          "action": "idle",
+          "facing": "left",
+          "speaking": false,
+          "move_x": 0
+        }
+      ],
+      "caption_chunks": [
+        {
+          "text": "cages.",
+          "start": 14.952,
+          "end": 15.173,
+          "emphasis": false
+        },
+        {
+          "text": "Everyone expected wild",
+          "start": 15.192,
+          "end": 15.894,
+          "emphasis": false
+        },
+        {
+          "text": "hares to bolt",
+          "start": 15.913,
+          "end": 16.615,
+          "emphasis": false
+        },
+        {
+          "text": "for the woods.",
+          "start": 16.634,
+          "end": 17.336,
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "id": "shot_09",
+      "start": 16.894,
+      "end": 19.136,
+      "kit": "castle_courtyard",
+      "plate": "plates_cartoon/scene_04_closeup_reaction/plate.mp4",
+      "anchors_file": "plates_cartoon/scene_04_closeup_reaction/anchors.json",
+      "fg_matte": null,
+      "camera_preset": "face_push",
+      "lighting_preset": "overcast",
+      "flash_cut_in": false,
+      "prop_gag": null,
+      "scene_action": "rabbit_stare",
+      "anchors": [
+        {
+          "name": "anchor_1",
+          "char": "napoleon",
+          "emotion": "shocked",
+          "action": "idle",
+          "facing": "right",
+          "speaking": true,
+          "move_x": 0
+        }
+      ],
+      "caption_chunks": [
+        {
+          "text": "Instead,",
+          "start": 17.355,
+          "end": 17.576,
+          "emphasis": false
+        },
+        {
+          "text": "a wall of",
+          "start": 17.596,
+          "end": 18.297,
+          "emphasis": false
+        },
+        {
+          "text": "fluffy white fur",
+          "start": 18.317,
+          "end": 19.018,
+          "emphasis": false
+        },
+        {
+          "text": "froze and stared.",
+          "start": 19.038,
+          "end": 19.74,
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "id": "shot_10",
+      "start": 19.136,
+      "end": 21.378,
+      "kit": "castle_courtyard",
+      "plate": "plates_cartoon/scene_02_hunting_line/plate.mp4",
+      "anchors_file": "plates_cartoon/scene_02_hunting_line/anchors.json",
+      "fg_matte": null,
+      "camera_preset": "orbit",
+      "lighting_preset": "overcast",
+      "flash_cut_in": false,
+      "prop_gag": "BIG MISTAKE",
+      "scene_action": "rabbit_stare",
+      "anchors": [
+        {
+          "name": "anchor_1",
+          "char": "berthier",
+          "emotion": "panic_sweat",
+          "action": "shrug",
+          "facing": "right",
+          "speaking": true,
+          "move_x": 0
+        },
+        {
+          "name": "anchor_2",
+          "char": "napoleon",
+          "emotion": "angry",
+          "action": "point",
+          "facing": "left",
+          "speaking": false,
+          "move_x": 0
+        }
+      ],
+      "caption_chunks": [
+        {
+          "text": "Berthier had made",
+          "start": 19.759,
+          "end": 20.461,
+          "emphasis": false
+        },
+        {
+          "text": "one hilarious mistake.",
+          "start": 20.48,
+          "end": 21.182,
+          "emphasis": true
+        },
+        {
+          "text": "He did not",
+          "start": 21.201,
+          "end": 21.903,
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "id": "shot_11",
+      "start": 21.378,
+      "end": 23.62,
+      "kit": "castle_courtyard",
+      "plate": "plates_cartoon/scene_03_cage_corridor/plate.mp4",
+      "anchors_file": "plates_cartoon/scene_03_cage_corridor/anchors.json",
+      "fg_matte": null,
+      "camera_preset": "corridor_dolly",
+      "lighting_preset": "overcast",
+      "flash_cut_in": false,
+      "prop_gag": "NOT WILD!",
+      "scene_action": "wild_hare_rejected",
+      "anchors": [
+        {
+          "name": "anchor_1",
+          "char": "rookie",
+          "emotion": "sad",
+          "action": "shrug",
+          "facing": "right",
+          "speaking": true,
+          "move_x": 0
+        },
+        {
+          "name": "anchor_2",
+          "char": "berthier",
+          "emotion": "panic_sweat",
+          "action": "cower",
+          "facing": "left",
+          "speaking": false,
+          "move_x": 0
+        }
+      ],
+      "caption_chunks": [
+        {
+          "text": "trap wild hares",
+          "start": 21.922,
+          "end": 22.624,
+          "emphasis": false
+        },
+        {
+          "text": "from the forest.",
+          "start": 22.643,
+          "end": 23.345,
+          "emphasis": false
+        },
+        {
+          "text": "He bought tame",
+          "start": 23.364,
+          "end": 24.066,
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "id": "shot_12",
+      "start": 23.62,
+      "end": 25.862,
+      "kit": "castle_courtyard",
+      "plate": "plates_cartoon/scene_02_hunting_line/plate.mp4",
+      "anchors_file": "plates_cartoon/scene_02_hunting_line/anchors.json",
+      "fg_matte": null,
+      "camera_preset": "dolly_in",
+      "lighting_preset": "golden_hour",
+      "flash_cut_in": false,
+      "prop_gag": "FARM PETS",
+      "scene_action": "rabbit_stare",
+      "anchors": [
+        {
+          "name": "anchor_1",
+          "char": "berthier",
+          "emotion": "panic_sweat",
+          "action": "hold_prop",
+          "facing": "right",
+          "speaking": true,
+          "move_x": 0
+        },
+        {
+          "name": "anchor_2",
+          "char": "sergeant",
+          "emotion": "angry",
+          "action": "point",
+          "facing": "left",
+          "speaking": false,
+          "move_x": 0
+        }
+      ],
+      "caption_chunks": [
+        {
+          "text": "farm rabbits from",
+          "start": 24.085,
+          "end": 24.787,
+          "emphasis": true
+        },
+        {
+          "text": "local French villagers.",
+          "start": 24.806,
+          "end": 25.508,
+          "emphasis": false
+        },
+        {
+          "text": "To a tame",
+          "start": 25.527,
+          "end": 26.229,
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "id": "shot_13",
+      "start": 25.862,
+      "end": 28.104,
+      "kit": "castle_courtyard",
+      "plate": "plates_cartoon/scene_04_closeup_reaction/plate.mp4",
+      "anchors_file": "plates_cartoon/scene_04_closeup_reaction/anchors.json",
+      "fg_matte": null,
+      "camera_preset": "face_push",
+      "lighting_preset": "golden_hour",
+      "flash_cut_in": false,
+      "prop_gag": null,
+      "scene_action": "rabbit_stare",
+      "anchors": [
+        {
+          "name": "anchor_1",
+          "char": "napoleon",
+          "emotion": "neutral_lidded",
+          "action": "idle",
+          "facing": "right",
+          "speaking": true,
+          "move_x": 0
+        }
+      ],
+      "caption_chunks": [
+        {
+          "text": "rabbit,",
+          "start": 26.248,
+          "end": 26.469,
+          "emphasis": false
+        },
+        {
+          "text": "a tall man",
+          "start": 26.489,
+          "end": 27.19,
+          "emphasis": false
+        },
+        {
+          "text": "in a hat",
+          "start": 27.21,
+          "end": 27.911,
+          "emphasis": false
+        },
+        {
+          "text": "means one thing.",
+          "start": 27.931,
+          "end": 28.633,
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "id": "shot_14",
+      "start": 28.104,
+      "end": 30.346,
+      "kit": "castle_courtyard",
+      "plate": "plates_cartoon/scene_05_overhead_swarm/plate.mp4",
+      "anchors_file": "plates_cartoon/scene_05_overhead_swarm/anchors.json",
+      "fg_matte": null,
+      "camera_preset": "top_down",
+      "lighting_preset": "golden_hour",
+      "flash_cut_in": false,
+      "prop_gag": "DINNER TIME!",
+      "scene_action": "rabbit_stare",
+      "anchors": [
+        {
+          "name": "anchor_1",
+          "char": "napoleon",
+          "emotion": "shocked",
+          "action": "cower",
+          "facing": "right",
+          "speaking": true,
+          "move_x": 0
+        },
+        {
+          "name": "anchor_2",
+          "char": "berthier",
+          "emotion": "panic_sweat",
+          "action": "cower",
+          "facing": "left",
+          "speaking": false,
+          "move_x": 0
+        }
+      ],
+      "caption_chunks": [
+        {
+          "text": "Dinner time.",
+          "start": 28.652,
+          "end": 29.113,
+          "emphasis": true
+        },
+        {
+          "text": "All one thousand",
+          "start": 29.132,
+          "end": 29.834,
+          "emphasis": true
+        },
+        {
+          "text": "rabbits charged straight",
+          "start": 29.854,
+          "end": 30.555,
+          "emphasis": true
+        }
+      ]
+    },
+    {
+      "id": "shot_15",
+      "start": 30.346,
+      "end": 32.588,
+      "kit": "castle_courtyard",
+      "plate": "plates_cartoon/scene_03_cage_corridor/plate.mp4",
+      "anchors_file": "plates_cartoon/scene_03_cage_corridor/anchors.json",
+      "fg_matte": null,
+      "camera_preset": "corridor_dolly",
+      "lighting_preset": "golden_hour",
+      "flash_cut_in": true,
+      "prop_gag": "1,000 CHARGE!",
+      "scene_action": "rabbit_charge",
+      "anchors": [
+        {
+          "name": "anchor_1",
+          "char": "napoleon",
+          "emotion": "panic_sweat",
+          "action": "cower",
+          "facing": "right",
+          "speaking": true,
+          "move_x": 0
+        },
+        {
+          "name": "anchor_2",
+          "char": "sergeant",
+          "emotion": "shocked",
+          "action": "point",
+          "facing": "left",
+          "speaking": false,
+          "move_x": 0
+        }
+      ],
+      "caption_chunks": [
+        {
+          "text": "at the Emperor.",
+          "start": 30.575,
+          "end": 31.276,
+          "emphasis": true
+        },
+        {
+          "text": "Napoleon laughed at",
+          "start": 31.296,
+          "end": 31.997,
+          "emphasis": false
+        },
+        {
+          "text": "first,",
+          "start": 32.017,
+          "end": 32.238,
+          "emphasis": false
+        },
+        {
+          "text": "waving his riding",
+          "start": 32.257,
+          "end": 32.959,
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "id": "shot_16",
+      "start": 32.588,
+      "end": 34.83,
+      "kit": "castle_courtyard",
+      "plate": "plates_cartoon/scene_04_closeup_reaction/plate.mp4",
+      "anchors_file": "plates_cartoon/scene_04_closeup_reaction/anchors.json",
+      "fg_matte": null,
+      "camera_preset": "face_push",
+      "lighting_preset": "golden_hour",
+      "flash_cut_in": false,
+      "prop_gag": null,
+      "scene_action": "rabbit_charge",
+      "anchors": [
+        {
+          "name": "anchor_1",
+          "char": "napoleon",
+          "emotion": "laugh",
+          "action": "wave",
+          "facing": "right",
+          "speaking": true,
+          "move_x": 0
+        }
+      ],
+      "caption_chunks": [
+        {
+          "text": "crop.",
+          "start": 32.978,
+          "end": 33.199,
+          "emphasis": false
+        },
+        {
+          "text": "Then they swarmed",
+          "start": 33.218,
+          "end": 33.92,
+          "emphasis": false
+        },
+        {
+          "text": "his boots like",
+          "start": 33.939,
+          "end": 34.641,
+          "emphasis": false
+        },
+        {
+          "text": "a furry tidal",
+          "start": 34.661,
+          "end": 35.362,
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "id": "shot_17",
+      "start": 34.83,
+      "end": 37.072,
+      "kit": "castle_courtyard",
+      "plate": "plates_cartoon/scene_02_hunting_line/plate.mp4",
+      "anchors_file": "plates_cartoon/scene_02_hunting_line/anchors.json",
+      "fg_matte": null,
+      "camera_preset": "dolly_in",
+      "lighting_preset": "golden_hour",
+      "flash_cut_in": false,
+      "prop_gag": null,
+      "scene_action": "rabbit_charge",
+      "anchors": [
+        {
+          "name": "anchor_1",
+          "char": "napoleon",
+          "emotion": "shocked",
+          "action": "cower",
+          "facing": "right",
+          "speaking": true,
+          "move_x": 0
+        },
+        {
+          "name": "anchor_2",
+          "char": "sergeant",
+          "emotion": "panic_sweat",
+          "action": "wave",
+          "facing": "left",
+          "speaking": false,
+          "move_x": 0
+        }
+      ],
+      "caption_chunks": [
+        {
+          "text": "wave.",
+          "start": 35.382,
+          "end": 35.603,
+          "emphasis": false
+        },
+        {
+          "text": "They climbed his",
+          "start": 35.622,
+          "end": 36.324,
+          "emphasis": false
+        },
+        {
+          "text": "coat,",
+          "start": 36.343,
+          "end": 36.564,
+          "emphasis": false
+        },
+        {
+          "text": "nibbled his cuffs,",
+          "start": 36.583,
+          "end": 37.285,
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "id": "shot_18",
+      "start": 37.072,
+      "end": 39.314,
+      "kit": "castle_courtyard",
+      "plate": "plates_cartoon/scene_04_closeup_reaction/plate.mp4",
+      "anchors_file": "plates_cartoon/scene_04_closeup_reaction/anchors.json",
+      "fg_matte": null,
+      "camera_preset": "face_push",
+      "lighting_preset": "overcast",
+      "flash_cut_in": false,
+      "prop_gag": null,
+      "scene_action": "rabbit_climb",
+      "anchors": [
+        {
+          "name": "anchor_1",
+          "char": "napoleon",
+          "emotion": "panic_sweat",
+          "action": "wave",
+          "facing": "right",
+          "speaking": true,
+          "move_x": 0
+        }
+      ],
+      "caption_chunks": [
+        {
+          "text": "and blocked the",
+          "start": 37.304,
+          "end": 38.006,
+          "emphasis": false
+        },
+        {
+          "text": "road.",
+          "start": 38.025,
+          "end": 38.247,
+          "emphasis": false
+        },
+        {
+          "text": "His generals tried",
+          "start": 38.266,
+          "end": 38.968,
+          "emphasis": false
+        },
+        {
+          "text": "shooing them with",
+          "start": 38.987,
+          "end": 39.689,
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "id": "shot_19",
+      "start": 39.314,
+      "end": 41.556,
+      "kit": "castle_courtyard",
+      "plate": "plates_cartoon/scene_02_hunting_line/plate.mp4",
+      "anchors_file": "plates_cartoon/scene_02_hunting_line/anchors.json",
+      "fg_matte": null,
+      "camera_preset": "orbit",
+      "lighting_preset": "golden_hour",
+      "flash_cut_in": false,
+      "prop_gag": null,
+      "scene_action": "rabbit_climb",
+      "anchors": [
+        {
+          "name": "anchor_1",
+          "char": "sergeant",
+          "emotion": "angry",
+          "action": "wave",
+          "facing": "right",
+          "speaking": true,
+          "move_x": 0
+        },
+        {
+          "name": "anchor_2",
+          "char": "rookie",
+          "emotion": "panic_sweat",
+          "action": "wave",
+          "facing": "left",
+          "speaking": false,
+          "move_x": 0
+        },
+        {
+          "name": "anchor_3",
+          "char": "berthier",
+          "emotion": "panic_sweat",
+          "action": "cower",
+          "facing": "right",
+          "speaking": false,
+          "move_x": 0
+        }
+      ],
+      "caption_chunks": [
+        {
+          "text": "sticks and hats.",
+          "start": 39.708,
+          "end": 40.41,
+          "emphasis": false
+        },
+        {
+          "text": "The rabbits split",
+          "start": 40.429,
+          "end": 41.131,
+          "emphasis": true
+        },
+        {
+          "text": "into two flanking",
+          "start": 41.15,
+          "end": 41.852,
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "id": "shot_20",
+      "start": 41.556,
+      "end": 43.798,
+      "kit": "castle_courtyard",
+      "plate": "plates_cartoon/scene_05_overhead_swarm/plate.mp4",
+      "anchors_file": "plates_cartoon/scene_05_overhead_swarm/anchors.json",
+      "fg_matte": null,
+      "camera_preset": "top_down",
+      "lighting_preset": "golden_hour",
+      "flash_cut_in": false,
+      "prop_gag": "FLANKED!",
+      "scene_action": "rabbit_flank",
+      "anchors": [
+        {
+          "name": "anchor_1",
+          "char": "napoleon",
+          "emotion": "panic_sweat",
+          "action": "run_away",
+          "facing": "right",
+          "speaking": true,
+          "move_x": 45
+        },
+        {
+          "name": "anchor_2",
+          "char": "sergeant",
+          "emotion": "shocked",
+          "action": "shrug",
+          "facing": "left",
+          "speaking": false,
+          "move_x": 0
+        }
+      ],
+      "caption_chunks": [
+        {
+          "text": "columns like tiny",
+          "start": 41.871,
+          "end": 42.573,
+          "emphasis": false
+        },
+        {
+          "text": "cavalry.",
+          "start": 42.592,
+          "end": 42.813,
+          "emphasis": false
+        },
+        {
+          "text": "The conqueror of",
+          "start": 42.832,
+          "end": 43.534,
+          "emphasis": false
+        },
+        {
+          "text": "Europe actually broke",
+          "start": 43.554,
+          "end": 44.255,
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "id": "shot_21",
+      "start": 43.798,
+      "end": 46.04,
+      "kit": "castle_courtyard",
+      "plate": "plates_cartoon/scene_03_cage_corridor/plate.mp4",
+      "anchors_file": "plates_cartoon/scene_03_cage_corridor/anchors.json",
+      "fg_matte": null,
+      "camera_preset": "corridor_dolly",
+      "lighting_preset": "golden_hour",
+      "flash_cut_in": false,
+      "prop_gag": null,
+      "scene_action": "rabbit_charge",
+      "anchors": [
+        {
+          "name": "anchor_1",
+          "char": "napoleon",
+          "emotion": "panic_sweat",
+          "action": "run_away",
+          "facing": "right",
+          "speaking": true,
+          "move_x": 95
+        },
+        {
+          "name": "anchor_2",
+          "char": "berthier",
+          "emotion": "sad",
+          "action": "run_away",
+          "facing": "left",
+          "speaking": false,
+          "move_x": 80
+        }
+      ],
+      "caption_chunks": [
+        {
+          "text": "and ran for",
+          "start": 44.275,
+          "end": 44.976,
+          "emphasis": true
+        },
+        {
+          "text": "his carriage.",
+          "start": 44.996,
+          "end": 45.457,
+          "emphasis": false
+        },
+        {
+          "text": "Even as the",
+          "start": 45.476,
+          "end": 46.178,
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "id": "shot_22",
+      "start": 46.04,
+      "end": 48.282,
+      "kit": "castle_courtyard",
+      "plate": "plates_cartoon/scene_06_carriage_escape/plate.mp4",
+      "anchors_file": "plates_cartoon/scene_06_carriage_escape/anchors.json",
+      "fg_matte": null,
+      "camera_preset": "orbit",
+      "lighting_preset": "lantern_night",
+      "flash_cut_in": false,
+      "prop_gag": null,
+      "scene_action": "carriage_flee",
+      "anchors": [
+        {
+          "name": "anchor_1",
+          "char": "napoleon",
+          "emotion": "shocked",
+          "action": "cower",
+          "facing": "right",
+          "speaking": true,
+          "move_x": 0
+        },
+        {
+          "name": "anchor_2",
+          "char": "rookie",
+          "emotion": "laugh",
+          "action": "point",
+          "facing": "left",
+          "speaking": false,
+          "move_x": 0
+        }
+      ],
+      "caption_chunks": [
+        {
+          "text": "horses galloped,",
+          "start": 46.197,
+          "end": 46.659,
+          "emphasis": false
+        },
+        {
+          "text": "rabbits jumped right",
+          "start": 46.678,
+          "end": 47.38,
+          "emphasis": true
+        },
+        {
+          "text": "inside the windows.",
+          "start": 47.399,
+          "end": 48.101,
+          "emphasis": false
+        },
+        {
+          "text": "Napoleon hurled bunnies",
+          "start": 48.12,
+          "end": 48.822,
+          "emphasis": true
+        }
+      ]
+    },
+    {
+      "id": "shot_23",
+      "start": 48.282,
+      "end": 50.524,
+      "kit": "castle_courtyard",
+      "plate": "plates_cartoon/scene_06_carriage_escape/plate.mp4",
+      "anchors_file": "plates_cartoon/scene_06_carriage_escape/anchors.json",
+      "fg_matte": null,
+      "camera_preset": "dolly_in",
+      "lighting_preset": "lantern_night",
+      "flash_cut_in": false,
+      "prop_gag": "TO PARIS!",
+      "scene_action": "carriage_flee",
+      "anchors": [
+        {
+          "name": "anchor_1",
+          "char": "napoleon",
+          "emotion": "angry",
+          "action": "throw_prop",
+          "facing": "right",
+          "speaking": true,
+          "move_x": 0
+        },
+        {
+          "name": "anchor_2",
+          "char": "berthier",
+          "emotion": "panic_sweat",
+          "action": "cower",
+          "facing": "left",
+          "speaking": false,
+          "move_x": 0
+        }
+      ],
+      "caption_chunks": [
+        {
+          "text": "out the door",
+          "start": 48.841,
+          "end": 49.543,
+          "emphasis": false
+        },
+        {
+          "text": "all the way",
+          "start": 49.562,
+          "end": 50.264,
+          "emphasis": false
+        },
+        {
+          "text": "back to Paris.",
+          "start": 50.283,
+          "end": 50.985,
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "id": "shot_24",
+      "start": 50.524,
+      "end": 52.766,
+      "kit": "castle_courtyard",
+      "plate": "plates_cartoon/scene_04_closeup_reaction/plate.mp4",
+      "anchors_file": "plates_cartoon/scene_04_closeup_reaction/anchors.json",
+      "fg_matte": null,
+      "camera_preset": "face_push",
+      "lighting_preset": "overcast",
+      "flash_cut_in": false,
+      "prop_gag": null,
+      "scene_action": "rabbit_stare",
+      "anchors": [
+        {
+          "name": "anchor_1",
+          "char": "napoleon",
+          "emotion": "sad",
+          "action": "shrug",
+          "facing": "right",
+          "speaking": true,
+          "move_x": 0
+        }
+      ],
+      "caption_chunks": [
+        {
+          "text": "History's greatest general",
+          "start": 51.004,
+          "end": 51.706,
+          "emphasis": false
+        },
+        {
+          "text": "lost a battle",
+          "start": 51.725,
+          "end": 52.427,
+          "emphasis": false
+        },
+        {
+          "text": "to dinner-hungry pets.",
+          "start": 52.446,
+          "end": 53.148,
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "id": "shot_25",
+      "start": 52.766,
+      "end": 55.0,
+      "kit": "castle_courtyard",
+      "plate": "plates_cartoon/scene_01_aerial_meadow/plate.mp4",
+      "anchors_file": "plates_cartoon/scene_01_aerial_meadow/anchors.json",
+      "fg_matte": null,
+      "camera_preset": "aerial_tilt",
+      "lighting_preset": "golden_hour",
+      "flash_cut_in": false,
+      "prop_gag": null,
+      "scene_action": "end_card_chaos",
+      "anchors": [
+        {
+          "name": "anchor_1",
+          "char": "napoleon",
+          "emotion": "angry",
+          "action": "idle",
+          "facing": "right",
+          "speaking": false,
+          "move_x": 0
+        },
+        {
+          "name": "anchor_2",
+          "char": "berthier",
+          "emotion": "panic_sweat",
+          "action": "idle",
+          "facing": "left",
+          "speaking": false,
+          "move_x": 0
+        },
+        {
+          "name": "anchor_3",
+          "char": "sergeant",
+          "emotion": "laugh",
+          "action": "idle",
+          "facing": "right",
+          "speaking": false,
+          "move_x": 0
+        }
+      ],
+      "caption_chunks": [
+        {
+          "text": "Comment BUNNY if",
+          "start": 53.168,
+          "end": 53.869,
+          "emphasis": false
+        },
+        {
+          "text": "you want part",
+          "start": 53.889,
+          "end": 54.59,
+          "emphasis": false
+        },
+        {
+          "text": "two.",
+          "start": 54.61,
+          "end": 54.831,
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "id": "shot_26",
+      "start": 55.0,
+      "end": 58.0,
+      "kit": "castle_courtyard",
+      "plate": "plates_cartoon/scene_02_hunting_line/plate.mp4",
+      "anchors_file": "plates_cartoon/scene_02_hunting_line/anchors.json",
+      "fg_matte": null,
+      "camera_preset": "dolly_in",
+      "lighting_preset": "golden_hour",
+      "flash_cut_in": false,
+      "prop_gag": null,
+      "scene_action": "end_card_chaos",
+      "anchors": [
+        {
+          "name": "anchor_1",
+          "char": "napoleon",
+          "emotion": "angry",
+          "action": "point",
+          "facing": "right",
+          "speaking": false,
+          "move_x": 0
+        },
+        {
+          "name": "anchor_2",
+          "char": "berthier",
+          "emotion": "shocked",
+          "action": "cower",
+          "facing": "left",
+          "speaking": false,
+          "move_x": 0
+        },
+        {
+          "name": "anchor_3",
+          "char": "rookie",
+          "emotion": "laugh",
+          "action": "wave",
+          "facing": "right",
+          "speaking": false,
+          "move_x": 0
+        }
+      ],
+      "caption_chunks": []
+    }
+  ]
+}

@@ -1,0 +1,877 @@
+{
+  "schema_version": "2.2",
+  "image_model_primary": "Tongyi-MAI/Z-Image-Turbo",
+  "image_model_fallback": "black-forest-labs/FLUX.1-schnell",
+  "matting_model": "birefnet-general",
+  "counts": {
+    "props": 124,
+    "backdrops": 32,
+    "substrates": 12
+  },
+  "props": [
+    {
+      "slug": "prop_001_napoleon_bicorne_hat",
+      "category": "history",
+      "prompt": "napoleon bicorne hat"
+    },
+    {
+      "slug": "prop_002_imperial_carriage",
+      "category": "history",
+      "prompt": "imperial carriage"
+    },
+    {
+      "slug": "prop_003_wax_treaty_scroll",
+      "category": "history",
+      "prompt": "wax treaty scroll"
+    },
+    {
+      "slug": "prop_004_equestrian_riding_crop",
+      "category": "history",
+      "prompt": "equestrian riding crop"
+    },
+    {
+      "slug": "prop_005_french_tricolor_flag",
+      "category": "history",
+      "prompt": "french tricolor flag"
+    },
+    {
+      "slug": "prop_006_roman_marble_column",
+      "category": "history",
+      "prompt": "roman marble column"
+    },
+    {
+      "slug": "prop_007_pantheon_dome_cutaway",
+      "category": "history",
+      "prompt": "pantheon dome cutaway"
+    },
+    {
+      "slug": "prop_008_roman_aqueduct_arch",
+      "category": "history",
+      "prompt": "roman aqueduct arch"
+    },
+    {
+      "slug": "prop_009_gladiator_helmet",
+      "category": "history",
+      "prompt": "gladiator helmet"
+    },
+    {
+      "slug": "prop_010_ancient_trireme_ship",
+      "category": "history",
+      "prompt": "ancient trireme ship"
+    },
+    {
+      "slug": "prop_011_medieval_knight_helmet",
+      "category": "history",
+      "prompt": "medieval knight helmet"
+    },
+    {
+      "slug": "prop_012_giant_medieval_snail",
+      "category": "history",
+      "prompt": "giant medieval snail"
+    },
+    {
+      "slug": "prop_013_illuminated_manuscript",
+      "category": "history",
+      "prompt": "illuminated manuscript"
+    },
+    {
+      "slug": "prop_014_feudal_castle_tower",
+      "category": "history",
+      "prompt": "feudal castle tower"
+    },
+    {
+      "slug": "prop_015_royal_gold_crown",
+      "category": "history",
+      "prompt": "royal gold crown"
+    },
+    {
+      "slug": "prop_016_vintage_brass_cannon",
+      "category": "history",
+      "prompt": "vintage brass cannon"
+    },
+    {
+      "slug": "prop_017_wooden_sailing_galleon",
+      "category": "history",
+      "prompt": "wooden sailing galleon"
+    },
+    {
+      "slug": "prop_018_antique_pocket_watch",
+      "category": "history",
+      "prompt": "antique pocket watch"
+    },
+    {
+      "slug": "prop_019_quill_and_inkwell",
+      "category": "history",
+      "prompt": "quill and inkwell"
+    },
+    {
+      "slug": "prop_020_red_wax_stamp",
+      "category": "history",
+      "prompt": "red wax stamp"
+    },
+    {
+      "slug": "prop_021_brick_window_arch",
+      "category": "history",
+      "prompt": "brick window arch"
+    },
+    {
+      "slug": "prop_022_russian_beard_token_coin",
+      "category": "history",
+      "prompt": "russian beard token coin"
+    },
+    {
+      "slug": "prop_023_wooden_beer_barrel",
+      "category": "history",
+      "prompt": "wooden beer barrel"
+    },
+    {
+      "slug": "prop_024_victorian_street_lamp",
+      "category": "history",
+      "prompt": "victorian street lamp"
+    },
+    {
+      "slug": "prop_025_vintage_newspaper_stack",
+      "category": "history",
+      "prompt": "vintage newspaper stack"
+    },
+    {
+      "slug": "prop_026_typewriter_1873",
+      "category": "history",
+      "prompt": "typewriter 1873"
+    },
+    {
+      "slug": "prop_027_morse_telegraph_key",
+      "category": "history",
+      "prompt": "morse telegraph key"
+    },
+    {
+      "slug": "prop_028_ancient_greek_amphora",
+      "category": "history",
+      "prompt": "ancient greek amphora"
+    },
+    {
+      "slug": "prop_029_egyptian_obelisk",
+      "category": "history",
+      "prompt": "egyptian obelisk"
+    },
+    {
+      "slug": "prop_030_samurai_kabuto_helmet",
+      "category": "history",
+      "prompt": "samurai kabuto helmet"
+    },
+    {
+      "slug": "prop_031_renaissance_telescope",
+      "category": "history",
+      "prompt": "renaissance telescope"
+    },
+    {
+      "slug": "prop_032_silk_road_caravan_camel",
+      "category": "history",
+      "prompt": "silk road caravan camel"
+    },
+    {
+      "slug": "prop_033_stone_rosetta_tablet",
+      "category": "history",
+      "prompt": "stone rosetta tablet"
+    },
+    {
+      "slug": "prop_034_bronze_roman_shield",
+      "category": "history",
+      "prompt": "bronze roman shield"
+    },
+    {
+      "slug": "prop_035_laurel_wreath_gold",
+      "category": "history",
+      "prompt": "laurel wreath gold"
+    },
+    {
+      "slug": "prop_036_quicklime_mineral_clast",
+      "category": "science",
+      "prompt": "quicklime mineral clast"
+    },
+    {
+      "slug": "prop_037_calcite_crystal_cluster",
+      "category": "science",
+      "prompt": "calcite crystal cluster"
+    },
+    {
+      "slug": "prop_038_roman_brick_kiln",
+      "category": "science",
+      "prompt": "roman brick kiln"
+    },
+    {
+      "slug": "prop_039_vintage_brass_microscope",
+      "category": "science",
+      "prompt": "vintage brass microscope"
+    },
+    {
+      "slug": "prop_040_glass_erlenmeyer_flask",
+      "category": "science",
+      "prompt": "glass erlenmeyer flask"
+    },
+    {
+      "slug": "prop_041_boiling_test_tube_rack",
+      "category": "science",
+      "prompt": "boiling test tube rack"
+    },
+    {
+      "slug": "prop_042_brass_caliper_gauge",
+      "category": "science",
+      "prompt": "brass caliper gauge"
+    },
+    {
+      "slug": "prop_043_mercury_thermometer",
+      "category": "science",
+      "prompt": "mercury thermometer"
+    },
+    {
+      "slug": "prop_044_molecular_atom_model",
+      "category": "science",
+      "prompt": "molecular atom model"
+    },
+    {
+      "slug": "prop_045_dna_double_helix",
+      "category": "science",
+      "prompt": "dna double helix"
+    },
+    {
+      "slug": "prop_046_antikythera_bronze_gear",
+      "category": "science",
+      "prompt": "antikythera bronze gear"
+    },
+    {
+      "slug": "prop_047_clockwork_gears_cluster",
+      "category": "science",
+      "prompt": "clockwork gears cluster"
+    },
+    {
+      "slug": "prop_048_prism_light_spectrum",
+      "category": "science",
+      "prompt": "prism light spectrum"
+    },
+    {
+      "slug": "prop_049_magnet_horseshoe_red",
+      "category": "science",
+      "prompt": "magnet horseshoe red"
+    },
+    {
+      "slug": "prop_050_copper_tesla_coil",
+      "category": "science",
+      "prompt": "copper tesla coil"
+    },
+    {
+      "slug": "prop_051_airplane_window_pinhole",
+      "category": "science",
+      "prompt": "airplane window pinhole"
+    },
+    {
+      "slug": "prop_052_rocket_booster_nozzle",
+      "category": "science",
+      "prompt": "rocket booster nozzle"
+    },
+    {
+      "slug": "prop_053_orbital_satellite",
+      "category": "science",
+      "prompt": "orbital satellite"
+    },
+    {
+      "slug": "prop_054_cratered_moon_globe",
+      "category": "science",
+      "prompt": "cratered moon globe"
+    },
+    {
+      "slug": "prop_055_earth_cross_section",
+      "category": "science",
+      "prompt": "earth cross section"
+    },
+    {
+      "slug": "prop_056_volcano_erupting_cutaway",
+      "category": "science",
+      "prompt": "volcano erupting cutaway"
+    },
+    {
+      "slug": "prop_057_ocean_trench_sonar",
+      "category": "science",
+      "prompt": "ocean trench sonar"
+    },
+    {
+      "slug": "prop_058_tardigrade_water_bear",
+      "category": "science",
+      "prompt": "tardigrade water bear"
+    },
+    {
+      "slug": "prop_059_slime_mold_network",
+      "category": "science",
+      "prompt": "slime mold network"
+    },
+    {
+      "slug": "prop_060_petri_dish_culture",
+      "category": "science",
+      "prompt": "petri dish culture"
+    },
+    {
+      "slug": "prop_061_swiss_cheese_wedge",
+      "category": "science",
+      "prompt": "swiss cheese wedge"
+    },
+    {
+      "slug": "prop_062_hay_stalk_bundle",
+      "category": "science",
+      "prompt": "hay stalk bundle"
+    },
+    {
+      "slug": "prop_063_radar_dish_ww2",
+      "category": "science",
+      "prompt": "radar dish ww2"
+    },
+    {
+      "slug": "prop_064_lightning_bolt_arc",
+      "category": "science",
+      "prompt": "lightning bolt arc"
+    },
+    {
+      "slug": "prop_065_water_droplet_splash",
+      "category": "science",
+      "prompt": "water droplet splash"
+    },
+    {
+      "slug": "prop_066_fluffy_white_farm_rabbit",
+      "category": "animals_and_nature",
+      "prompt": "fluffy white farm rabbit"
+    },
+    {
+      "slug": "prop_067_sprinting_brown_wild_hare",
+      "category": "animals_and_nature",
+      "prompt": "sprinting brown wild hare"
+    },
+    {
+      "slug": "prop_068_wooden_slatted_rabbit_crate",
+      "category": "animals_and_nature",
+      "prompt": "wooden slatted rabbit crate"
+    },
+    {
+      "slug": "prop_069_fresh_orange_carrot",
+      "category": "animals_and_nature",
+      "prompt": "fresh orange carrot"
+    },
+    {
+      "slug": "prop_070_australian_running_emu",
+      "category": "animals_and_nature",
+      "prompt": "australian running emu"
+    },
+    {
+      "slug": "prop_071_pistol_shrimp_claw",
+      "category": "animals_and_nature",
+      "prompt": "pistol shrimp claw"
+    },
+    {
+      "slug": "prop_072_mimic_octopus_disguise",
+      "category": "animals_and_nature",
+      "prompt": "mimic octopus disguise"
+    },
+    {
+      "slug": "prop_073_clever_black_crow",
+      "category": "animals_and_nature",
+      "prompt": "clever black crow"
+    },
+    {
+      "slug": "prop_074_sly_red_fox",
+      "category": "animals_and_nature",
+      "prompt": "sly red fox"
+    },
+    {
+      "slug": "prop_075_slow_mossy_turtle",
+      "category": "animals_and_nature",
+      "prompt": "slow mossy turtle"
+    },
+    {
+      "slug": "prop_076_fluffy_brown_bear",
+      "category": "animals_and_nature",
+      "prompt": "fluffy brown bear"
+    },
+    {
+      "slug": "prop_077_regal_lion_head",
+      "category": "animals_and_nature",
+      "prompt": "regal lion head"
+    },
+    {
+      "slug": "prop_078_soaring_eagle",
+      "category": "animals_and_nature",
+      "prompt": "soaring eagle"
+    },
+    {
+      "slug": "prop_079_curious_owl",
+      "category": "animals_and_nature",
+      "prompt": "curious owl"
+    },
+    {
+      "slug": "prop_080_honeybee_worker",
+      "category": "animals_and_nature",
+      "prompt": "honeybee worker"
+    },
+    {
+      "slug": "prop_081_giant_squid_tentacle",
+      "category": "animals_and_nature",
+      "prompt": "giant squid tentacle"
+    },
+    {
+      "slug": "prop_082_deep_sea_anglerfish",
+      "category": "animals_and_nature",
+      "prompt": "deep sea anglerfish"
+    },
+    {
+      "slug": "prop_083_coral_reef_branch",
+      "category": "animals_and_nature",
+      "prompt": "coral reef branch"
+    },
+    {
+      "slug": "prop_084_cypress_tree_tall",
+      "category": "animals_and_nature",
+      "prompt": "cypress tree tall"
+    },
+    {
+      "slug": "prop_085_ancient_oak_tree",
+      "category": "animals_and_nature",
+      "prompt": "ancient oak tree"
+    },
+    {
+      "slug": "prop_086_storm_cloud_rain",
+      "category": "animals_and_nature",
+      "prompt": "storm cloud rain"
+    },
+    {
+      "slug": "prop_087_golden_sun_rays",
+      "category": "animals_and_nature",
+      "prompt": "golden sun rays"
+    },
+    {
+      "slug": "prop_088_crescent_moon_stars",
+      "category": "animals_and_nature",
+      "prompt": "crescent moon stars"
+    },
+    {
+      "slug": "prop_089_mountain_peak_snow",
+      "category": "animals_and_nature",
+      "prompt": "mountain peak snow"
+    },
+    {
+      "slug": "prop_090_wheat_sheaf_bundle",
+      "category": "animals_and_nature",
+      "prompt": "wheat sheaf bundle"
+    },
+    {
+      "slug": "prop_091_tropical_pineapple",
+      "category": "animals_and_nature",
+      "prompt": "tropical pineapple"
+    },
+    {
+      "slug": "prop_092_salmon_fish_silver",
+      "category": "animals_and_nature",
+      "prompt": "salmon fish silver"
+    },
+    {
+      "slug": "prop_093_medieval_horse_saddle",
+      "category": "animals_and_nature",
+      "prompt": "medieval horse saddle"
+    },
+    {
+      "slug": "prop_094_carrier_pigeon",
+      "category": "animals_and_nature",
+      "prompt": "carrier pigeon"
+    },
+    {
+      "slug": "prop_095_tiny_field_mouse",
+      "category": "animals_and_nature",
+      "prompt": "tiny field mouse"
+    },
+    {
+      "slug": "prop_096_magnifying_glass_brass",
+      "category": "facts_and_mystery",
+      "prompt": "magnifying glass brass"
+    },
+    {
+      "slug": "prop_097_antique_hourglass_sand",
+      "category": "facts_and_mystery",
+      "prompt": "antique hourglass sand"
+    },
+    {
+      "slug": "prop_098_ornate_pocket_compass",
+      "category": "facts_and_mystery",
+      "prompt": "ornate pocket compass"
+    },
+    {
+      "slug": "prop_099_vintage_globe_stand",
+      "category": "facts_and_mystery",
+      "prompt": "vintage globe stand"
+    },
+    {
+      "slug": "prop_100_locked_iron_chest",
+      "category": "facts_and_mystery",
+      "prompt": "locked iron chest"
+    },
+    {
+      "slug": "prop_101_skeleton_brass_key",
+      "category": "facts_and_mystery",
+      "prompt": "skeleton brass key"
+    },
+    {
+      "slug": "prop_102_red_stamped_dossier",
+      "category": "facts_and_mystery",
+      "prompt": "red stamped dossier"
+    },
+    {
+      "slug": "prop_103_top_secret_folder",
+      "category": "facts_and_mystery",
+      "prompt": "top secret folder"
+    },
+    {
+      "slug": "prop_104_vintage_camera_bellows",
+      "category": "facts_and_mystery",
+      "prompt": "vintage camera bellows"
+    },
+    {
+      "slug": "prop_105_gramophone_brass_horn",
+      "category": "facts_and_mystery",
+      "prompt": "gramophone brass horn"
+    },
+    {
+      "slug": "prop_106_ketchup_apothecary_bottle",
+      "category": "facts_and_mystery",
+      "prompt": "ketchup apothecary bottle"
+    },
+    {
+      "slug": "prop_107_vintage_medicine_pillbox",
+      "category": "facts_and_mystery",
+      "prompt": "vintage medicine pillbox"
+    },
+    {
+      "slug": "prop_108_opera_viking_helmet",
+      "category": "facts_and_mystery",
+      "prompt": "opera viking helmet"
+    },
+    {
+      "slug": "prop_109_train_track_gauge",
+      "category": "facts_and_mystery",
+      "prompt": "train track gauge"
+    },
+    {
+      "slug": "prop_110_golden_balance_scale",
+      "category": "facts_and_mystery",
+      "prompt": "golden balance scale"
+    },
+    {
+      "slug": "prop_111_gavel_wooden_judge",
+      "category": "facts_and_mystery",
+      "prompt": "gavel wooden judge"
+    },
+    {
+      "slug": "prop_112_law_book_leather",
+      "category": "facts_and_mystery",
+      "prompt": "law book leather"
+    },
+    {
+      "slug": "prop_113_cipher_wheel_brass",
+      "category": "facts_and_mystery",
+      "prompt": "cipher wheel brass"
+    },
+    {
+      "slug": "prop_114_voynich_botanical_plant",
+      "category": "facts_and_mystery",
+      "prompt": "voynich botanical plant"
+    },
+    {
+      "slug": "prop_115_shipwreck_anchor_rusted",
+      "category": "facts_and_mystery",
+      "prompt": "shipwreck anchor rusted"
+    },
+    {
+      "slug": "prop_116_treasure_map_rolled",
+      "category": "facts_and_mystery",
+      "prompt": "treasure map rolled"
+    },
+    {
+      "slug": "prop_117_lantern_warm_glow",
+      "category": "facts_and_mystery",
+      "prompt": "lantern warm glow"
+    },
+    {
+      "slug": "prop_118_hourglass_cracked",
+      "category": "facts_and_mystery",
+      "prompt": "hourglass cracked"
+    },
+    {
+      "slug": "prop_119_question_mark_stamped",
+      "category": "facts_and_mystery",
+      "prompt": "question mark stamped"
+    },
+    {
+      "slug": "prop_120_exclamation_stamp_red",
+      "category": "facts_and_mystery",
+      "prompt": "exclamation stamp red"
+    },
+    {
+      "slug": "prop_121_clipboard_checklist",
+      "category": "facts_and_mystery",
+      "prompt": "clipboard checklist"
+    },
+    {
+      "slug": "prop_122_spectacles_round_brass",
+      "category": "facts_and_mystery",
+      "prompt": "spectacles round brass"
+    },
+    {
+      "slug": "prop_123_megaphone_vintage",
+      "category": "facts_and_mystery",
+      "prompt": "megaphone vintage"
+    },
+    {
+      "slug": "prop_124_trophy_cup_gold",
+      "category": "facts_and_mystery",
+      "prompt": "trophy cup gold"
+    }
+  ],
+  "backdrops": [
+    {
+      "slug": "bg_01_french_meadow_day",
+      "width": 1080,
+      "height": 1920,
+      "prompt": "sunlit 1807 French countryside meadow with rolling hills and soft clouds"
+    },
+    {
+      "slug": "bg_02_europe_parchment_warm",
+      "width": 1080,
+      "height": 1920,
+      "prompt": "warm antique cartographer parchment background with subtle compass lines"
+    },
+    {
+      "slug": "bg_03_roman_piazza_sunlit",
+      "width": 1080,
+      "height": 1920,
+      "prompt": "warm sunlit ancient Roman piazza sky and distant travertine arches"
+    },
+    {
+      "slug": "bg_04_roman_kiln_twilight",
+      "width": 1080,
+      "height": 1920,
+      "prompt": "dramatic twilight terracotta sky above ancient Roman stone arches"
+    },
+    {
+      "slug": "bg_05_mit_lab_interior",
+      "width": 1080,
+      "height": 1920,
+      "prompt": "warm editorial university laboratory wall with tall window and wooden bench"
+    },
+    {
+      "slug": "bg_06_stormy_roman_street",
+      "width": 1080,
+      "height": 1920,
+      "prompt": "moody slate blue storm sky over terracotta Roman rooftops"
+    },
+    {
+      "slug": "bg_07_mediterranean_harbor",
+      "width": 1080,
+      "height": 1920,
+      "prompt": "bright azure Mediterranean sea horizon and sunlit stone pier"
+    },
+    {
+      "slug": "bg_08_australian_outback",
+      "width": 1080,
+      "height": 1920,
+      "prompt": "warm ochre Australian outback plains under expansive blue sky"
+    },
+    {
+      "slug": "bg_09_zanzibar_harbor_1896",
+      "width": 1080,
+      "height": 1920,
+      "prompt": "tropical 1896 Indian Ocean harbor dawn with distant stone palace"
+    },
+    {
+      "slug": "bg_10_medieval_abbey_desk",
+      "width": 1080,
+      "height": 1920,
+      "prompt": "warm candlelit medieval scriptorium stone wall and oak desk"
+    },
+    {
+      "slug": "bg_11_victorian_london_fog",
+      "width": 1080,
+      "height": 1920,
+      "prompt": "warm sepia-slate 1800s London brick street with soft morning mist"
+    },
+    {
+      "slug": "bg_12_tokyo_rail_blueprint",
+      "width": 1080,
+      "height": 1920,
+      "prompt": "clean editorial royal-cobalt architectural blueprint grid background"
+    },
+    {
+      "slug": "bg_13_deep_ocean_abyss",
+      "width": 1080,
+      "height": 1920,
+      "prompt": "layered muted teal-to-indigo deep sea watercolor gradient"
+    },
+    {
+      "slug": "bg_14_alpine_swiss_pasture",
+      "width": 1080,
+      "height": 1920,
+      "prompt": "crisp sunlit Swiss alpine green valley and wooden barn silhouette"
+    },
+    {
+      "slug": "bg_15_ww2_radar_coast",
+      "width": 1080,
+      "height": 1920,
+      "prompt": "dramatic 1940s British chalk cliffs and twilight sky"
+    },
+    {
+      "slug": "bg_16_nordic_fjord_dawn",
+      "width": 1080,
+      "height": 1920,
+      "prompt": "muted slate Scandinavian fjord mountains and golden sunrise"
+    },
+    {
+      "slug": "bg_17_russian_winter_square",
+      "width": 1080,
+      "height": 1920,
+      "prompt": "crisp pale-blue 1700s Russian winter sky over warm ochre buildings"
+    },
+    {
+      "slug": "bg_18_space_orbital_horizon",
+      "width": 1080,
+      "height": 1920,
+      "prompt": "deep muted indigo upper atmosphere curve with warm sunlight edge"
+    },
+    {
+      "slug": "bg_19_ancient_greek_cliff",
+      "width": 1080,
+      "height": 1920,
+      "prompt": "sun-bleached Aegean limestone cliff overlooking turquoise sea"
+    },
+    {
+      "slug": "bg_20_egyptian_desert_gold",
+      "width": 1080,
+      "height": 1920,
+      "prompt": "warm golden sand dunes under soft cobalt desert sky"
+    },
+    {
+      "slug": "bg_21_renaissance_study",
+      "width": 1080,
+      "height": 1920,
+      "prompt": "warm ochre Renaissance workshop wall with arched sunlit window"
+    },
+    {
+      "slug": "bg_22_georgian_ballroom",
+      "width": 1080,
+      "height": 1920,
+      "prompt": "warm cream and gold 1700s Georgian manor interior backdrop"
+    },
+    {
+      "slug": "bg_23_courtroom_wood_panel",
+      "width": 1080,
+      "height": 1920,
+      "prompt": "warm mahogany historic courtroom paneled wall backdrop"
+    },
+    {
+      "slug": "bg_24_volcanic_ash_horizon",
+      "width": 1080,
+      "height": 1920,
+      "prompt": "dramatic warm terracotta volcanic sunset sky with distant peak"
+    },
+    {
+      "slug": "bg_25_subway_tile_editorial",
+      "width": 1080,
+      "height": 1920,
+      "prompt": "clean muted cream ceramic station wall with subtle ink grid"
+    },
+    {
+      "slug": "bg_26_library_archival_shelves",
+      "width": 1080,
+      "height": 1920,
+      "prompt": "soft out-of-focus antique library shelves in warm umber tones"
+    },
+    {
+      "slug": "bg_27_botanical_field_notes",
+      "width": 1080,
+      "height": 1920,
+      "prompt": "warm cream botanical notebook page with faint ruled ink lines"
+    },
+    {
+      "slug": "bg_28_industrial_iron_bridge",
+      "width": 1080,
+      "height": 1920,
+      "prompt": "muted slate sky behind riveted vintage steel bridge trusses"
+    },
+    {
+      "slug": "bg_29_mountain_pass_dawn",
+      "width": 1080,
+      "height": 1920,
+      "prompt": "layered warm misty alpine peaks at sunrise"
+    },
+    {
+      "slug": "bg_30_coastal_lighthouse_dusk",
+      "width": 1080,
+      "height": 1920,
+      "prompt": "warm amber dusk sky over rocky coastal cliff"
+    },
+    {
+      "slug": "bg_31_storybook_clouds_day",
+      "width": 1080,
+      "height": 1920,
+      "prompt": "cheerful sunlit cerulean sky with hand-painted puffy cream clouds"
+    },
+    {
+      "slug": "bg_32_noir_archive_shadow",
+      "width": 1080,
+      "height": 1920,
+      "prompt": "moody warm charcoal-sepia archival backdrop with soft spotlight"
+    }
+  ],
+  "substrates": [
+    {
+      "slug": "sub_01_cold_press_watercolor",
+      "prompt": "seamless warm cream cold-press watercolor paper texture"
+    },
+    {
+      "slug": "sub_02_aged_parchment",
+      "prompt": "seamless 18th-century warm aged parchment manuscript paper"
+    },
+    {
+      "slug": "sub_03_architect_blueprint",
+      "prompt": "seamless royal cobalt drafted blueprint paper with faint grid"
+    },
+    {
+      "slug": "sub_04_kraft_cut_paper",
+      "prompt": "seamless warm tan recycled kraft cut-paper fiber texture"
+    },
+    {
+      "slug": "sub_05_linen_bookcloth",
+      "prompt": "seamless warm ochre vintage woven linen bookcloth texture"
+    },
+    {
+      "slug": "sub_06_newsprint_vintage",
+      "prompt": "seamless subtle off-white vintage letterpress newsprint grain"
+    },
+    {
+      "slug": "sub_07_chalkboard_slate",
+      "prompt": "seamless muted dark teal-slate matte chalkboard texture"
+    },
+    {
+      "slug": "sub_08_vellum_translucent",
+      "prompt": "seamless soft ivory archival vellum paper grain"
+    },
+    {
+      "slug": "sub_09_terracotta_plaster",
+      "prompt": "seamless warm matte Mediterranean lime plaster wall texture"
+    },
+    {
+      "slug": "sub_10_travertine_stone",
+      "prompt": "seamless warm pale Roman travertine stone surface grain"
+    },
+    {
+      "slug": "sub_11_woodcut_paper",
+      "prompt": "seamless handmade cotton rag woodcut printmaking paper"
+    },
+    {
+      "slug": "sub_12_sepia_halftone",
+      "prompt": "seamless warm sepia editorial subtle halftone paper texture"
+    }
+  ]
+}

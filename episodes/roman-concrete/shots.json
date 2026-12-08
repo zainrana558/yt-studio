@@ -1,0 +1,1410 @@
+{
+  "schema_version": "2.0",
+  "episode_slug": "roman-concrete",
+  "title": "Why Roman Concrete Lasts 2,000 Years",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "duration_sec": 58.0,
+  "audio": {
+    "vo": "episodes/roman-concrete/build/vo.wav",
+    "music": "music_bed_ducked.wav"
+  },
+  "hook_card": {
+    "line1": "Why does Roman concrete",
+    "line2": "NEVER crack?",
+    "emoji": "\ud83c\udfdb\ufe0f",
+    "duration_sec": 2.5
+  },
+  "end_card": {
+    "verb": "COMMENT",
+    "keyword": "STONE",
+    "subtext": "for more ancient engineering",
+    "duration_sec": 3.0
+  },
+  "shots": [
+    {
+      "id": "shot_01",
+      "start": 0.0,
+      "end": 1.2,
+      "kit": "desert_ruins",
+      "plate": "plates/desert_ruins/plate.mp4",
+      "anchors_file": "plates/desert_ruins/anchors.json",
+      "fg_matte": "plates/desert_ruins/fg_matte.webm",
+      "camera_preset": "aerial_tilt",
+      "lighting_preset": "golden_hour",
+      "flash_cut_in": false,
+      "prop_gag": null,
+      "anchors": [
+        {
+          "name": "anchor_1",
+          "char": "senator",
+          "emotion": "smug",
+          "action": "idle",
+          "facing": "right",
+          "speaking": true
+        },
+        {
+          "name": "anchor_2",
+          "char": "scientist",
+          "emotion": "shocked",
+          "action": "idle",
+          "facing": "left",
+          "speaking": false
+        }
+      ],
+      "caption_chunks": [
+        {
+          "text": "Why does Roman",
+          "start": 0.05,
+          "end": 0.706,
+          "emphasis": false
+        },
+        {
+          "text": "concrete last two",
+          "start": 0.724,
+          "end": 1.38,
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "id": "shot_02",
+      "start": 1.2,
+      "end": 3.442,
+      "kit": "desert_ruins",
+      "plate": "plates/desert_ruins/plate.mp4",
+      "anchors_file": "plates/desert_ruins/anchors.json",
+      "fg_matte": "plates/desert_ruins/fg_matte.webm",
+      "camera_preset": "dolly_in",
+      "lighting_preset": "overcast",
+      "flash_cut_in": false,
+      "prop_gag": "50 YEARS",
+      "anchors": [
+        {
+          "name": "anchor_1",
+          "char": "scientist",
+          "emotion": "sad",
+          "action": "shrug",
+          "facing": "right",
+          "speaking": true
+        },
+        {
+          "name": "anchor_2",
+          "char": "senator",
+          "emotion": "smirk",
+          "action": "idle",
+          "facing": "left",
+          "speaking": false
+        }
+      ],
+      "caption_chunks": [
+        {
+          "text": "thousand years?",
+          "start": 1.398,
+          "end": 1.829,
+          "emphasis": true
+        },
+        {
+          "text": "Modern concrete bridges",
+          "start": 1.847,
+          "end": 2.503,
+          "emphasis": false
+        },
+        {
+          "text": "start crumbling in",
+          "start": 2.52,
+          "end": 3.176,
+          "emphasis": false
+        },
+        {
+          "text": "fifty years.",
+          "start": 3.194,
+          "end": 3.625,
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "id": "shot_03",
+      "start": 3.442,
+      "end": 5.684,
+      "kit": "desert_ruins",
+      "plate": "plates/desert_ruins/plate.mp4",
+      "anchors_file": "plates/desert_ruins/anchors.json",
+      "fg_matte": "plates/desert_ruins/fg_matte.webm",
+      "camera_preset": "orbit",
+      "lighting_preset": "golden_hour",
+      "flash_cut_in": false,
+      "prop_gag": "2,000 YEARS",
+      "anchors": [
+        {
+          "name": "anchor_1",
+          "char": "senator",
+          "emotion": "smug",
+          "action": "point",
+          "facing": "right",
+          "speaking": true
+        },
+        {
+          "name": "anchor_2",
+          "char": "scientist",
+          "emotion": "shocked",
+          "action": "idle",
+          "facing": "left",
+          "speaking": false
+        }
+      ],
+      "caption_chunks": [
+        {
+          "text": "Meanwhile the Roman",
+          "start": 3.643,
+          "end": 4.299,
+          "emphasis": false
+        },
+        {
+          "text": "Pantheon dome still",
+          "start": 4.317,
+          "end": 4.973,
+          "emphasis": false
+        },
+        {
+          "text": "stands with zero",
+          "start": 4.991,
+          "end": 5.647,
+          "emphasis": true
+        },
+        {
+          "text": "steel.",
+          "start": 5.665,
+          "end": 5.871,
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "id": "shot_04",
+      "start": 5.684,
+      "end": 7.926,
+      "kit": "desert_ruins",
+      "plate": "plates/desert_ruins/plate.mp4",
+      "anchors_file": "plates/desert_ruins/anchors.json",
+      "fg_matte": "plates/desert_ruins/fg_matte.webm",
+      "camera_preset": "corridor_dolly",
+      "lighting_preset": "golden_hour",
+      "flash_cut_in": false,
+      "prop_gag": "SEAWATER",
+      "anchors": [
+        {
+          "name": "anchor_1",
+          "char": "senator",
+          "emotion": "laugh",
+          "action": "wave",
+          "facing": "right",
+          "speaking": true
+        },
+        {
+          "name": "anchor_2",
+          "char": "scientist",
+          "emotion": "neutral_lidded",
+          "action": "hold_prop",
+          "facing": "left",
+          "speaking": false
+        }
+      ],
+      "caption_chunks": [
+        {
+          "text": "Even ancient Roman",
+          "start": 5.889,
+          "end": 6.545,
+          "emphasis": false
+        },
+        {
+          "text": "harbor piers get",
+          "start": 6.563,
+          "end": 7.219,
+          "emphasis": false
+        },
+        {
+          "text": "stronger in salty",
+          "start": 7.237,
+          "end": 7.893,
+          "emphasis": false
+        },
+        {
+          "text": "seawater.",
+          "start": 7.911,
+          "end": 8.117,
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "id": "shot_05",
+      "start": 7.926,
+      "end": 10.168,
+      "kit": "desert_ruins",
+      "plate": "plates/desert_ruins/plate.mp4",
+      "anchors_file": "plates/desert_ruins/anchors.json",
+      "fg_matte": "plates/desert_ruins/fg_matte.webm",
+      "camera_preset": "face_push",
+      "lighting_preset": "overcast",
+      "flash_cut_in": false,
+      "prop_gag": null,
+      "anchors": [
+        {
+          "name": "anchor_1",
+          "char": "scientist",
+          "emotion": "neutral_lidded",
+          "action": "talk",
+          "facing": "right",
+          "speaking": true
+        }
+      ],
+      "caption_chunks": [
+        {
+          "text": "For decades engineers",
+          "start": 8.135,
+          "end": 8.791,
+          "emphasis": false
+        },
+        {
+          "text": "thought Romans just",
+          "start": 8.809,
+          "end": 9.465,
+          "emphasis": false
+        },
+        {
+          "text": "had better volcanic",
+          "start": 9.483,
+          "end": 10.139,
+          "emphasis": true
+        },
+        {
+          "text": "ash.",
+          "start": 10.157,
+          "end": 10.363,
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "id": "shot_06",
+      "start": 10.168,
+      "end": 12.41,
+      "kit": "desert_ruins",
+      "plate": "plates/desert_ruins/plate.mp4",
+      "anchors_file": "plates/desert_ruins/anchors.json",
+      "fg_matte": "plates/desert_ruins/fg_matte.webm",
+      "camera_preset": "dolly_in",
+      "lighting_preset": "golden_hour",
+      "flash_cut_in": false,
+      "prop_gag": "MIT 2023",
+      "anchors": [
+        {
+          "name": "anchor_1",
+          "char": "scientist",
+          "emotion": "shocked",
+          "action": "hold_prop",
+          "facing": "right",
+          "speaking": true
+        },
+        {
+          "name": "anchor_2",
+          "char": "senator",
+          "emotion": "smug",
+          "action": "idle",
+          "facing": "left",
+          "speaking": false
+        }
+      ],
+      "caption_chunks": [
+        {
+          "text": "Then in 2023",
+          "start": 10.381,
+          "end": 11.037,
+          "emphasis": false
+        },
+        {
+          "text": "an MIT team",
+          "start": 11.055,
+          "end": 11.711,
+          "emphasis": false
+        },
+        {
+          "text": "zoomed into tiny",
+          "start": 11.729,
+          "end": 12.384,
+          "emphasis": false
+        },
+        {
+          "text": "white specks.",
+          "start": 12.402,
+          "end": 12.834,
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "id": "shot_07",
+      "start": 12.41,
+      "end": 14.652,
+      "kit": "trench",
+      "plate": "plates/trench/plate.mp4",
+      "anchors_file": "plates/trench/anchors.json",
+      "fg_matte": "plates/trench/fg_matte.webm",
+      "camera_preset": "corridor_dolly",
+      "lighting_preset": "overcast",
+      "flash_cut_in": false,
+      "prop_gag": null,
+      "anchors": [
+        {
+          "name": "anchor_1",
+          "char": "scientist",
+          "emotion": "smirk",
+          "action": "point",
+          "facing": "right",
+          "speaking": true
+        },
+        {
+          "name": "anchor_2",
+          "char": "rookie",
+          "emotion": "neutral_lidded",
+          "action": "shrug",
+          "facing": "left",
+          "speaking": false
+        }
+      ],
+      "caption_chunks": [
+        {
+          "text": "Everyone had dismissed",
+          "start": 12.852,
+          "end": 13.507,
+          "emphasis": false
+        },
+        {
+          "text": "those specks as",
+          "start": 13.525,
+          "end": 14.181,
+          "emphasis": false
+        },
+        {
+          "text": "sloppy mixing.",
+          "start": 14.199,
+          "end": 14.63,
+          "emphasis": false
+        },
+        {
+          "text": "Turns out the",
+          "start": 14.648,
+          "end": 15.304,
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "id": "shot_08",
+      "start": 14.652,
+      "end": 16.894,
+      "kit": "desert_ruins",
+      "plate": "plates/desert_ruins/plate.mp4",
+      "anchors_file": "plates/desert_ruins/anchors.json",
+      "fg_matte": "plates/desert_ruins/fg_matte.webm",
+      "camera_preset": "face_push",
+      "lighting_preset": "golden_hour",
+      "flash_cut_in": false,
+      "prop_gag": null,
+      "anchors": [
+        {
+          "name": "anchor_1",
+          "char": "senator",
+          "emotion": "smug",
+          "action": "talk",
+          "facing": "right",
+          "speaking": true
+        }
+      ],
+      "caption_chunks": [
+        {
+          "text": "Romans did it",
+          "start": 15.322,
+          "end": 15.978,
+          "emphasis": false
+        },
+        {
+          "text": "on purpose.",
+          "start": 15.996,
+          "end": 16.427,
+          "emphasis": false
+        },
+        {
+          "text": "They used quicklime",
+          "start": 16.445,
+          "end": 17.101,
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "id": "shot_09",
+      "start": 16.894,
+      "end": 19.136,
+      "kit": "desert_ruins",
+      "plate": "plates/desert_ruins/plate.mp4",
+      "anchors_file": "plates/desert_ruins/anchors.json",
+      "fg_matte": "plates/desert_ruins/fg_matte.webm",
+      "camera_preset": "orbit",
+      "lighting_preset": "lantern_night",
+      "flash_cut_in": false,
+      "prop_gag": "HOT MIX!",
+      "anchors": [
+        {
+          "name": "anchor_1",
+          "char": "senator",
+          "emotion": "laugh",
+          "action": "wave",
+          "facing": "right",
+          "speaking": true
+        },
+        {
+          "name": "anchor_2",
+          "char": "scientist",
+          "emotion": "shocked",
+          "action": "idle",
+          "facing": "left",
+          "speaking": false
+        }
+      ],
+      "caption_chunks": [
+        {
+          "text": "instead of slaked",
+          "start": 17.119,
+          "end": 17.775,
+          "emphasis": false
+        },
+        {
+          "text": "lime in a",
+          "start": 17.793,
+          "end": 18.448,
+          "emphasis": false
+        },
+        {
+          "text": "fiery kiln.",
+          "start": 18.466,
+          "end": 18.898,
+          "emphasis": false
+        },
+        {
+          "text": "Mixing it hot",
+          "start": 18.916,
+          "end": 19.571,
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "id": "shot_10",
+      "start": 19.136,
+      "end": 21.378,
+      "kit": "desert_ruins",
+      "plate": "plates/desert_ruins/plate.mp4",
+      "anchors_file": "plates/desert_ruins/anchors.json",
+      "fg_matte": "plates/desert_ruins/fg_matte.webm",
+      "camera_preset": "top_down",
+      "lighting_preset": "lantern_night",
+      "flash_cut_in": false,
+      "prop_gag": "LIME CLASTS",
+      "anchors": [
+        {
+          "name": "anchor_1",
+          "char": "senator",
+          "emotion": "smug",
+          "action": "point",
+          "facing": "right",
+          "speaking": true
+        },
+        {
+          "name": "anchor_2",
+          "char": "scientist",
+          "emotion": "neutral_lidded",
+          "action": "hold_prop",
+          "facing": "left",
+          "speaking": false
+        }
+      ],
+      "caption_chunks": [
+        {
+          "text": "trapped pure reactive",
+          "start": 19.589,
+          "end": 20.245,
+          "emphasis": false
+        },
+        {
+          "text": "calcium clasts inside",
+          "start": 20.263,
+          "end": 20.919,
+          "emphasis": false
+        },
+        {
+          "text": "the wall.",
+          "start": 20.937,
+          "end": 21.368,
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "id": "shot_11",
+      "start": 21.378,
+      "end": 23.62,
+      "kit": "desert_ruins",
+      "plate": "plates/desert_ruins/plate.mp4",
+      "anchors_file": "plates/desert_ruins/anchors.json",
+      "fg_matte": "plates/desert_ruins/fg_matte.webm",
+      "camera_preset": "dolly_in",
+      "lighting_preset": "overcast",
+      "flash_cut_in": false,
+      "prop_gag": null,
+      "anchors": [
+        {
+          "name": "anchor_1",
+          "char": "scientist",
+          "emotion": "shocked",
+          "action": "point",
+          "facing": "right",
+          "speaking": true
+        },
+        {
+          "name": "anchor_2",
+          "char": "senator",
+          "emotion": "smirk",
+          "action": "idle",
+          "facing": "left",
+          "speaking": false
+        }
+      ],
+      "caption_chunks": [
+        {
+          "text": "Now watch what",
+          "start": 21.386,
+          "end": 22.042,
+          "emphasis": false
+        },
+        {
+          "text": "happens when a",
+          "start": 22.06,
+          "end": 22.716,
+          "emphasis": false
+        },
+        {
+          "text": "tiny hairline crack",
+          "start": 22.734,
+          "end": 23.389,
+          "emphasis": true
+        },
+        {
+          "text": "forms.",
+          "start": 23.407,
+          "end": 23.614,
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "id": "shot_12",
+      "start": 23.62,
+      "end": 25.862,
+      "kit": "trench",
+      "plate": "plates/trench/plate.mp4",
+      "anchors_file": "plates/trench/anchors.json",
+      "fg_matte": "plates/trench/fg_matte.webm",
+      "camera_preset": "corridor_dolly",
+      "lighting_preset": "night_moon",
+      "flash_cut_in": false,
+      "prop_gag": "RAIN HITS",
+      "anchors": [
+        {
+          "name": "anchor_1",
+          "char": "scientist",
+          "emotion": "panic_sweat",
+          "action": "point",
+          "facing": "right",
+          "speaking": true
+        },
+        {
+          "name": "anchor_2",
+          "char": "senator",
+          "emotion": "smug",
+          "action": "idle",
+          "facing": "left",
+          "speaking": false
+        }
+      ],
+      "caption_chunks": [
+        {
+          "text": "Rainwater or seawater",
+          "start": 23.632,
+          "end": 24.288,
+          "emphasis": false
+        },
+        {
+          "text": "sneaks straight into",
+          "start": 24.306,
+          "end": 24.962,
+          "emphasis": false
+        },
+        {
+          "text": "the crack.",
+          "start": 24.98,
+          "end": 25.411,
+          "emphasis": true
+        },
+        {
+          "text": "Instead of rusting",
+          "start": 25.429,
+          "end": 26.084,
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "id": "shot_13",
+      "start": 25.862,
+      "end": 28.104,
+      "kit": "desert_ruins",
+      "plate": "plates/desert_ruins/plate.mp4",
+      "anchors_file": "plates/desert_ruins/anchors.json",
+      "fg_matte": "plates/desert_ruins/fg_matte.webm",
+      "camera_preset": "face_push",
+      "lighting_preset": "golden_hour",
+      "flash_cut_in": false,
+      "prop_gag": null,
+      "anchors": [
+        {
+          "name": "anchor_1",
+          "char": "senator",
+          "emotion": "smirk",
+          "action": "talk",
+          "facing": "right",
+          "speaking": true
+        }
+      ],
+      "caption_chunks": [
+        {
+          "text": "steel rebar,",
+          "start": 26.102,
+          "end": 26.534,
+          "emphasis": false
+        },
+        {
+          "text": "water hits a",
+          "start": 26.552,
+          "end": 27.207,
+          "emphasis": false
+        },
+        {
+          "text": "white lime clast.",
+          "start": 27.225,
+          "end": 27.881,
+          "emphasis": false
+        },
+        {
+          "text": "The lime dissolves",
+          "start": 27.899,
+          "end": 28.555,
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "id": "shot_14",
+      "start": 28.104,
+      "end": 30.346,
+      "kit": "desert_ruins",
+      "plate": "plates/desert_ruins/plate.mp4",
+      "anchors_file": "plates/desert_ruins/anchors.json",
+      "fg_matte": "plates/desert_ruins/fg_matte.webm",
+      "camera_preset": "orbit",
+      "lighting_preset": "golden_hour",
+      "flash_cut_in": false,
+      "prop_gag": "CALCIUM",
+      "anchors": [
+        {
+          "name": "anchor_1",
+          "char": "scientist",
+          "emotion": "laugh",
+          "action": "wave",
+          "facing": "right",
+          "speaking": true
+        },
+        {
+          "name": "anchor_2",
+          "char": "senator",
+          "emotion": "smug",
+          "action": "idle",
+          "facing": "left",
+          "speaking": false
+        }
+      ],
+      "caption_chunks": [
+        {
+          "text": "into a supersaturated",
+          "start": 28.573,
+          "end": 29.229,
+          "emphasis": false
+        },
+        {
+          "text": "calcium soup.",
+          "start": 29.247,
+          "end": 29.678,
+          "emphasis": false
+        },
+        {
+          "text": "Within days it",
+          "start": 29.696,
+          "end": 30.352,
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "id": "shot_15",
+      "start": 30.346,
+      "end": 32.588,
+      "kit": "desert_ruins",
+      "plate": "plates/desert_ruins/plate.mp4",
+      "anchors_file": "plates/desert_ruins/anchors.json",
+      "fg_matte": "plates/desert_ruins/fg_matte.webm",
+      "camera_preset": "top_down",
+      "lighting_preset": "golden_hour",
+      "flash_cut_in": true,
+      "prop_gag": "SELF-HEALED!",
+      "anchors": [
+        {
+          "name": "anchor_1",
+          "char": "scientist",
+          "emotion": "shocked",
+          "action": "wave",
+          "facing": "right",
+          "speaking": true
+        },
+        {
+          "name": "anchor_2",
+          "char": "senator",
+          "emotion": "laugh",
+          "action": "point",
+          "facing": "left",
+          "speaking": false
+        }
+      ],
+      "caption_chunks": [
+        {
+          "text": "crystallizes and literally",
+          "start": 30.37,
+          "end": 31.025,
+          "emphasis": false
+        },
+        {
+          "text": "welds the crack",
+          "start": 31.043,
+          "end": 31.699,
+          "emphasis": true
+        },
+        {
+          "text": "shut.",
+          "start": 31.717,
+          "end": 31.924,
+          "emphasis": false
+        },
+        {
+          "text": "The concrete heals",
+          "start": 31.942,
+          "end": 32.598,
+          "emphasis": true
+        }
+      ]
+    },
+    {
+      "id": "shot_16",
+      "start": 32.588,
+      "end": 34.83,
+      "kit": "desert_ruins",
+      "plate": "plates/desert_ruins/plate.mp4",
+      "anchors_file": "plates/desert_ruins/anchors.json",
+      "fg_matte": "plates/desert_ruins/fg_matte.webm",
+      "camera_preset": "face_push",
+      "lighting_preset": "golden_hour",
+      "flash_cut_in": false,
+      "prop_gag": null,
+      "anchors": [
+        {
+          "name": "anchor_1",
+          "char": "senator",
+          "emotion": "laugh",
+          "action": "talk",
+          "facing": "right",
+          "speaking": true
+        }
+      ],
+      "caption_chunks": [
+        {
+          "text": "itself like living",
+          "start": 32.616,
+          "end": 33.271,
+          "emphasis": false
+        },
+        {
+          "text": "bone.",
+          "start": 33.289,
+          "end": 33.496,
+          "emphasis": false
+        },
+        {
+          "text": "Modern builders left",
+          "start": 33.514,
+          "end": 34.17,
+          "emphasis": false
+        },
+        {
+          "text": "quicklime out to",
+          "start": 34.188,
+          "end": 34.844,
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "id": "shot_17",
+      "start": 34.83,
+      "end": 37.072,
+      "kit": "trench",
+      "plate": "plates/trench/plate.mp4",
+      "anchors_file": "plates/trench/anchors.json",
+      "fg_matte": "plates/trench/fg_matte.webm",
+      "camera_preset": "dolly_in",
+      "lighting_preset": "overcast",
+      "flash_cut_in": false,
+      "prop_gag": null,
+      "anchors": [
+        {
+          "name": "anchor_1",
+          "char": "scientist",
+          "emotion": "sad",
+          "action": "shrug",
+          "facing": "right",
+          "speaking": true
+        },
+        {
+          "name": "anchor_2",
+          "char": "rookie",
+          "emotion": "sad",
+          "action": "idle",
+          "facing": "left",
+          "speaking": false
+        }
+      ],
+      "caption_chunks": [
+        {
+          "text": "speed up factory",
+          "start": 34.861,
+          "end": 35.517,
+          "emphasis": false
+        },
+        {
+          "text": "pours.",
+          "start": 35.535,
+          "end": 35.742,
+          "emphasis": false
+        },
+        {
+          "text": "We added steel",
+          "start": 35.76,
+          "end": 36.416,
+          "emphasis": false
+        },
+        {
+          "text": "bars that swell",
+          "start": 36.434,
+          "end": 37.089,
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "id": "shot_18",
+      "start": 37.072,
+      "end": 39.314,
+      "kit": "trench",
+      "plate": "plates/trench/plate.mp4",
+      "anchors_file": "plates/trench/anchors.json",
+      "fg_matte": "plates/trench/fg_matte.webm",
+      "camera_preset": "orbit",
+      "lighting_preset": "overcast",
+      "flash_cut_in": false,
+      "prop_gag": "RUSTED REBAR",
+      "anchors": [
+        {
+          "name": "anchor_1",
+          "char": "scientist",
+          "emotion": "angry",
+          "action": "point",
+          "facing": "right",
+          "speaking": true
+        },
+        {
+          "name": "anchor_2",
+          "char": "rookie",
+          "emotion": "panic_sweat",
+          "action": "cower",
+          "facing": "left",
+          "speaking": false
+        }
+      ],
+      "caption_chunks": [
+        {
+          "text": "with rust and",
+          "start": 37.107,
+          "end": 37.763,
+          "emphasis": false
+        },
+        {
+          "text": "pop the concrete",
+          "start": 37.781,
+          "end": 38.437,
+          "emphasis": false
+        },
+        {
+          "text": "open.",
+          "start": 38.455,
+          "end": 38.662,
+          "emphasis": false
+        },
+        {
+          "text": "The Romans built",
+          "start": 38.68,
+          "end": 39.335,
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "id": "shot_19",
+      "start": 39.314,
+      "end": 41.556,
+      "kit": "desert_ruins",
+      "plate": "plates/desert_ruins/plate.mp4",
+      "anchors_file": "plates/desert_ruins/anchors.json",
+      "fg_matte": "plates/desert_ruins/fg_matte.webm",
+      "camera_preset": "corridor_dolly",
+      "lighting_preset": "lantern_night",
+      "flash_cut_in": false,
+      "prop_gag": null,
+      "anchors": [
+        {
+          "name": "anchor_1",
+          "char": "senator",
+          "emotion": "smug",
+          "action": "point",
+          "facing": "right",
+          "speaking": true
+        },
+        {
+          "name": "anchor_2",
+          "char": "scientist",
+          "emotion": "smirk",
+          "action": "idle",
+          "facing": "left",
+          "speaking": false
+        }
+      ],
+      "caption_chunks": [
+        {
+          "text": "with fire,",
+          "start": 39.353,
+          "end": 39.784,
+          "emphasis": false
+        },
+        {
+          "text": "ash,",
+          "start": 39.802,
+          "end": 40.009,
+          "emphasis": false
+        },
+        {
+          "text": "and chemistry that",
+          "start": 40.027,
+          "end": 40.683,
+          "emphasis": false
+        },
+        {
+          "text": "waits for rain.",
+          "start": 40.701,
+          "end": 41.357,
+          "emphasis": false
+        },
+        {
+          "text": "Every storm that",
+          "start": 41.375,
+          "end": 42.03,
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "id": "shot_20",
+      "start": 41.556,
+      "end": 43.798,
+      "kit": "desert_ruins",
+      "plate": "plates/desert_ruins/plate.mp4",
+      "anchors_file": "plates/desert_ruins/anchors.json",
+      "fg_matte": "plates/desert_ruins/fg_matte.webm",
+      "camera_preset": "dolly_in",
+      "lighting_preset": "night_moon",
+      "flash_cut_in": false,
+      "prop_gag": null,
+      "anchors": [
+        {
+          "name": "anchor_1",
+          "char": "senator",
+          "emotion": "laugh",
+          "action": "wave",
+          "facing": "right",
+          "speaking": true
+        },
+        {
+          "name": "anchor_2",
+          "char": "scientist",
+          "emotion": "shocked",
+          "action": "idle",
+          "facing": "left",
+          "speaking": false
+        }
+      ],
+      "caption_chunks": [
+        {
+          "text": "ruins our highways",
+          "start": 42.048,
+          "end": 42.704,
+          "emphasis": false
+        },
+        {
+          "text": "makes their harbors",
+          "start": 42.722,
+          "end": 43.378,
+          "emphasis": false
+        },
+        {
+          "text": "harder.",
+          "start": 43.396,
+          "end": 43.603,
+          "emphasis": false
+        },
+        {
+          "text": "MIT recreated the",
+          "start": 43.62,
+          "end": 44.276,
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "id": "shot_21",
+      "start": 43.798,
+      "end": 46.04,
+      "kit": "desert_ruins",
+      "plate": "plates/desert_ruins/plate.mp4",
+      "anchors_file": "plates/desert_ruins/anchors.json",
+      "fg_matte": "plates/desert_ruins/fg_matte.webm",
+      "camera_preset": "orbit",
+      "lighting_preset": "golden_hour",
+      "flash_cut_in": false,
+      "prop_gag": "2 WEEKS",
+      "anchors": [
+        {
+          "name": "anchor_1",
+          "char": "scientist",
+          "emotion": "laugh",
+          "action": "hold_prop",
+          "facing": "right",
+          "speaking": true
+        },
+        {
+          "name": "anchor_2",
+          "char": "senator",
+          "emotion": "smug",
+          "action": "idle",
+          "facing": "left",
+          "speaking": false
+        }
+      ],
+      "caption_chunks": [
+        {
+          "text": "hot-mix recipe and",
+          "start": 44.294,
+          "end": 44.95,
+          "emphasis": false
+        },
+        {
+          "text": "watched cracks vanish",
+          "start": 44.968,
+          "end": 45.624,
+          "emphasis": true
+        },
+        {
+          "text": "in two weeks.",
+          "start": 45.642,
+          "end": 46.298,
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "id": "shot_22",
+      "start": 46.04,
+      "end": 48.282,
+      "kit": "desert_ruins",
+      "plate": "plates/desert_ruins/plate.mp4",
+      "anchors_file": "plates/desert_ruins/anchors.json",
+      "fg_matte": "plates/desert_ruins/fg_matte.webm",
+      "camera_preset": "aerial_tilt",
+      "lighting_preset": "golden_hour",
+      "flash_cut_in": false,
+      "prop_gag": null,
+      "anchors": [
+        {
+          "name": "anchor_1",
+          "char": "senator",
+          "emotion": "smug",
+          "action": "idle",
+          "facing": "right",
+          "speaking": true
+        },
+        {
+          "name": "anchor_2",
+          "char": "scientist",
+          "emotion": "laugh",
+          "action": "idle",
+          "facing": "left",
+          "speaking": false
+        }
+      ],
+      "caption_chunks": [
+        {
+          "text": "Two thousand years",
+          "start": 46.316,
+          "end": 46.971,
+          "emphasis": true
+        },
+        {
+          "text": "later,",
+          "start": 46.989,
+          "end": 47.196,
+          "emphasis": false
+        },
+        {
+          "text": "ancient Rome still",
+          "start": 47.214,
+          "end": 47.87,
+          "emphasis": false
+        },
+        {
+          "text": "outperforms our bridges.",
+          "start": 47.888,
+          "end": 48.544,
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "id": "shot_23",
+      "start": 48.282,
+      "end": 50.524,
+      "kit": "desert_ruins",
+      "plate": "plates/desert_ruins/plate.mp4",
+      "anchors_file": "plates/desert_ruins/anchors.json",
+      "fg_matte": "plates/desert_ruins/fg_matte.webm",
+      "camera_preset": "face_push",
+      "lighting_preset": "golden_hour",
+      "flash_cut_in": false,
+      "prop_gag": null,
+      "anchors": [
+        {
+          "name": "anchor_1",
+          "char": "senator",
+          "emotion": "smug",
+          "action": "talk",
+          "facing": "right",
+          "speaking": true
+        }
+      ],
+      "caption_chunks": [
+        {
+          "text": "That is why",
+          "start": 48.561,
+          "end": 49.217,
+          "emphasis": false
+        },
+        {
+          "text": "the Pantheon outlived",
+          "start": 49.235,
+          "end": 49.891,
+          "emphasis": false
+        },
+        {
+          "text": "an entire empire.",
+          "start": 49.909,
+          "end": 50.565,
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "id": "shot_24",
+      "start": 50.524,
+      "end": 52.766,
+      "kit": "desert_ruins",
+      "plate": "plates/desert_ruins/plate.mp4",
+      "anchors_file": "plates/desert_ruins/anchors.json",
+      "fg_matte": "plates/desert_ruins/fg_matte.webm",
+      "camera_preset": "dolly_in",
+      "lighting_preset": "golden_hour",
+      "flash_cut_in": false,
+      "prop_gag": "100 BC",
+      "anchors": [
+        {
+          "name": "anchor_1",
+          "char": "scientist",
+          "emotion": "smirk",
+          "action": "point",
+          "facing": "right",
+          "speaking": true
+        },
+        {
+          "name": "anchor_2",
+          "char": "senator",
+          "emotion": "laugh",
+          "action": "wave",
+          "facing": "left",
+          "speaking": false
+        }
+      ],
+      "caption_chunks": [
+        {
+          "text": "And why engineers",
+          "start": 50.583,
+          "end": 51.239,
+          "emphasis": false
+        },
+        {
+          "text": "are finally copying",
+          "start": 51.257,
+          "end": 51.912,
+          "emphasis": false
+        },
+        {
+          "text": "a recipe from",
+          "start": 51.93,
+          "end": 52.586,
+          "emphasis": false
+        },
+        {
+          "text": "100 BC.",
+          "start": 52.604,
+          "end": 53.035,
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "id": "shot_25",
+      "start": 52.766,
+      "end": 55.0,
+      "kit": "desert_ruins",
+      "plate": "plates/desert_ruins/plate.mp4",
+      "anchors_file": "plates/desert_ruins/anchors.json",
+      "fg_matte": "plates/desert_ruins/fg_matte.webm",
+      "camera_preset": "aerial_tilt",
+      "lighting_preset": "golden_hour",
+      "flash_cut_in": false,
+      "prop_gag": null,
+      "anchors": [
+        {
+          "name": "anchor_1",
+          "char": "senator",
+          "emotion": "smug",
+          "action": "wave",
+          "facing": "right",
+          "speaking": false
+        },
+        {
+          "name": "anchor_2",
+          "char": "scientist",
+          "emotion": "laugh",
+          "action": "wave",
+          "facing": "left",
+          "speaking": false
+        }
+      ],
+      "caption_chunks": [
+        {
+          "text": "Comment STONE if",
+          "start": 53.053,
+          "end": 53.709,
+          "emphasis": false
+        },
+        {
+          "text": "you want the",
+          "start": 53.727,
+          "end": 54.383,
+          "emphasis": false
+        },
+        {
+          "text": "full breakdown.",
+          "start": 54.401,
+          "end": 54.832,
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "id": "shot_26",
+      "start": 55.0,
+      "end": 58.0,
+      "kit": "desert_ruins",
+      "plate": "plates/desert_ruins/plate.mp4",
+      "anchors_file": "plates/desert_ruins/anchors.json",
+      "fg_matte": "plates/desert_ruins/fg_matte.webm",
+      "camera_preset": "dolly_in",
+      "lighting_preset": "golden_hour",
+      "flash_cut_in": false,
+      "prop_gag": null,
+      "anchors": [
+        {
+          "name": "anchor_1",
+          "char": "senator",
+          "emotion": "smug",
+          "action": "point",
+          "facing": "right",
+          "speaking": false
+        },
+        {
+          "name": "anchor_2",
+          "char": "scientist",
+          "emotion": "laugh",
+          "action": "wave",
+          "facing": "left",
+          "speaking": false
+        },
+        {
+          "name": "anchor_3",
+          "char": "rookie",
+          "emotion": "shocked",
+          "action": "idle",
+          "facing": "right",
+          "speaking": false
+        }
+      ],
+      "caption_chunks": []
+    }
+  ]
+}
