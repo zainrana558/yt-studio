@@ -1,0 +1,123 @@
+{
+  "id": "setdress_test_15s",
+  "title": "6 Worlds · 24 Props · Set Dressing Test",
+  "durationSec": 15.95,
+  "voAudio": "setdress_vo.wav",
+  "voWords": "setdress_vo.json",
+  "beats": [
+    {
+      "id": "beat_1_rome",
+      "startSec": 0.0,
+      "endSec": 2.95,
+      "title": "ANCIENT ROME",
+      "backdrop": { "id": "roman_street", "variant": "day", "useSprite": true },
+      "camera": { "shot": "medium", "move": "push" },
+      "host": { "gesture": "talk" },
+      "sidekick": { "visible": true, "mood": "idle", "x": 795 },
+      "extras": { "preset": "ancient", "count": 2, "action": "sway", "layer": "back", "seed": 11, "flankHost": true },
+      "animals": [{ "id": "pigeon", "x": 185, "y": 1355, "action": "signature", "scale": 0.9 }],
+      "ambient": ["dust_motes", "leaves"],
+      "props": [
+        { "id": "parchment_scroll", "noun": "scroll", "at": 3, "pos": { "layer": "mid", "x": 175, "y": 420 }, "enter": "pop", "idle": "bob", "reaction": "point" },
+        { "id": "roman_column", "noun": "column", "at": 4, "pos": { "layer": "mid", "x": 850, "y": 445 }, "enter": "slide-in", "idle": "pulse", "reaction": "look" },
+        { "id": "concrete", "noun": "concrete", "at": 5, "pos": { "layer": "mid", "x": 180, "y": 775 }, "enter": "drop-bounce", "idle": "wobble", "reaction": "idea" },
+        { "id": "bridge", "noun": "bridge", "at": 7, "pos": { "layer": "mid", "x": 850, "y": 790 }, "enter": "slide-in", "idle": "pulse", "reaction": "present" }
+      ]
+    },
+    {
+      "id": "beat_2_greece",
+      "startSec": 2.95,
+      "endSec": 5.35,
+      "title": "GREEK SEA CLIFF",
+      "backdrop": { "id": "greek_cliff", "variant": "day", "useSprite": true },
+      "camera": { "shot": "wide", "move": "pan_right" },
+      "host": { "gesture": "talk" },
+      "sidekick": { "visible": true, "mood": "eyebrow", "x": 795 },
+      "extras": { "preset": "ancient", "count": 2, "action": "cheer", "layer": "back", "seed": 22, "flankHost": true },
+      "animals": [{ "id": "crab", "x": 195, "y": 1385, "action": "signature", "scale": 0.95 }],
+      "ambient": ["sparkles", "leaves"],
+      "props": [
+        { "id": "trireme_ship", "noun": "ship", "at": 11, "pos": { "layer": "mid", "x": 185, "y": 430 }, "enter": "slide-in", "idle": "bob", "reaction": "point" },
+        { "id": "treasure_map", "noun": "map", "at": 12, "pos": { "layer": "mid", "x": 845, "y": 435 }, "enter": "pop", "idle": "wobble", "reaction": "look" },
+        { "id": "seashell_scallop", "noun": "shell", "at": 13, "pos": { "layer": "mid", "x": 180, "y": 785 }, "enter": "spin-in", "idle": "bob", "reaction": "nod" },
+        { "id": "ocean_wave", "noun": "wave", "at": 15, "pos": { "layer": "mid", "x": 845, "y": 785 }, "enter": "slide-in", "idle": "wobble", "reaction": "emphasize" }
+      ]
+    },
+    {
+      "id": "beat_3_egypt",
+      "startSec": 5.35,
+      "endSec": 7.45,
+      "title": "EGYPTIAN DESERT",
+      "backdrop": { "id": "egyptian_desert", "variant": "day", "useSprite": true },
+      "camera": { "shot": "medium", "move": "pan_left" },
+      "host": { "gesture": "talk" },
+      "sidekick": { "visible": true, "mood": "smug", "x": 795 },
+      "extras": { "preset": "ancient", "count": 2, "action": "walk", "layer": "back", "seed": 33, "flankHost": true },
+      "animals": [{ "id": "owl", "x": 850, "y": 420, "action": "signature", "scale": 0.9, "flipX": true }],
+      "ambient": ["dust_motes", "sparkles"],
+      "props": [
+        { "id": "gold_coin", "noun": "coin", "at": 19, "pos": { "layer": "mid", "x": 180, "y": 430 }, "enter": "spin-in", "idle": "spin", "reaction": "idea" },
+        { "id": "royal_crown", "noun": "crown", "at": 20, "pos": { "layer": "mid", "x": 850, "y": 700 }, "enter": "drop-bounce", "idle": "pulse", "reaction": "present" },
+        { "id": "oil_lantern", "noun": "lantern", "at": 21, "pos": { "layer": "mid", "x": 180, "y": 795 }, "enter": "pop", "idle": "flicker", "reaction": "look" },
+        { "id": "palm_tree", "noun": "palm", "at": 23, "pos": { "layer": "back", "x": 835, "y": 1020 }, "enter": "slide-in", "idle": "wobble", "reaction": "point" }
+      ]
+    },
+    {
+      "id": "beat_4_volcano",
+      "startSec": 7.45,
+      "endSec": 10.15,
+      "title": "VOLCANO LAKE",
+      "backdrop": { "id": "volcano_lake", "variant": "night", "useSprite": true },
+      "camera": { "shot": "close", "move": "rack_close", "focusY": -14 },
+      "host": { "gesture": "talk" },
+      "sidekick": { "visible": true, "mood": "shocked", "x": 795 },
+      "extras": { "preset": "medieval", "count": 2, "action": "gasp", "layer": "back", "seed": 44, "flankHost": true },
+      "animals": [{ "id": "owl", "x": 175, "y": 1340, "action": "signature", "scale": 0.88 }],
+      "ambient": ["fire", "lightning", "smoke"],
+      "props": [
+        { "id": "mini_volcano", "noun": "volcano", "at": 25, "pos": { "layer": "mid", "x": 855, "y": 450 }, "enter": "drop-bounce", "idle": "pulse", "reaction": "shock" },
+        { "id": "lightning_bolt", "noun": "lightning bolt", "at": 26, "pos": { "layer": "mid", "x": 170, "y": 445 }, "enter": "pop", "idle": "flicker", "reaction": "shock" },
+        { "id": "crystal_cluster", "noun": "crystal", "at": 29, "pos": { "layer": "mid", "x": 170, "y": 805 }, "enter": "spin-in", "idle": "flicker", "reaction": "idea" },
+        { "id": "boulder_rock", "noun": "rock", "at": 30, "pos": { "layer": "mid", "x": 855, "y": 815 }, "enter": "drop-bounce", "idle": "wobble", "reaction": "emphasize" }
+      ]
+    },
+    {
+      "id": "beat_5_ocean",
+      "startSec": 10.15,
+      "endSec": 13.20,
+      "title": "DEEP OCEAN LAB",
+      "backdrop": { "id": "ocean_floor", "variant": "day", "useSprite": true },
+      "camera": { "shot": "medium", "move": "pull" },
+      "host": { "gesture": "talk" },
+      "sidekick": { "visible": true, "mood": "eyebrow", "x": 795 },
+      "extras": { "preset": "scientist", "count": 2, "action": "sway", "layer": "back", "seed": 55, "flankHost": true },
+      "animals": [{ "id": "octopus", "x": 850, "y": 435, "action": "signature", "scale": 0.94 }],
+      "ambient": ["bubbles", "sparkles"],
+      "props": [
+        { "id": "erlenmeyer_flask", "noun": "flask", "at": 32, "pos": { "layer": "mid", "x": 180, "y": 445 }, "enter": "pop", "idle": "bob", "reaction": "point" },
+        { "id": "microscope", "noun": "microscope", "at": 33, "pos": { "layer": "mid", "x": 850, "y": 730 }, "enter": "drop-bounce", "idle": "pulse", "reaction": "look" },
+        { "id": "fossil_ammonite", "noun": "fossil", "at": 35, "pos": { "layer": "mid", "x": 180, "y": 805 }, "enter": "spin-in", "idle": "spin", "reaction": "idea" },
+        { "id": "dna_helix", "noun": "dna", "at": 37, "pos": { "layer": "mid", "x": 850, "y": 1030 }, "enter": "pop", "idle": "wobble", "reaction": "present" }
+      ]
+    },
+    {
+      "id": "beat_6_castle",
+      "startSec": 13.20,
+      "endSec": 15.95,
+      "title": "MEDIEVAL CASTLE",
+      "backdrop": { "id": "medieval_castle", "variant": "night", "useSprite": true },
+      "camera": { "shot": "medium", "move": "push" },
+      "host": { "gesture": "talk" },
+      "sidekick": { "visible": true, "mood": "laugh", "x": 795 },
+      "extras": { "preset": "medieval", "count": 3, "action": "cheer", "layer": "back", "seed": 66, "flankHost": true },
+      "animals": [{ "id": "pigeon", "x": 180, "y": 1360, "action": "signature", "scale": 0.92 }],
+      "ambient": ["stars", "confetti", "fire"],
+      "props": [
+        { "id": "tower_shield", "noun": "shield", "at": 39, "pos": { "layer": "mid", "x": 180, "y": 435 }, "enter": "drop-bounce", "idle": "wobble", "reaction": "point" },
+        { "id": "gladius_sword", "noun": "sword", "at": 40, "pos": { "layer": "mid", "x": 850, "y": 435 }, "enter": "spin-in", "idle": "wobble", "reaction": "emphasize" },
+        { "id": "catapult", "noun": "catapult", "at": 41, "pos": { "layer": "mid", "x": 180, "y": 795 }, "enter": "slide-in", "idle": "pulse", "reaction": "look" },
+        { "id": "lightbulb", "noun": "lightbulb", "at": { "time": 14.85 }, "pos": { "layer": "mid", "x": 850, "y": 795 }, "enter": "pop", "idle": "flicker", "reaction": "celebrate" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "word": "Every",
+    "start": 0.02,
+    "end": 0.42
+  },
+  {
+    "word": "single",
+    "start": 0.42,
+    "end": 0.93
+  },
+  {
+    "word": "frame",
+    "start": 0.93,
+    "end": 1.36
+  },
+  {
+    "word": "stays",
+    "start": 1.36,
+    "end": 1.77
+  },
+  {
+    "word": "alive.",
+    "start": 1.77,
+    "end": 2.48
+  },
+  {
+    "word": "Watch",
+    "start": 2.48,
+    "end": 2.92
+  },
+  {
+    "word": "the",
+    "start": 2.92,
+    "end": 3.28
+  },
+  {
+    "word": "scarf",
+    "start": 3.28,
+    "end": 3.84
+  },
+  {
+    "word": "lag",
+    "start": 3.84,
+    "end": 3.92
+  },
+  {
+    "word": "while",
+    "start": 3.92,
+    "end": 4.23
+  },
+  {
+    "word": "every",
+    "start": 4.23,
+    "end": 4.96
+  },
+  {
+    "word": "gesture",
+    "start": 4.96,
+    "end": 4.98
+  },
+  {
+    "word": "snaps",
+    "start": 4.98,
+    "end": 5.29
+  },
+  {
+    "word": "cleanly.",
+    "start": 5.29,
+    "end": 5.95
+  }
+]

@@ -1,0 +1,2073 @@
+{
+  "version": "2.0",
+  "total_target": 150,
+  "completed": 70,
+  "idle_presets": [
+    "bob",
+    "spin",
+    "pulse",
+    "wobble",
+    "flicker"
+  ],
+  "enter_presets": [
+    "pop",
+    "drop-bounce",
+    "slide-in",
+    "spin-in"
+  ],
+  "props": [
+    {
+      "id": "amphora",
+      "label": "Amphora",
+      "category": "history",
+      "batch": 1,
+      "tags": [
+        "rome",
+        "greece",
+        "ancient",
+        "pottery"
+      ],
+      "nouns": [
+        "amphora",
+        "vase",
+        "jar",
+        "pot",
+        "clay"
+      ],
+      "size": 0.34,
+      "anchor": "bottom",
+      "idle": [
+        "wobble",
+        "bob"
+      ],
+      "enter": [
+        "drop-bounce",
+        "pop",
+        "slide-in"
+      ]
+    },
+    {
+      "id": "roman_column",
+      "label": "Roman Column",
+      "category": "history",
+      "batch": 1,
+      "tags": [
+        "rome",
+        "greece",
+        "architecture",
+        "marble"
+      ],
+      "nouns": [
+        "column",
+        "pillar",
+        "temple",
+        "marble"
+      ],
+      "size": 0.72,
+      "anchor": "bottom",
+      "idle": [
+        "pulse",
+        "bob"
+      ],
+      "enter": [
+        "slide-in",
+        "drop-bounce",
+        "pop"
+      ]
+    },
+    {
+      "id": "gold_coin",
+      "label": "Gold Coin",
+      "category": "history",
+      "batch": 1,
+      "tags": [
+        "currency",
+        "rome",
+        "treasure",
+        "gold"
+      ],
+      "nouns": [
+        "coin",
+        "gold",
+        "money",
+        "aureus",
+        "denarius"
+      ],
+      "size": 0.22,
+      "anchor": "center",
+      "idle": [
+        "spin",
+        "bob"
+      ],
+      "enter": [
+        "spin-in",
+        "pop",
+        "drop-bounce"
+      ]
+    },
+    {
+      "id": "parchment_scroll",
+      "label": "Scroll",
+      "category": "history",
+      "batch": 1,
+      "tags": [
+        "writing",
+        "ancient",
+        "document",
+        "history"
+      ],
+      "nouns": [
+        "scroll",
+        "parchment",
+        "decree",
+        "document"
+      ],
+      "size": 0.28,
+      "anchor": "center",
+      "idle": [
+        "bob",
+        "wobble"
+      ],
+      "enter": [
+        "pop",
+        "slide-in",
+        "spin-in"
+      ]
+    },
+    {
+      "id": "tower_shield",
+      "label": "Shield",
+      "category": "history",
+      "batch": 1,
+      "tags": [
+        "battle",
+        "knight",
+        "rome",
+        "defense"
+      ],
+      "nouns": [
+        "shield",
+        "armor",
+        "defense",
+        "crest"
+      ],
+      "size": 0.42,
+      "anchor": "center",
+      "idle": [
+        "wobble",
+        "pulse"
+      ],
+      "enter": [
+        "drop-bounce",
+        "pop",
+        "slide-in"
+      ]
+    },
+    {
+      "id": "roman_helmet",
+      "label": "Centurion Helmet",
+      "category": "history",
+      "batch": 1,
+      "tags": [
+        "rome",
+        "soldier",
+        "armor",
+        "battle"
+      ],
+      "nouns": [
+        "helmet",
+        "galea",
+        "centurion",
+        "legion"
+      ],
+      "size": 0.32,
+      "anchor": "bottom",
+      "idle": [
+        "wobble",
+        "bob"
+      ],
+      "enter": [
+        "drop-bounce",
+        "pop",
+        "spin-in"
+      ]
+    },
+    {
+      "id": "trireme_ship",
+      "label": "Ancient Ship",
+      "category": "history",
+      "batch": 1,
+      "tags": [
+        "sea",
+        "greece",
+        "rome",
+        "navy"
+      ],
+      "nouns": [
+        "ship",
+        "trireme",
+        "galley",
+        "sail",
+        "vessel"
+      ],
+      "size": 0.56,
+      "anchor": "bottom",
+      "idle": [
+        "bob",
+        "wobble"
+      ],
+      "enter": [
+        "slide-in",
+        "pop",
+        "drop-bounce"
+      ]
+    },
+    {
+      "id": "catapult",
+      "label": "Catapult",
+      "category": "history",
+      "batch": 1,
+      "tags": [
+        "siege",
+        "medieval",
+        "rome",
+        "war"
+      ],
+      "nouns": [
+        "catapult",
+        "onager",
+        "trebuchet",
+        "siege"
+      ],
+      "size": 0.54,
+      "anchor": "bottom",
+      "idle": [
+        "wobble",
+        "pulse"
+      ],
+      "enter": [
+        "drop-bounce",
+        "slide-in",
+        "pop"
+      ]
+    },
+    {
+      "id": "royal_crown",
+      "label": "Royal Crown",
+      "category": "history",
+      "batch": 1,
+      "tags": [
+        "king",
+        "emperor",
+        "royalty",
+        "gold"
+      ],
+      "nouns": [
+        "crown",
+        "king",
+        "queen",
+        "emperor",
+        "ruler"
+      ],
+      "size": 0.28,
+      "anchor": "bottom",
+      "idle": [
+        "bob",
+        "pulse"
+      ],
+      "enter": [
+        "drop-bounce",
+        "pop",
+        "spin-in"
+      ]
+    },
+    {
+      "id": "wax_candle",
+      "label": "Wax Candle",
+      "category": "history",
+      "batch": 1,
+      "tags": [
+        "light",
+        "medieval",
+        "night",
+        "fire"
+      ],
+      "nouns": [
+        "candle",
+        "flame",
+        "wax",
+        "light"
+      ],
+      "size": 0.28,
+      "anchor": "bottom",
+      "idle": [
+        "flicker",
+        "pulse"
+      ],
+      "enter": [
+        "pop",
+        "drop-bounce",
+        "slide-in"
+      ]
+    },
+    {
+      "id": "feather_quill",
+      "label": "Quill & Ink",
+      "category": "history",
+      "batch": 1,
+      "tags": [
+        "writing",
+        "scholar",
+        "author",
+        "history"
+      ],
+      "nouns": [
+        "quill",
+        "feather",
+        "ink",
+        "pen",
+        "write"
+      ],
+      "size": 0.26,
+      "anchor": "bottom",
+      "idle": [
+        "wobble",
+        "bob"
+      ],
+      "enter": [
+        "pop",
+        "spin-in",
+        "slide-in"
+      ]
+    },
+    {
+      "id": "treasure_map",
+      "label": "Ancient Map",
+      "category": "history",
+      "batch": 1,
+      "tags": [
+        "navigation",
+        "explore",
+        "history",
+        "chart"
+      ],
+      "nouns": [
+        "map",
+        "chart",
+        "atlas",
+        "route"
+      ],
+      "size": 0.36,
+      "anchor": "center",
+      "idle": [
+        "bob",
+        "wobble"
+      ],
+      "enter": [
+        "pop",
+        "slide-in",
+        "spin-in"
+      ]
+    },
+    {
+      "id": "brass_compass",
+      "label": "Compass",
+      "category": "history",
+      "batch": 1,
+      "tags": [
+        "navigation",
+        "sea",
+        "explore",
+        "brass"
+      ],
+      "nouns": [
+        "compass",
+        "north",
+        "direction",
+        "navigate"
+      ],
+      "size": 0.24,
+      "anchor": "center",
+      "idle": [
+        "wobble",
+        "spin"
+      ],
+      "enter": [
+        "spin-in",
+        "pop",
+        "drop-bounce"
+      ]
+    },
+    {
+      "id": "oil_lantern",
+      "label": "Oil Lantern",
+      "category": "history",
+      "batch": 1,
+      "tags": [
+        "light",
+        "night",
+        "medieval",
+        "explore"
+      ],
+      "nouns": [
+        "lantern",
+        "lamp",
+        "light",
+        "torch"
+      ],
+      "size": 0.32,
+      "anchor": "bottom",
+      "idle": [
+        "flicker",
+        "wobble"
+      ],
+      "enter": [
+        "drop-bounce",
+        "pop",
+        "slide-in"
+      ]
+    },
+    {
+      "id": "blacksmith_anvil",
+      "label": "Anvil",
+      "category": "history",
+      "batch": 1,
+      "tags": [
+        "forge",
+        "craft",
+        "medieval",
+        "metal"
+      ],
+      "nouns": [
+        "anvil",
+        "blacksmith",
+        "forge",
+        "iron"
+      ],
+      "size": 0.44,
+      "anchor": "bottom",
+      "idle": [
+        "pulse",
+        "wobble"
+      ],
+      "enter": [
+        "drop-bounce",
+        "pop",
+        "slide-in"
+      ]
+    },
+    {
+      "id": "hourglass",
+      "label": "Hourglass",
+      "category": "history",
+      "batch": 1,
+      "tags": [
+        "time",
+        "ancient",
+        "sand",
+        "countdown"
+      ],
+      "nouns": [
+        "hourglass",
+        "time",
+        "timer",
+        "sand"
+      ],
+      "size": 0.3,
+      "anchor": "bottom",
+      "idle": [
+        "wobble",
+        "bob"
+      ],
+      "enter": [
+        "pop",
+        "drop-bounce",
+        "spin-in"
+      ]
+    },
+    {
+      "id": "gladius_sword",
+      "label": "Gladius Sword",
+      "category": "history",
+      "batch": 1,
+      "tags": [
+        "battle",
+        "rome",
+        "weapon",
+        "history"
+      ],
+      "nouns": [
+        "sword",
+        "gladius",
+        "blade",
+        "weapon"
+      ],
+      "size": 0.38,
+      "anchor": "center",
+      "idle": [
+        "wobble",
+        "bob"
+      ],
+      "enter": [
+        "spin-in",
+        "slide-in",
+        "pop"
+      ]
+    },
+    {
+      "id": "stone_tablet",
+      "label": "Stone Tablet",
+      "category": "history",
+      "batch": 1,
+      "tags": [
+        "law",
+        "ancient",
+        "carving",
+        "history"
+      ],
+      "nouns": [
+        "tablet",
+        "stone",
+        "law",
+        "inscription"
+      ],
+      "size": 0.38,
+      "anchor": "bottom",
+      "idle": [
+        "pulse",
+        "bob"
+      ],
+      "enter": [
+        "drop-bounce",
+        "slide-in",
+        "pop"
+      ]
+    },
+    {
+      "id": "laurel_wreath",
+      "label": "Laurel Wreath",
+      "category": "history",
+      "batch": 1,
+      "tags": [
+        "victory",
+        "rome",
+        "greece",
+        "award"
+      ],
+      "nouns": [
+        "laurel",
+        "wreath",
+        "victory",
+        "emperor"
+      ],
+      "size": 0.32,
+      "anchor": "center",
+      "idle": [
+        "pulse",
+        "bob"
+      ],
+      "enter": [
+        "pop",
+        "spin-in",
+        "slide-in"
+      ]
+    },
+    {
+      "id": "wax_seal_letter",
+      "label": "Sealed Letter",
+      "category": "history",
+      "batch": 1,
+      "tags": [
+        "message",
+        "royal",
+        "history",
+        "mail"
+      ],
+      "nouns": [
+        "letter",
+        "envelope",
+        "seal",
+        "message"
+      ],
+      "size": 0.28,
+      "anchor": "center",
+      "idle": [
+        "bob",
+        "wobble"
+      ],
+      "enter": [
+        "slide-in",
+        "pop",
+        "spin-in"
+      ]
+    },
+    {
+      "id": "erlenmeyer_flask",
+      "label": "Lab Flask",
+      "category": "science",
+      "batch": 2,
+      "tags": [
+        "chemistry",
+        "lab",
+        "liquid",
+        "experiment"
+      ],
+      "nouns": [
+        "flask",
+        "chemistry",
+        "potion",
+        "acid",
+        "lab"
+      ],
+      "size": 0.28,
+      "anchor": "bottom",
+      "idle": [
+        "bob",
+        "wobble"
+      ],
+      "enter": [
+        "pop",
+        "drop-bounce",
+        "slide-in"
+      ]
+    },
+    {
+      "id": "microscope",
+      "label": "Microscope",
+      "category": "science",
+      "batch": 2,
+      "tags": [
+        "biology",
+        "lab",
+        "cells",
+        "science"
+      ],
+      "nouns": [
+        "microscope",
+        "cells",
+        "bacteria",
+        "zoom"
+      ],
+      "size": 0.38,
+      "anchor": "bottom",
+      "idle": [
+        "pulse",
+        "wobble"
+      ],
+      "enter": [
+        "drop-bounce",
+        "slide-in",
+        "pop"
+      ]
+    },
+    {
+      "id": "atom_model",
+      "label": "Atom",
+      "category": "science",
+      "batch": 2,
+      "tags": [
+        "physics",
+        "quantum",
+        "chemistry",
+        "energy"
+      ],
+      "nouns": [
+        "atom",
+        "electron",
+        "nucleus",
+        "physics"
+      ],
+      "size": 0.3,
+      "anchor": "center",
+      "idle": [
+        "spin",
+        "pulse"
+      ],
+      "enter": [
+        "spin-in",
+        "pop",
+        "slide-in"
+      ]
+    },
+    {
+      "id": "dna_helix",
+      "label": "DNA Helix",
+      "category": "science",
+      "batch": 2,
+      "tags": [
+        "biology",
+        "genetics",
+        "life",
+        "health"
+      ],
+      "nouns": [
+        "dna",
+        "genes",
+        "helix",
+        "genome"
+      ],
+      "size": 0.34,
+      "anchor": "center",
+      "idle": [
+        "bob",
+        "wobble"
+      ],
+      "enter": [
+        "pop",
+        "spin-in",
+        "slide-in"
+      ]
+    },
+    {
+      "id": "brass_telescope",
+      "label": "Telescope",
+      "category": "science",
+      "batch": 2,
+      "tags": [
+        "astronomy",
+        "space",
+        "stars",
+        "optics"
+      ],
+      "nouns": [
+        "telescope",
+        "stars",
+        "astronomy",
+        "observe"
+      ],
+      "size": 0.44,
+      "anchor": "bottom",
+      "idle": [
+        "wobble",
+        "pulse"
+      ],
+      "enter": [
+        "slide-in",
+        "drop-bounce",
+        "pop"
+      ]
+    },
+    {
+      "id": "space_rocket",
+      "label": "Rocket",
+      "category": "science",
+      "batch": 2,
+      "tags": [
+        "space",
+        "launch",
+        "aerospace",
+        "fast"
+      ],
+      "nouns": [
+        "rocket",
+        "spaceship",
+        "launch",
+        "orbit"
+      ],
+      "size": 0.42,
+      "anchor": "center",
+      "idle": [
+        "bob",
+        "flicker"
+      ],
+      "enter": [
+        "slide-in",
+        "pop",
+        "spin-in"
+      ]
+    },
+    {
+      "id": "ringed_planet",
+      "label": "Ringed Planet",
+      "category": "science",
+      "batch": 2,
+      "tags": [
+        "space",
+        "astronomy",
+        "saturn",
+        "cosmos"
+      ],
+      "nouns": [
+        "planet",
+        "saturn",
+        "orbit",
+        "space"
+      ],
+      "size": 0.36,
+      "anchor": "center",
+      "idle": [
+        "bob",
+        "wobble"
+      ],
+      "enter": [
+        "spin-in",
+        "pop",
+        "slide-in"
+      ]
+    },
+    {
+      "id": "horseshoe_magnet",
+      "label": "Magnet",
+      "category": "science",
+      "batch": 2,
+      "tags": [
+        "physics",
+        "force",
+        "attract",
+        "electric"
+      ],
+      "nouns": [
+        "magnet",
+        "magnetic",
+        "attract",
+        "poles"
+      ],
+      "size": 0.26,
+      "anchor": "center",
+      "idle": [
+        "wobble",
+        "pulse"
+      ],
+      "enter": [
+        "pop",
+        "drop-bounce",
+        "spin-in"
+      ]
+    },
+    {
+      "id": "battery_cell",
+      "label": "Battery",
+      "category": "science",
+      "batch": 2,
+      "tags": [
+        "energy",
+        "power",
+        "electric",
+        "charge"
+      ],
+      "nouns": [
+        "battery",
+        "power",
+        "charge",
+        "electricity"
+      ],
+      "size": 0.28,
+      "anchor": "bottom",
+      "idle": [
+        "pulse",
+        "bob"
+      ],
+      "enter": [
+        "drop-bounce",
+        "pop",
+        "slide-in"
+      ]
+    },
+    {
+      "id": "brass_gear",
+      "label": "Mechanical Gear",
+      "category": "science",
+      "batch": 2,
+      "tags": [
+        "engineering",
+        "machine",
+        "system",
+        "work"
+      ],
+      "nouns": [
+        "gear",
+        "cog",
+        "engine",
+        "mechanism"
+      ],
+      "size": 0.28,
+      "anchor": "center",
+      "idle": [
+        "spin",
+        "pulse"
+      ],
+      "enter": [
+        "spin-in",
+        "pop",
+        "slide-in"
+      ]
+    },
+    {
+      "id": "lightbulb",
+      "label": "Lightbulb",
+      "category": "science",
+      "batch": 2,
+      "tags": [
+        "idea",
+        "invention",
+        "electric",
+        "bright"
+      ],
+      "nouns": [
+        "lightbulb",
+        "idea",
+        "bulb",
+        "electricity"
+      ],
+      "size": 0.28,
+      "anchor": "center",
+      "idle": [
+        "flicker",
+        "pulse"
+      ],
+      "enter": [
+        "pop",
+        "drop-bounce",
+        "spin-in"
+      ]
+    },
+    {
+      "id": "mini_volcano",
+      "label": "Volcano",
+      "category": "science",
+      "batch": 2,
+      "tags": [
+        "geology",
+        "lava",
+        "earth",
+        "eruption"
+      ],
+      "nouns": [
+        "volcano",
+        "lava",
+        "magma",
+        "eruption"
+      ],
+      "size": 0.44,
+      "anchor": "bottom",
+      "idle": [
+        "pulse",
+        "flicker"
+      ],
+      "enter": [
+        "drop-bounce",
+        "pop",
+        "slide-in"
+      ]
+    },
+    {
+      "id": "test_tube_rack",
+      "label": "Test Tubes",
+      "category": "science",
+      "batch": 2,
+      "tags": [
+        "chemistry",
+        "lab",
+        "samples",
+        "test"
+      ],
+      "nouns": [
+        "test tubes",
+        "samples",
+        "vials",
+        "lab"
+      ],
+      "size": 0.34,
+      "anchor": "bottom",
+      "idle": [
+        "bob",
+        "wobble"
+      ],
+      "enter": [
+        "drop-bounce",
+        "slide-in",
+        "pop"
+      ]
+    },
+    {
+      "id": "beaker_cup",
+      "label": "Lab Beaker",
+      "category": "science",
+      "batch": 2,
+      "tags": [
+        "chemistry",
+        "measure",
+        "liquid",
+        "lab"
+      ],
+      "nouns": [
+        "beaker",
+        "cup",
+        "measure",
+        "chemical"
+      ],
+      "size": 0.26,
+      "anchor": "bottom",
+      "idle": [
+        "wobble",
+        "bob"
+      ],
+      "enter": [
+        "drop-bounce",
+        "pop",
+        "slide-in"
+      ]
+    },
+    {
+      "id": "magnifying_glass",
+      "label": "Magnifier",
+      "category": "science",
+      "batch": 2,
+      "tags": [
+        "inspect",
+        "clue",
+        "research",
+        "optics"
+      ],
+      "nouns": [
+        "magnifying glass",
+        "lens",
+        "clue",
+        "search"
+      ],
+      "size": 0.28,
+      "anchor": "center",
+      "idle": [
+        "wobble",
+        "bob"
+      ],
+      "enter": [
+        "pop",
+        "spin-in",
+        "slide-in"
+      ]
+    },
+    {
+      "id": "thermometer",
+      "label": "Thermometer",
+      "category": "science",
+      "batch": 2,
+      "tags": [
+        "heat",
+        "temperature",
+        "climate",
+        "weather"
+      ],
+      "nouns": [
+        "thermometer",
+        "temperature",
+        "heat",
+        "hot"
+      ],
+      "size": 0.3,
+      "anchor": "bottom",
+      "idle": [
+        "pulse",
+        "wobble"
+      ],
+      "enter": [
+        "slide-in",
+        "pop",
+        "drop-bounce"
+      ]
+    },
+    {
+      "id": "prism_beam",
+      "label": "Light Prism",
+      "category": "science",
+      "batch": 2,
+      "tags": [
+        "optics",
+        "light",
+        "physics",
+        "spectrum"
+      ],
+      "nouns": [
+        "prism",
+        "light",
+        "spectrum",
+        "ray"
+      ],
+      "size": 0.32,
+      "anchor": "bottom",
+      "idle": [
+        "pulse",
+        "flicker"
+      ],
+      "enter": [
+        "pop",
+        "spin-in",
+        "slide-in"
+      ]
+    },
+    {
+      "id": "balance_scale",
+      "label": "Balance Scale",
+      "category": "science",
+      "batch": 2,
+      "tags": [
+        "weight",
+        "measure",
+        "justice",
+        "lab"
+      ],
+      "nouns": [
+        "scale",
+        "balance",
+        "weight",
+        "mass"
+      ],
+      "size": 0.38,
+      "anchor": "bottom",
+      "idle": [
+        "wobble",
+        "bob"
+      ],
+      "enter": [
+        "drop-bounce",
+        "pop",
+        "slide-in"
+      ]
+    },
+    {
+      "id": "satellite",
+      "label": "Satellite",
+      "category": "science",
+      "batch": 2,
+      "tags": [
+        "space",
+        "orbit",
+        "signal",
+        "tech"
+      ],
+      "nouns": [
+        "satellite",
+        "orbit",
+        "probe",
+        "gps"
+      ],
+      "size": 0.4,
+      "anchor": "center",
+      "idle": [
+        "bob",
+        "wobble"
+      ],
+      "enter": [
+        "slide-in",
+        "spin-in",
+        "pop"
+      ]
+    },
+    {
+      "id": "fossil_ammonite",
+      "label": "Ammonite Fossil",
+      "category": "science",
+      "batch": 2,
+      "tags": [
+        "geology",
+        "ancient",
+        "prehistoric",
+        "shell"
+      ],
+      "nouns": [
+        "fossil",
+        "ammonite",
+        "ancient",
+        "dinosaur"
+      ],
+      "size": 0.3,
+      "anchor": "center",
+      "idle": [
+        "spin",
+        "pulse"
+      ],
+      "enter": [
+        "drop-bounce",
+        "spin-in",
+        "pop"
+      ]
+    },
+    {
+      "id": "oak_tree",
+      "label": "Oak Tree",
+      "category": "nature",
+      "batch": 3,
+      "tags": [
+        "forest",
+        "park",
+        "nature",
+        "wood"
+      ],
+      "nouns": [
+        "tree",
+        "oak",
+        "forest",
+        "leaves"
+      ],
+      "size": 0.78,
+      "anchor": "bottom",
+      "idle": [
+        "wobble",
+        "pulse"
+      ],
+      "enter": [
+        "pop",
+        "slide-in",
+        "drop-bounce"
+      ]
+    },
+    {
+      "id": "pine_tree",
+      "label": "Pine Tree",
+      "category": "nature",
+      "batch": 3,
+      "tags": [
+        "mountain",
+        "winter",
+        "forest",
+        "evergreen"
+      ],
+      "nouns": [
+        "pine",
+        "spruce",
+        "evergreen",
+        "tree"
+      ],
+      "size": 0.76,
+      "anchor": "bottom",
+      "idle": [
+        "wobble",
+        "pulse"
+      ],
+      "enter": [
+        "pop",
+        "drop-bounce",
+        "slide-in"
+      ]
+    },
+    {
+      "id": "palm_tree",
+      "label": "Palm Tree",
+      "category": "nature",
+      "batch": 3,
+      "tags": [
+        "beach",
+        "desert",
+        "oasis",
+        "tropical"
+      ],
+      "nouns": [
+        "palm",
+        "oasis",
+        "coconut",
+        "island"
+      ],
+      "size": 0.8,
+      "anchor": "bottom",
+      "idle": [
+        "wobble",
+        "bob"
+      ],
+      "enter": [
+        "slide-in",
+        "pop",
+        "drop-bounce"
+      ]
+    },
+    {
+      "id": "cypress_tree",
+      "label": "Cypress Tree",
+      "category": "nature",
+      "batch": 3,
+      "tags": [
+        "rome",
+        "italy",
+        "greece",
+        "mediterranean"
+      ],
+      "nouns": [
+        "cypress",
+        "tree",
+        "garden",
+        "italy"
+      ],
+      "size": 0.74,
+      "anchor": "bottom",
+      "idle": [
+        "wobble",
+        "pulse"
+      ],
+      "enter": [
+        "slide-in",
+        "pop",
+        "drop-bounce"
+      ]
+    },
+    {
+      "id": "boulder_rock",
+      "label": "Cliff Boulder",
+      "category": "nature",
+      "batch": 3,
+      "tags": [
+        "stone",
+        "mountain",
+        "earth",
+        "geology"
+      ],
+      "nouns": [
+        "rock",
+        "boulder",
+        "stone",
+        "cliff"
+      ],
+      "size": 0.36,
+      "anchor": "bottom",
+      "idle": [
+        "pulse",
+        "wobble"
+      ],
+      "enter": [
+        "drop-bounce",
+        "pop",
+        "slide-in"
+      ]
+    },
+    {
+      "id": "crystal_cluster",
+      "label": "Mineral Crystal",
+      "category": "nature",
+      "batch": 3,
+      "tags": [
+        "cave",
+        "gem",
+        "mineral",
+        "geology"
+      ],
+      "nouns": [
+        "crystal",
+        "gem",
+        "quartz",
+        "mineral"
+      ],
+      "size": 0.3,
+      "anchor": "bottom",
+      "idle": [
+        "flicker",
+        "pulse"
+      ],
+      "enter": [
+        "pop",
+        "spin-in",
+        "drop-bounce"
+      ]
+    },
+    {
+      "id": "daisy_flower",
+      "label": "Daisy Flower",
+      "category": "nature",
+      "batch": 3,
+      "tags": [
+        "spring",
+        "meadow",
+        "botanical",
+        "bloom"
+      ],
+      "nouns": [
+        "flower",
+        "daisy",
+        "bloom",
+        "petal"
+      ],
+      "size": 0.24,
+      "anchor": "bottom",
+      "idle": [
+        "wobble",
+        "bob"
+      ],
+      "enter": [
+        "pop",
+        "spin-in",
+        "slide-in"
+      ]
+    },
+    {
+      "id": "coral_tulip",
+      "label": "Coral Tulip",
+      "category": "nature",
+      "batch": 3,
+      "tags": [
+        "garden",
+        "spring",
+        "botanical",
+        "flower"
+      ],
+      "nouns": [
+        "tulip",
+        "flower",
+        "plant",
+        "garden"
+      ],
+      "size": 0.24,
+      "anchor": "bottom",
+      "idle": [
+        "wobble",
+        "pulse"
+      ],
+      "enter": [
+        "pop",
+        "slide-in",
+        "drop-bounce"
+      ]
+    },
+    {
+      "id": "spotted_mushroom",
+      "label": "Mushroom",
+      "category": "nature",
+      "batch": 3,
+      "tags": [
+        "forest",
+        "fungi",
+        "woodland",
+        "nature"
+      ],
+      "nouns": [
+        "mushroom",
+        "fungi",
+        "toadstool",
+        "forest"
+      ],
+      "size": 0.24,
+      "anchor": "bottom",
+      "idle": [
+        "wobble",
+        "pulse"
+      ],
+      "enter": [
+        "pop",
+        "drop-bounce",
+        "slide-in"
+      ]
+    },
+    {
+      "id": "ocean_wave",
+      "label": "Ocean Wave",
+      "category": "nature",
+      "batch": 3,
+      "tags": [
+        "sea",
+        "surf",
+        "tsunami"
+      ],
+      "nouns": [
+        "wave",
+        "ocean",
+        "sea",
+        "tide"
+      ],
+      "size": 0.44,
+      "anchor": "bottom",
+      "idle": [
+        "bob",
+        "wobble"
+      ],
+      "enter": [
+        "slide-in",
+        "pop",
+        "drop-bounce"
+      ]
+    },
+    {
+      "id": "fluffy_cloud",
+      "label": "Fluffy Cloud",
+      "category": "nature",
+      "batch": 3,
+      "tags": [
+        "sky",
+        "weather",
+        "air",
+        "calm"
+      ],
+      "nouns": [
+        "cloud",
+        "sky",
+        "weather",
+        "air"
+      ],
+      "size": 0.4,
+      "anchor": "center",
+      "idle": [
+        "bob",
+        "pulse"
+      ],
+      "enter": [
+        "slide-in",
+        "pop",
+        "spin-in"
+      ]
+    },
+    {
+      "id": "storm_cloud",
+      "label": "Storm Cloud",
+      "category": "nature",
+      "batch": 3,
+      "tags": [
+        "rain",
+        "weather",
+        "thunder",
+        "storm"
+      ],
+      "nouns": [
+        "storm",
+        "rain",
+        "thunder",
+        "cloud"
+      ],
+      "size": 0.42,
+      "anchor": "center",
+      "idle": [
+        "wobble",
+        "flicker"
+      ],
+      "enter": [
+        "slide-in",
+        "pop",
+        "drop-bounce"
+      ]
+    },
+    {
+      "id": "bright_sun",
+      "label": "Bright Sun",
+      "category": "nature",
+      "batch": 3,
+      "tags": [
+        "day",
+        "summer",
+        "heat",
+        "energy"
+      ],
+      "nouns": [
+        "sun",
+        "sunlight",
+        "solar",
+        "day"
+      ],
+      "size": 0.38,
+      "anchor": "center",
+      "idle": [
+        "spin",
+        "pulse"
+      ],
+      "enter": [
+        "spin-in",
+        "pop",
+        "slide-in"
+      ]
+    },
+    {
+      "id": "crescent_moon",
+      "label": "Crescent Moon",
+      "category": "nature",
+      "batch": 3,
+      "tags": [
+        "night",
+        "sleep",
+        "space",
+        "lunar"
+      ],
+      "nouns": [
+        "moon",
+        "night",
+        "lunar",
+        "stars"
+      ],
+      "size": 0.34,
+      "anchor": "center",
+      "idle": [
+        "bob",
+        "wobble"
+      ],
+      "enter": [
+        "spin-in",
+        "pop",
+        "slide-in"
+      ]
+    },
+    {
+      "id": "lightning_bolt",
+      "label": "Lightning Bolt",
+      "category": "nature",
+      "batch": 3,
+      "tags": [
+        "electric",
+        "storm",
+        "fast",
+        "power"
+      ],
+      "nouns": [
+        "lightning",
+        "bolt",
+        "thunder",
+        "shock",
+        "power"
+      ],
+      "size": 0.34,
+      "anchor": "center",
+      "idle": [
+        "flicker",
+        "pulse"
+      ],
+      "enter": [
+        "drop-bounce",
+        "pop",
+        "slide-in"
+      ]
+    },
+    {
+      "id": "campfire",
+      "label": "Campfire",
+      "category": "nature",
+      "batch": 3,
+      "tags": [
+        "fire",
+        "camp",
+        "night",
+        "warm"
+      ],
+      "nouns": [
+        "fire",
+        "campfire",
+        "flame",
+        "warmth"
+      ],
+      "size": 0.36,
+      "anchor": "bottom",
+      "idle": [
+        "flicker",
+        "pulse"
+      ],
+      "enter": [
+        "pop",
+        "drop-bounce",
+        "slide-in"
+      ]
+    },
+    {
+      "id": "cactus_saguaro",
+      "label": "Desert Cactus",
+      "category": "nature",
+      "batch": 3,
+      "tags": [
+        "desert",
+        "dry",
+        "plant",
+        "heat"
+      ],
+      "nouns": [
+        "cactus",
+        "desert",
+        "saguaro",
+        "dry"
+      ],
+      "size": 0.56,
+      "anchor": "bottom",
+      "idle": [
+        "wobble",
+        "pulse"
+      ],
+      "enter": [
+        "pop",
+        "slide-in",
+        "drop-bounce"
+      ]
+    },
+    {
+      "id": "fern_frond",
+      "label": "Jungle Fern",
+      "category": "nature",
+      "batch": 3,
+      "tags": [
+        "jungle",
+        "forest",
+        "foliage",
+        "leaf"
+      ],
+      "nouns": [
+        "fern",
+        "leaf",
+        "foliage",
+        "jungle"
+      ],
+      "size": 0.3,
+      "anchor": "bottom",
+      "idle": [
+        "wobble",
+        "bob"
+      ],
+      "enter": [
+        "pop",
+        "slide-in",
+        "spin-in"
+      ]
+    },
+    {
+      "id": "seashell_scallop",
+      "label": "Seashell",
+      "category": "nature",
+      "batch": 3,
+      "tags": [
+        "beach",
+        "ocean",
+        "coast",
+        "shell"
+      ],
+      "nouns": [
+        "shell",
+        "seashell",
+        "beach",
+        "ocean"
+      ],
+      "size": 0.24,
+      "anchor": "bottom",
+      "idle": [
+        "wobble",
+        "bob"
+      ],
+      "enter": [
+        "pop",
+        "spin-in",
+        "drop-bounce"
+      ]
+    },
+    {
+      "id": "acorn_nut",
+      "label": "Oak Acorn",
+      "category": "nature",
+      "batch": 3,
+      "tags": [
+        "autumn",
+        "forest",
+        "seed",
+        "growth"
+      ],
+      "nouns": [
+        "acorn",
+        "seed",
+        "nut",
+        "oak"
+      ],
+      "size": 0.22,
+      "anchor": "center",
+      "idle": [
+        "wobble",
+        "bob"
+      ],
+      "enter": [
+        "drop-bounce",
+        "pop",
+        "spin-in"
+      ]
+    },
+    {
+      "id": "concrete",
+      "label": "Roman Concrete Block",
+      "category": "history",
+      "batch": 99,
+      "tags": [
+        "rome",
+        "concrete",
+        "building",
+        "construction"
+      ],
+      "nouns": [
+        "concrete",
+        "cement",
+        "block",
+        "mortar"
+      ],
+      "size": 0.34,
+      "anchor": "bottom",
+      "idle": [
+        "pulse",
+        "wobble"
+      ],
+      "enter": [
+        "drop-bounce",
+        "pop",
+        "slide-in"
+      ]
+    },
+    {
+      "id": "bridge",
+      "label": "Stone Arch Bridge",
+      "category": "vehicles_buildings",
+      "batch": 99,
+      "tags": [
+        "bridge",
+        "arch",
+        "rome",
+        "architecture",
+        "river",
+        "road"
+      ],
+      "nouns": [
+        "bridge",
+        "viaduct",
+        "aqueduct",
+        "arch",
+        "crossing"
+      ],
+      "size": 0.56,
+      "anchor": "bottom",
+      "idle": [
+        "pulse",
+        "bob"
+      ],
+      "enter": [
+        "slide-in",
+        "drop-bounce",
+        "pop"
+      ]
+    },
+    {
+      "id": "pantheon_dome",
+      "label": "Pantheon Dome",
+      "category": "history",
+      "batch": 99,
+      "tags": [
+        "rome",
+        "pantheon",
+        "dome",
+        "temple",
+        "architecture"
+      ],
+      "nouns": [
+        "pantheon",
+        "dome",
+        "rotunda",
+        "oculus"
+      ],
+      "size": 0.56,
+      "anchor": "bottom",
+      "idle": [
+        "pulse",
+        "bob"
+      ],
+      "enter": [
+        "slide-in",
+        "drop-bounce",
+        "pop"
+      ]
+    },
+    {
+      "id": "steel_rebar",
+      "label": "Rusted Steel Rebar",
+      "category": "science",
+      "batch": 99,
+      "tags": [
+        "steel",
+        "rebar",
+        "rust",
+        "metal",
+        "modern"
+      ],
+      "nouns": [
+        "steel",
+        "rebar",
+        "iron",
+        "rod",
+        "bar"
+      ],
+      "size": 0.34,
+      "anchor": "center",
+      "idle": [
+        "wobble",
+        "pulse"
+      ],
+      "enter": [
+        "spin-in",
+        "slide-in",
+        "pop"
+      ]
+    },
+    {
+      "id": "roman_wall",
+      "label": "Roman Masonry Wall",
+      "category": "history",
+      "batch": 99,
+      "tags": [
+        "wall",
+        "masonry",
+        "rome",
+        "brick",
+        "ancient"
+      ],
+      "nouns": [
+        "wall",
+        "masonry",
+        "bricks",
+        "fortress"
+      ],
+      "size": 0.48,
+      "anchor": "bottom",
+      "idle": [
+        "pulse",
+        "bob"
+      ],
+      "enter": [
+        "drop-bounce",
+        "slide-in",
+        "pop"
+      ]
+    },
+    {
+      "id": "cracked_concrete",
+      "label": "Cracked Concrete",
+      "category": "science",
+      "batch": 99,
+      "tags": [
+        "crack",
+        "fracture",
+        "concrete",
+        "damage",
+        "repair"
+      ],
+      "nouns": [
+        "crack",
+        "cracks",
+        "fracture",
+        "gap",
+        "fissure"
+      ],
+      "size": 0.36,
+      "anchor": "center",
+      "idle": [
+        "wobble",
+        "flicker"
+      ],
+      "enter": [
+        "drop-bounce",
+        "pop",
+        "slide-in"
+      ]
+    },
+    {
+      "id": "calcite_crystal",
+      "label": "Calcite Crystal Seal",
+      "category": "science",
+      "batch": 99,
+      "tags": [
+        "calcium",
+        "calcite",
+        "carbonate",
+        "crystal",
+        "heal"
+      ],
+      "nouns": [
+        "calcium",
+        "calcite",
+        "carbonate",
+        "seal"
+      ],
+      "size": 0.32,
+      "anchor": "bottom",
+      "idle": [
+        "flicker",
+        "pulse"
+      ],
+      "enter": [
+        "pop",
+        "spin-in",
+        "drop-bounce"
+      ]
+    },
+    {
+      "id": "caliper_gauge",
+      "label": "0.5 mm Gauge",
+      "category": "science",
+      "batch": 99,
+      "tags": [
+        "millimeter",
+        "measure",
+        "ruler",
+        "scale",
+        "lab"
+      ],
+      "nouns": [
+        "millimeter",
+        "gauge",
+        "ruler",
+        "measure",
+        "width"
+      ],
+      "size": 0.34,
+      "anchor": "center",
+      "idle": [
+        "pulse",
+        "bob"
+      ],
+      "enter": [
+        "slide-in",
+        "pop",
+        "spin-in"
+      ]
+    },
+    {
+      "id": "lime_clast",
+      "label": "Reactive Lime Clast",
+      "category": "science",
+      "batch": 99,
+      "tags": [
+        "lime",
+        "quicklime",
+        "clast",
+        "mineral",
+        "roman",
+        "chemistry"
+      ],
+      "nouns": [
+        "lime",
+        "quicklime",
+        "clast",
+        "clasts",
+        "nodule"
+      ],
+      "size": 0.3,
+      "anchor": "center",
+      "idle": [
+        "pulse",
+        "flicker"
+      ],
+      "enter": [
+        "pop",
+        "spin-in",
+        "drop-bounce"
+      ]
+    },
+    {
+      "id": "water_drop",
+      "label": "Water Droplet",
+      "category": "nature",
+      "batch": 99,
+      "tags": [
+        "water",
+        "drop",
+        "rain",
+        "liquid",
+        "heal"
+      ],
+      "nouns": [
+        "water",
+        "droplet",
+        "drop",
+        "moisture",
+        "liquid"
+      ],
+      "size": 0.28,
+      "anchor": "center",
+      "idle": [
+        "bob",
+        "pulse"
+      ],
+      "enter": [
+        "drop-bounce",
+        "pop",
+        "slide-in"
+      ]
+    }
+  ]
+}

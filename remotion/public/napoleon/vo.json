@@ -1,0 +1,707 @@
+[
+  {
+    "word": "In",
+    "start": 0.02,
+    "end": 0.14
+  },
+  {
+    "word": "1807,",
+    "start": 0.14,
+    "end": 1.24
+  },
+  {
+    "word": "Napoleon",
+    "start": 1.24,
+    "end": 1.68
+  },
+  {
+    "word": "conquered",
+    "start": 1.68,
+    "end": 2.31
+  },
+  {
+    "word": "half",
+    "start": 2.31,
+    "end": 2.59
+  },
+  {
+    "word": "of",
+    "start": 2.59,
+    "end": 2.73
+  },
+  {
+    "word": "Europe",
+    "start": 2.73,
+    "end": 3.2
+  },
+  {
+    "word": "and",
+    "start": 3.2,
+    "end": 3.41
+  },
+  {
+    "word": "then",
+    "start": 3.41,
+    "end": 3.69
+  },
+  {
+    "word": "lost",
+    "start": 3.69,
+    "end": 3.97
+  },
+  {
+    "word": "a",
+    "start": 3.97,
+    "end": 4.04
+  },
+  {
+    "word": "battle",
+    "start": 4.04,
+    "end": 4.46
+  },
+  {
+    "word": "to",
+    "start": 4.46,
+    "end": 4.6
+  },
+  {
+    "word": "a",
+    "start": 4.6,
+    "end": 4.67
+  },
+  {
+    "word": "horde",
+    "start": 4.67,
+    "end": 5.02
+  },
+  {
+    "word": "of",
+    "start": 5.02,
+    "end": 5.16
+  },
+  {
+    "word": "fluffy",
+    "start": 5.16,
+    "end": 5.62
+  },
+  {
+    "word": "rabbits.",
+    "start": 5.62,
+    "end": 6.08
+  },
+  {
+    "word": "After",
+    "start": 6.08,
+    "end": 6.41
+  },
+  {
+    "word": "signing",
+    "start": 6.41,
+    "end": 6.87
+  },
+  {
+    "word": "the",
+    "start": 6.87,
+    "end": 7.32
+  },
+  {
+    "word": "treaties",
+    "start": 7.32,
+    "end": 7.6
+  },
+  {
+    "word": "of",
+    "start": 7.6,
+    "end": 7.73
+  },
+  {
+    "word": "Tilset,",
+    "start": 7.73,
+    "end": 8.16
+  },
+  {
+    "word": "Napoleon",
+    "start": 8.16,
+    "end": 8.75
+  },
+  {
+    "word": "wanted",
+    "start": 8.75,
+    "end": 9.32
+  },
+  {
+    "word": "a",
+    "start": 9.32,
+    "end": 9.4
+  },
+  {
+    "word": "grand",
+    "start": 9.4,
+    "end": 9.71
+  },
+  {
+    "word": "rabbit",
+    "start": 9.71,
+    "end": 10.2
+  },
+  {
+    "word": "hunt",
+    "start": 10.2,
+    "end": 10.52
+  },
+  {
+    "word": "to",
+    "start": 10.52,
+    "end": 10.65
+  },
+  {
+    "word": "celebrate",
+    "start": 10.65,
+    "end": 11.26
+  },
+  {
+    "word": "with",
+    "start": 11.26,
+    "end": 11.73
+  },
+  {
+    "word": "his",
+    "start": 11.73,
+    "end": 11.76
+  },
+  {
+    "word": "top",
+    "start": 11.76,
+    "end": 11.93
+  },
+  {
+    "word": "generals.",
+    "start": 11.93,
+    "end": 12.72
+  },
+  {
+    "word": "His",
+    "start": 12.72,
+    "end": 12.98
+  },
+  {
+    "word": "chief",
+    "start": 12.98,
+    "end": 13.41
+  },
+  {
+    "word": "of",
+    "start": 13.41,
+    "end": 13.58
+  },
+  {
+    "word": "staff,",
+    "start": 13.58,
+    "end": 14.18
+  },
+  {
+    "word": "Alexander",
+    "start": 14.18,
+    "end": 14.96
+  },
+  {
+    "word": "Bertha,",
+    "start": 14.96,
+    "end": 15.52
+  },
+  {
+    "word": "gathered",
+    "start": 15.52,
+    "end": 15.94
+  },
+  {
+    "word": "hundreds",
+    "start": 15.94,
+    "end": 16.36
+  },
+  {
+    "word": "of",
+    "start": 16.36,
+    "end": 16.46
+  },
+  {
+    "word": "rabbits",
+    "start": 16.46,
+    "end": 16.92
+  },
+  {
+    "word": "in",
+    "start": 16.92,
+    "end": 17.03
+  },
+  {
+    "word": "wooden",
+    "start": 17.03,
+    "end": 17.56
+  },
+  {
+    "word": "cages",
+    "start": 17.56,
+    "end": 18.0
+  },
+  {
+    "word": "across",
+    "start": 18.0,
+    "end": 18.43
+  },
+  {
+    "word": "a",
+    "start": 18.43,
+    "end": 18.5
+  },
+  {
+    "word": "grassy",
+    "start": 18.5,
+    "end": 18.93
+  },
+  {
+    "word": "field.",
+    "start": 18.93,
+    "end": 19.52
+  },
+  {
+    "word": "He",
+    "start": 19.52,
+    "end": 19.68
+  },
+  {
+    "word": "made",
+    "start": 19.68,
+    "end": 20.0
+  },
+  {
+    "word": "one",
+    "start": 20.0,
+    "end": 20.24
+  },
+  {
+    "word": "hilarious",
+    "start": 20.24,
+    "end": 20.97
+  },
+  {
+    "word": "mistake.",
+    "start": 20.97,
+    "end": 21.56
+  },
+  {
+    "word": "Instead",
+    "start": 21.56,
+    "end": 22.06
+  },
+  {
+    "word": "of",
+    "start": 22.06,
+    "end": 22.19
+  },
+  {
+    "word": "trapping",
+    "start": 22.19,
+    "end": 22.8
+  },
+  {
+    "word": "wild",
+    "start": 22.8,
+    "end": 23.05
+  },
+  {
+    "word": "hairs,",
+    "start": 23.05,
+    "end": 23.44
+  },
+  {
+    "word": "Bertha",
+    "start": 23.44,
+    "end": 23.82
+  },
+  {
+    "word": "bought",
+    "start": 23.82,
+    "end": 24.21
+  },
+  {
+    "word": "tame",
+    "start": 24.21,
+    "end": 24.68
+  },
+  {
+    "word": "farm",
+    "start": 24.68,
+    "end": 24.73
+  },
+  {
+    "word": "rabbits",
+    "start": 24.73,
+    "end": 25.18
+  },
+  {
+    "word": "from",
+    "start": 25.18,
+    "end": 25.48
+  },
+  {
+    "word": "local",
+    "start": 25.48,
+    "end": 25.76
+  },
+  {
+    "word": "farmers.",
+    "start": 25.76,
+    "end": 26.44
+  },
+  {
+    "word": "So",
+    "start": 26.44,
+    "end": 26.56
+  },
+  {
+    "word": "when",
+    "start": 26.56,
+    "end": 26.81
+  },
+  {
+    "word": "the",
+    "start": 26.81,
+    "end": 27.0
+  },
+  {
+    "word": "cages",
+    "start": 27.0,
+    "end": 27.31
+  },
+  {
+    "word": "opened,",
+    "start": 27.31,
+    "end": 27.85
+  },
+  {
+    "word": "the",
+    "start": 27.85,
+    "end": 28.03
+  },
+  {
+    "word": "rabbits",
+    "start": 28.03,
+    "end": 28.48
+  },
+  {
+    "word": "didn't",
+    "start": 28.48,
+    "end": 28.86
+  },
+  {
+    "word": "run",
+    "start": 28.86,
+    "end": 29.04
+  },
+  {
+    "word": "away.",
+    "start": 29.04,
+    "end": 29.52
+  },
+  {
+    "word": "They",
+    "start": 29.54,
+    "end": 29.78
+  },
+  {
+    "word": "saw",
+    "start": 29.78,
+    "end": 29.96
+  },
+  {
+    "word": "Napoleon",
+    "start": 29.96,
+    "end": 30.46
+  },
+  {
+    "word": "thought",
+    "start": 30.46,
+    "end": 30.93
+  },
+  {
+    "word": "he",
+    "start": 30.93,
+    "end": 31.02
+  },
+  {
+    "word": "was",
+    "start": 31.02,
+    "end": 31.18
+  },
+  {
+    "word": "bringing",
+    "start": 31.18,
+    "end": 31.61
+  },
+  {
+    "word": "dinner",
+    "start": 31.61,
+    "end": 31.96
+  },
+  {
+    "word": "and",
+    "start": 31.96,
+    "end": 32.12
+  },
+  {
+    "word": "charged",
+    "start": 32.12,
+    "end": 32.5
+  },
+  {
+    "word": "straight",
+    "start": 32.5,
+    "end": 33.05
+  },
+  {
+    "word": "at",
+    "start": 33.05,
+    "end": 33.2
+  },
+  {
+    "word": "him.",
+    "start": 33.2,
+    "end": 33.4
+  },
+  {
+    "word": "At",
+    "start": 33.4,
+    "end": 33.54
+  },
+  {
+    "word": "first,",
+    "start": 33.54,
+    "end": 34.02
+  },
+  {
+    "word": "Napoleon",
+    "start": 34.02,
+    "end": 34.64
+  },
+  {
+    "word": "laughed.",
+    "start": 34.64,
+    "end": 35.32
+  },
+  {
+    "word": "Then",
+    "start": 35.32,
+    "end": 35.58
+  },
+  {
+    "word": "hundreds",
+    "start": 35.58,
+    "end": 36.01
+  },
+  {
+    "word": "of",
+    "start": 36.01,
+    "end": 36.12
+  },
+  {
+    "word": "hungry",
+    "start": 36.12,
+    "end": 36.51
+  },
+  {
+    "word": "bunnies",
+    "start": 36.51,
+    "end": 36.88
+  },
+  {
+    "word": "swarmed",
+    "start": 36.88,
+    "end": 37.37
+  },
+  {
+    "word": "his",
+    "start": 37.37,
+    "end": 37.58
+  },
+  {
+    "word": "boots,",
+    "start": 37.58,
+    "end": 38.08
+  },
+  {
+    "word": "climbed",
+    "start": 38.08,
+    "end": 38.61
+  },
+  {
+    "word": "his",
+    "start": 38.61,
+    "end": 38.84
+  },
+  {
+    "word": "coat",
+    "start": 38.84,
+    "end": 39.3
+  },
+  {
+    "word": "and",
+    "start": 39.3,
+    "end": 39.32
+  },
+  {
+    "word": "forced",
+    "start": 39.32,
+    "end": 39.59
+  },
+  {
+    "word": "the",
+    "start": 39.59,
+    "end": 39.73
+  },
+  {
+    "word": "emperor",
+    "start": 39.73,
+    "end": 40.08
+  },
+  {
+    "word": "to",
+    "start": 40.08,
+    "end": 40.19
+  },
+  {
+    "word": "swat",
+    "start": 40.19,
+    "end": 40.41
+  },
+  {
+    "word": "them",
+    "start": 40.41,
+    "end": 40.63
+  },
+  {
+    "word": "with",
+    "start": 40.63,
+    "end": 40.85
+  },
+  {
+    "word": "his",
+    "start": 40.85,
+    "end": 41.02
+  },
+  {
+    "word": "riding",
+    "start": 41.02,
+    "end": 41.36
+  },
+  {
+    "word": "crop.",
+    "start": 41.36,
+    "end": 41.8
+  },
+  {
+    "word": "Even",
+    "start": 41.8,
+    "end": 42.08
+  },
+  {
+    "word": "his",
+    "start": 42.08,
+    "end": 42.29
+  },
+  {
+    "word": "generals",
+    "start": 42.29,
+    "end": 43.04
+  },
+  {
+    "word": "couldn't",
+    "start": 43.04,
+    "end": 43.41
+  },
+  {
+    "word": "stop",
+    "start": 43.41,
+    "end": 43.69
+  },
+  {
+    "word": "the",
+    "start": 43.69,
+    "end": 43.9
+  },
+  {
+    "word": "furry",
+    "start": 43.9,
+    "end": 44.25
+  },
+  {
+    "word": "stampede.",
+    "start": 44.25,
+    "end": 45.04
+  },
+  {
+    "word": "Napoleon",
+    "start": 45.04,
+    "end": 45.57
+  },
+  {
+    "word": "retreated",
+    "start": 45.57,
+    "end": 46.28
+  },
+  {
+    "word": "to",
+    "start": 46.28,
+    "end": 46.29
+  },
+  {
+    "word": "his",
+    "start": 46.29,
+    "end": 46.49
+  },
+  {
+    "word": "carriage,",
+    "start": 46.49,
+    "end": 47.04
+  },
+  {
+    "word": "flinging",
+    "start": 47.04,
+    "end": 47.53
+  },
+  {
+    "word": "rabbits",
+    "start": 47.53,
+    "end": 47.96
+  },
+  {
+    "word": "out",
+    "start": 47.96,
+    "end": 48.28
+  },
+  {
+    "word": "the",
+    "start": 48.28,
+    "end": 48.32
+  },
+  {
+    "word": "windows,",
+    "start": 48.32,
+    "end": 48.92
+  },
+  {
+    "word": "and",
+    "start": 48.92,
+    "end": 49.08
+  },
+  {
+    "word": "that's",
+    "start": 49.08,
+    "end": 49.37
+  },
+  {
+    "word": "how.",
+    "start": 49.37,
+    "end": 49.69
+  }
+]

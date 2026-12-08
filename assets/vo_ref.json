@@ -1,0 +1,627 @@
+[
+  {
+    "word": "Every",
+    "start": 0.03,
+    "end": 0.35
+  },
+  {
+    "word": "bridge",
+    "start": 0.35,
+    "end": 0.78
+  },
+  {
+    "word": "we",
+    "start": 0.78,
+    "end": 0.92
+  },
+  {
+    "word": "build",
+    "start": 0.92,
+    "end": 1.27
+  },
+  {
+    "word": "today",
+    "start": 1.27,
+    "end": 1.62
+  },
+  {
+    "word": "is",
+    "start": 1.62,
+    "end": 1.76
+  },
+  {
+    "word": "dying,",
+    "start": 1.76,
+    "end": 2.3
+  },
+  {
+    "word": "while",
+    "start": 2.3,
+    "end": 2.65
+  },
+  {
+    "word": "Rome's",
+    "start": 2.65,
+    "end": 3.02
+  },
+  {
+    "word": "concrete",
+    "start": 3.02,
+    "end": 3.55
+  },
+  {
+    "word": "still",
+    "start": 3.55,
+    "end": 3.9
+  },
+  {
+    "word": "heals",
+    "start": 3.9,
+    "end": 4.2
+  },
+  {
+    "word": "itself",
+    "start": 4.2,
+    "end": 4.64
+  },
+  {
+    "word": "after",
+    "start": 4.64,
+    "end": 4.94
+  },
+  {
+    "word": "2,000",
+    "start": 4.94,
+    "end": 5.76
+  },
+  {
+    "word": "years.",
+    "start": 5.76,
+    "end": 6.26
+  },
+  {
+    "word": "Look",
+    "start": 6.26,
+    "end": 6.53
+  },
+  {
+    "word": "at",
+    "start": 6.53,
+    "end": 6.66
+  },
+  {
+    "word": "Rome's",
+    "start": 6.66,
+    "end": 7.06
+  },
+  {
+    "word": "Pantheon.",
+    "start": 7.06,
+    "end": 7.78
+  },
+  {
+    "word": "the",
+    "start": 7.78,
+    "end": 7.97
+  },
+  {
+    "word": "world's",
+    "start": 7.97,
+    "end": 8.43
+  },
+  {
+    "word": "largest",
+    "start": 8.43,
+    "end": 8.88
+  },
+  {
+    "word": "unreinforced",
+    "start": 8.88,
+    "end": 9.64
+  },
+  {
+    "word": "concrete",
+    "start": 9.64,
+    "end": 10.37
+  },
+  {
+    "word": "dome,",
+    "start": 10.37,
+    "end": 10.74
+  },
+  {
+    "word": "zero",
+    "start": 10.74,
+    "end": 11.14
+  },
+  {
+    "word": "steel,",
+    "start": 11.14,
+    "end": 11.86
+  },
+  {
+    "word": "standing",
+    "start": 11.86,
+    "end": 12.64
+  },
+  {
+    "word": "since",
+    "start": 12.64,
+    "end": 13.12
+  },
+  {
+    "word": "125",
+    "start": 13.12,
+    "end": 13.99
+  },
+  {
+    "word": "AD.",
+    "start": 13.99,
+    "end": 14.5
+  },
+  {
+    "word": "For",
+    "start": 14.5,
+    "end": 14.72
+  },
+  {
+    "word": "decades,",
+    "start": 14.72,
+    "end": 15.38
+  },
+  {
+    "word": "scientists",
+    "start": 15.38,
+    "end": 15.96
+  },
+  {
+    "word": "saw",
+    "start": 15.96,
+    "end": 16.14
+  },
+  {
+    "word": "white",
+    "start": 16.14,
+    "end": 16.8
+  },
+  {
+    "word": "lime",
+    "start": 16.8,
+    "end": 16.83
+  },
+  {
+    "word": "chunks",
+    "start": 16.83,
+    "end": 17.18
+  },
+  {
+    "word": "inside",
+    "start": 17.18,
+    "end": 17.65
+  },
+  {
+    "word": "Roman",
+    "start": 17.65,
+    "end": 18.05
+  },
+  {
+    "word": "walls",
+    "start": 18.05,
+    "end": 18.45
+  },
+  {
+    "word": "and",
+    "start": 18.45,
+    "end": 18.69
+  },
+  {
+    "word": "blamed",
+    "start": 18.69,
+    "end": 19.5
+  },
+  {
+    "word": "sloppy",
+    "start": 19.5,
+    "end": 19.63
+  },
+  {
+    "word": "mixing.",
+    "start": 19.63,
+    "end": 20.38
+  },
+  {
+    "word": "They",
+    "start": 20.38,
+    "end": 20.62
+  },
+  {
+    "word": "were",
+    "start": 20.62,
+    "end": 20.86
+  },
+  {
+    "word": "completely",
+    "start": 20.86,
+    "end": 21.48
+  },
+  {
+    "word": "wrong.",
+    "start": 21.48,
+    "end": 21.94
+  },
+  {
+    "word": "In",
+    "start": 21.94,
+    "end": 22.11
+  },
+  {
+    "word": "2023,",
+    "start": 22.11,
+    "end": 23.3
+  },
+  {
+    "word": "MIT",
+    "start": 23.3,
+    "end": 23.55
+  },
+  {
+    "word": "researchers",
+    "start": 23.55,
+    "end": 24.52
+  },
+  {
+    "word": "discovered",
+    "start": 24.52,
+    "end": 25.06
+  },
+  {
+    "word": "those",
+    "start": 25.06,
+    "end": 25.41
+  },
+  {
+    "word": "mistakes",
+    "start": 25.41,
+    "end": 25.95
+  },
+  {
+    "word": "were",
+    "start": 25.95,
+    "end": 26.22
+  },
+  {
+    "word": "a",
+    "start": 26.22,
+    "end": 26.29
+  },
+  {
+    "word": "superpower.",
+    "start": 26.29,
+    "end": 27.22
+  },
+  {
+    "word": "Romans",
+    "start": 27.25,
+    "end": 27.65
+  },
+  {
+    "word": "likely",
+    "start": 27.65,
+    "end": 28.02
+  },
+  {
+    "word": "hot-mixed",
+    "start": 28.02,
+    "end": 28.57
+  },
+  {
+    "word": "quicklime",
+    "start": 28.57,
+    "end": 29.54
+  },
+  {
+    "word": "and",
+    "start": 29.54,
+    "end": 29.59
+  },
+  {
+    "word": "volcanic",
+    "start": 29.59,
+    "end": 30.06
+  },
+  {
+    "word": "ash,",
+    "start": 30.06,
+    "end": 30.72
+  },
+  {
+    "word": "with",
+    "start": 30.72,
+    "end": 31.01
+  },
+  {
+    "word": "intense",
+    "start": 31.01,
+    "end": 31.52
+  },
+  {
+    "word": "fire",
+    "start": 31.52,
+    "end": 31.82
+  },
+  {
+    "word": "locking",
+    "start": 31.82,
+    "end": 32.32
+  },
+  {
+    "word": "reactive",
+    "start": 32.32,
+    "end": 33.05
+  },
+  {
+    "word": "crystal",
+    "start": 33.05,
+    "end": 33.38
+  },
+  {
+    "word": "pockets",
+    "start": 33.38,
+    "end": 33.9
+  },
+  {
+    "word": "inside.",
+    "start": 33.9,
+    "end": 34.74
+  },
+  {
+    "word": "So",
+    "start": 34.74,
+    "end": 34.9
+  },
+  {
+    "word": "when",
+    "start": 34.9,
+    "end": 35.21
+  },
+  {
+    "word": "a",
+    "start": 35.21,
+    "end": 35.29
+  },
+  {
+    "word": "crack",
+    "start": 35.29,
+    "end": 35.68
+  },
+  {
+    "word": "opens",
+    "start": 35.68,
+    "end": 36.07
+  },
+  {
+    "word": "and",
+    "start": 36.07,
+    "end": 36.34
+  },
+  {
+    "word": "rain",
+    "start": 36.34,
+    "end": 36.62
+  },
+  {
+    "word": "rushes",
+    "start": 36.62,
+    "end": 37.09
+  },
+  {
+    "word": "in,",
+    "start": 37.09,
+    "end": 37.3
+  },
+  {
+    "word": "researchers",
+    "start": 37.3,
+    "end": 37.95
+  },
+  {
+    "word": "believe",
+    "start": 37.95,
+    "end": 38.31
+  },
+  {
+    "word": "the",
+    "start": 38.31,
+    "end": 38.48
+  },
+  {
+    "word": "lime",
+    "start": 38.48,
+    "end": 38.72
+  },
+  {
+    "word": "dissolves",
+    "start": 38.72,
+    "end": 39.34
+  },
+  {
+    "word": "into",
+    "start": 39.34,
+    "end": 39.69
+  },
+  {
+    "word": "calcium,",
+    "start": 39.69,
+    "end": 40.94
+  },
+  {
+    "word": "calcite",
+    "start": 40.94,
+    "end": 41.66
+  },
+  {
+    "word": "crystals",
+    "start": 41.66,
+    "end": 42.26
+  },
+  {
+    "word": "that",
+    "start": 42.26,
+    "end": 42.52
+  },
+  {
+    "word": "seal",
+    "start": 42.52,
+    "end": 42.75
+  },
+  {
+    "word": "it",
+    "start": 42.75,
+    "end": 42.94
+  },
+  {
+    "word": "shut.",
+    "start": 42.94,
+    "end": 43.42
+  },
+  {
+    "word": "In",
+    "start": 43.42,
+    "end": 43.64
+  },
+  {
+    "word": "MIT",
+    "start": 43.64,
+    "end": 43.98
+  },
+  {
+    "word": "lab",
+    "start": 43.98,
+    "end": 44.32
+  },
+  {
+    "word": "tests,",
+    "start": 44.32,
+    "end": 45.14
+  },
+  {
+    "word": "a",
+    "start": 45.14,
+    "end": 45.19
+  },
+  {
+    "word": "half-millimeter",
+    "start": 45.19,
+    "end": 46.05
+  },
+  {
+    "word": "crack",
+    "start": 46.05,
+    "end": 46.34
+  },
+  {
+    "word": "healed",
+    "start": 46.34,
+    "end": 46.74
+  },
+  {
+    "word": "in",
+    "start": 46.74,
+    "end": 46.92
+  },
+  {
+    "word": "just",
+    "start": 46.92,
+    "end": 47.46
+  },
+  {
+    "word": "two",
+    "start": 47.46,
+    "end": 47.55
+  },
+  {
+    "word": "weeks,",
+    "start": 47.55,
+    "end": 48.02
+  },
+  {
+    "word": "using",
+    "start": 48.02,
+    "end": 48.42
+  },
+  {
+    "word": "only",
+    "start": 48.42,
+    "end": 48.74
+  },
+  {
+    "word": "water.",
+    "start": 48.74,
+    "end": 49.38
+  },
+  {
+    "word": "Water",
+    "start": 49.38,
+    "end": 49.76
+  },
+  {
+    "word": "destroys",
+    "start": 49.76,
+    "end": 50.37
+  },
+  {
+    "word": "our",
+    "start": 50.37,
+    "end": 50.6
+  },
+  {
+    "word": "concrete.",
+    "start": 50.6,
+    "end": 51.38
+  },
+  {
+    "word": "Rome",
+    "start": 51.38,
+    "end": 51.68
+  },
+  {
+    "word": "turned",
+    "start": 51.68,
+    "end": 52.14
+  },
+  {
+    "word": "water",
+    "start": 52.14,
+    "end": 52.52
+  },
+  {
+    "word": "into",
+    "start": 52.52,
+    "end": 52.82
+  },
+  {
+    "word": "its",
+    "start": 52.82,
+    "end": 53.05
+  },
+  {
+    "word": "shield.",
+    "start": 53.05,
+    "end": 53.7
+  },
+  {
+    "word": "And",
+    "start": 53.7,
+    "end": 53.76
+  },
+  {
+    "word": "that's",
+    "start": 53.76,
+    "end": 54.03
+  },
+  {
+    "word": "why...",
+    "start": 54.03,
+    "end": 54.31
+  }
+]

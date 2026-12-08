@@ -1,0 +1,232 @@
+[
+  {
+    "word": "Rome",
+    "start": 0.03,
+    "end": 0.24
+  },
+  {
+    "word": "built",
+    "start": 0.24,
+    "end": 0.53
+  },
+  {
+    "word": "a",
+    "start": 0.53,
+    "end": 0.62
+  },
+  {
+    "word": "scroll,",
+    "start": 0.62,
+    "end": 1.13
+  },
+  {
+    "word": "column,",
+    "start": 1.13,
+    "end": 1.61
+  },
+  {
+    "word": "concrete",
+    "start": 1.61,
+    "end": 2.07
+  },
+  {
+    "word": "and",
+    "start": 2.07,
+    "end": 2.25
+  },
+  {
+    "word": "bridge.",
+    "start": 2.25,
+    "end": 2.72
+  },
+  {
+    "word": "Greece",
+    "start": 2.72,
+    "end": 3.01
+  },
+  {
+    "word": "sailed",
+    "start": 3.01,
+    "end": 3.34
+  },
+  {
+    "word": "a",
+    "start": 3.34,
+    "end": 3.34
+  },
+  {
+    "word": "ship,",
+    "start": 3.34,
+    "end": 3.64
+  },
+  {
+    "word": "map,",
+    "start": 3.64,
+    "end": 4.04
+  },
+  {
+    "word": "shell",
+    "start": 4.04,
+    "end": 4.45
+  },
+  {
+    "word": "and",
+    "start": 4.45,
+    "end": 4.69
+  },
+  {
+    "word": "wave.",
+    "start": 4.69,
+    "end": 5.04
+  },
+  {
+    "word": "Egypt",
+    "start": 5.04,
+    "end": 5.38
+  },
+  {
+    "word": "hit",
+    "start": 5.38,
+    "end": 5.58
+  },
+  {
+    "word": "a",
+    "start": 5.58,
+    "end": 5.66
+  },
+  {
+    "word": "coin,",
+    "start": 5.66,
+    "end": 6.17
+  },
+  {
+    "word": "crown,",
+    "start": 6.17,
+    "end": 6.51
+  },
+  {
+    "word": "lantern",
+    "start": 6.51,
+    "end": 6.99
+  },
+  {
+    "word": "and",
+    "start": 6.99,
+    "end": 7.19
+  },
+  {
+    "word": "palm.",
+    "start": 7.19,
+    "end": 7.52
+  },
+  {
+    "word": "A",
+    "start": 7.52,
+    "end": 7.58
+  },
+  {
+    "word": "volcano,",
+    "start": 7.58,
+    "end": 8.15
+  },
+  {
+    "word": "lightning",
+    "start": 8.15,
+    "end": 8.73
+  },
+  {
+    "word": "bolt,",
+    "start": 8.73,
+    "end": 9.13
+  },
+  {
+    "word": "lit",
+    "start": 9.13,
+    "end": 9.29
+  },
+  {
+    "word": "crystal",
+    "start": 9.29,
+    "end": 9.74
+  },
+  {
+    "word": "rock.",
+    "start": 9.74,
+    "end": 10.04
+  },
+  {
+    "word": "Ocean",
+    "start": 10.04,
+    "end": 10.4
+  },
+  {
+    "word": "flask,",
+    "start": 10.4,
+    "end": 10.9
+  },
+  {
+    "word": "microscope",
+    "start": 10.9,
+    "end": 11.65
+  },
+  {
+    "word": "and",
+    "start": 11.65,
+    "end": 11.83
+  },
+  {
+    "word": "fossil",
+    "start": 11.83,
+    "end": 12.26
+  },
+  {
+    "word": "unlocked",
+    "start": 12.26,
+    "end": 12.83
+  },
+  {
+    "word": "DNA.",
+    "start": 12.83,
+    "end": 13.08
+  },
+  {
+    "word": "Castle",
+    "start": 13.08,
+    "end": 13.44
+  },
+  {
+    "word": "shield,",
+    "start": 13.44,
+    "end": 13.92
+  },
+  {
+    "word": "sword,",
+    "start": 13.92,
+    "end": 14.34
+  },
+  {
+    "word": "catapult",
+    "start": 14.34,
+    "end": 14.82
+  },
+  {
+    "word": "and",
+    "start": 14.82,
+    "end": 15.0
+  },
+  {
+    "word": "light",
+    "start": 15.0,
+    "end": 15.3
+  },
+  {
+    "word": "bulb",
+    "start": 15.3,
+    "end": 15.53
+  },
+  {
+    "word": "one.",
+    "start": 15.53,
+    "end": 15.95
+  }
+]

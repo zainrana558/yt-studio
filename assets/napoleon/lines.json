@@ -1,0 +1,51 @@
+[
+  {
+    "tag": "s1_hook",
+    "beat_type": "hook",
+    "startSec": 0.0,
+    "endSec": 5.891,
+    "text": "In 1807, Napoleon conquered half of Europe, and then lost a battle to a horde of fluffy rabbits."
+  },
+  {
+    "tag": "s2_treaty",
+    "beat_type": "setup",
+    "startSec": 6.041,
+    "endSec": 12.543,
+    "text": "After signing the Treaties of Tilsit, Napoleon wanted a grand rabbit hunt to celebrate with his top generals."
+  },
+  {
+    "tag": "s3_cages",
+    "beat_type": "setup",
+    "startSec": 12.693,
+    "endSec": 19.256,
+    "text": "His chief of staff, Alexandre Berthier, gathered hundreds of rabbits in wooden cages across a grassy field."
+  },
+  {
+    "tag": "s4_twist",
+    "beat_type": "twist",
+    "startSec": 19.506,
+    "endSec": 26.238,
+    "text": "He made one hilarious mistake. Instead of trapping wild hares, Berthier bought tame farm rabbits from local farmers."
+  },
+  {
+    "tag": "s5_charge",
+    "beat_type": "payoff",
+    "startSec": 26.388,
+    "endSec": 33.219,
+    "text": "So when the cages opened, the rabbits didn't run away. They saw Napoleon, thought he was bringing dinner, and charged straight at him."
+  },
+  {
+    "tag": "s6_swarm",
+    "beat_type": "payoff",
+    "startSec": 33.369,
+    "endSec": 41.595,
+    "text": "At first, Napoleon laughed. Then hundreds of hungry bunnies swarmed his boots, climbed his coat, and forced the Emperor to swat them with his riding crop."
+  },
+  {
+    "tag": "s7_retreat",
+    "beat_type": "loop",
+    "startSec": 41.745,
+    "endSec": 49.647,
+    "text": "Even his generals couldn't stop the furry stampede. Napoleon retreated to his carriage, flinging rabbits out the windows. And that's how..."
+  }
+]
