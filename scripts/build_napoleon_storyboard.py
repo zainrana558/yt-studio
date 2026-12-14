@@ -1,4 +1,4 @@
-#!/home/azureuser/yt-studio/.venv/bin/python
+#!/usr/bin/env python3
 """Build the 24-shot Napoleon's Rabbit Attack (1807) storyboard JSON + 3-act ducked music bed
 and validate all v2 QA rules (shot-scale alternation, >=25% offscreen, <=35% sidekick, clean captions).
 """

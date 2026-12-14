@@ -1,0 +1,28 @@
+{
+  "name": "Iron Captain's black warhorse",
+  "skeleton": "quadruped",
+  "species": "horse",
+  "coat_name": "black",
+  "coat": {
+    "coat": "#2C292D",
+    "coat_sh": "#19171B",
+    "mane": "#141216",
+    "hoof": "#1F1B1A",
+    "sock": [
+      "hr"
+    ],
+    "blaze": false,
+    "dapple": false,
+    "feather": true,
+    "build": 1.18,
+    "leg_w": 1.22,
+    "neck_w": 1.16,
+    "dish": 0.0,
+    "tail_lift": 0.0,
+    "eye_lid": 0.45
+  },
+  "tack": {
+    "blanket": "#7A1E22",
+    "trim": "#D1A943"
+  }
+}

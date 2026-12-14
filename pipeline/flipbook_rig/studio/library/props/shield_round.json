@@ -1,0 +1,13 @@
+{
+  "name": "Round painted wooden shield",
+  "kind": "shield",
+  "attach": "hand",
+  "shape": "round",
+  "radius": 0.15,
+  "face": [
+    "#8E2B26",
+    "#C9A13B"
+  ],
+  "steel": "#9AA0A4",
+  "steel_sh": "#5C6266"
+}

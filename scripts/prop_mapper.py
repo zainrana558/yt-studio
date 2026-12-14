@@ -1,4 +1,4 @@
-#!/home/azureuser/yt-studio/.venv/bin/python
+#!/usr/bin/env python3
 """Prop Mapper & Auto-Prop Generator for ~/yt-studio.
 
 Given a script markdown file and a word-timestamp vo.json:

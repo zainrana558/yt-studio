@@ -1,0 +1,17 @@
+{
+  "name": "Courier's short dispatch spear",
+  "kind": "spear",
+  "attach": "hand",
+  "grip": 0.42,
+  "length": 1.68,
+  "shaft": "#6E4A29",
+  "shaft_w": 0.015,
+  "blade": "leaf",
+  "blade_len": 0.15,
+  "pennant": [
+    "#D69E2E",
+    "#2C5E4F"
+  ],
+  "steel": "#B2B8BC",
+  "steel_sh": "#6C7378"
+}

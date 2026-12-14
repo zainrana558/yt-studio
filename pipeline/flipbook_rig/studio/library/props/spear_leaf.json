@@ -1,0 +1,17 @@
+{
+  "name": "Leaf-bladed spear with pennant",
+  "kind": "spear",
+  "attach": "hand",
+  "grip": 0.4,
+  "length": 1.85,
+  "shaft": "#5A3A22",
+  "shaft_w": 0.017,
+  "blade": "leaf",
+  "blade_len": 0.17,
+  "pennant": [
+    "#B3322B",
+    "#C9A13B"
+  ],
+  "steel": "#9AA0A4",
+  "steel_sh": "#5C6266"
+}

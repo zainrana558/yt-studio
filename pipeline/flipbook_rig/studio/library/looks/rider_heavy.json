@@ -1,0 +1,81 @@
+{
+  "name": "The heavy rider",
+  "skeleton": "biped",
+  "notes": "broad and confident: big head, thick dark beard, heavy low brows, small hooded eyes",
+  "build": {
+    "belly": 1.18,
+    "head_w": 1.1,
+    "head_h": 0.98,
+    "scale_vs_horse": 1.6,
+    "proportions": {
+      "thigh": 0.2,
+      "shin": 0.19,
+      "spine": 0.27,
+      "upper": 0.172,
+      "fore": 0.162,
+      "hip_w": 0.05,
+      "sh_w": 0.084,
+      "head_r": 0.138
+    }
+  },
+  "face": {
+    "style": "A",
+    "lid": 0.32,
+    "tweak": {
+      "rx": 0.135,
+      "ry": 0.15,
+      "pr": 0.058,
+      "lid": 0.32,
+      "brow_w": 0.135,
+      "brow_gap": 0.035,
+      "mw": 0.95
+    }
+  },
+  "colors": {
+    "shirt": "#8E2B26",
+    "shirt_sh": "#4E1715",
+    "pants": "#4B3A2C",
+    "pants_sh": "#2A2018",
+    "boots": "#3A2A20",
+    "puttee": "#3A2A20",
+    "leather": "#6E4A2E",
+    "leather_sh": "#3E281A",
+    "brass": "#C9A13B",
+    "hair": "#2A1E18",
+    "hair_sh": "#160F0C",
+    "steel": "#9AA0A4",
+    "steel_sh": "#5C6266",
+    "plume": "#B3322B",
+    "fur": "#4A3A2E",
+    "hat_col": "#9AA0A4",
+    "hat_sh": "#5C6266"
+  },
+  "parts": {
+    "helmet": {
+      "kind": "spangenhelm",
+      "plume": true,
+      "nasal": true
+    },
+    "hair_back": "mail_aventail",
+    "facial_hair": [
+      "full_beard",
+      "bushy_mustache"
+    ],
+    "coat": "quilted",
+    "armour": "scale_vest",
+    "waist": "belt_buckle",
+    "collar": "fur",
+    "shoulder": "plate_pauldron",
+    "bracer": "leather",
+    "legwear": {
+      "kind": "riding_boots",
+      "spur": true,
+      "width": 1.45,
+      "thigh": 0.05
+    }
+  },
+  "hands": {
+    "r": "spear_leaf",
+    "l": "shield_round"
+  }
+}

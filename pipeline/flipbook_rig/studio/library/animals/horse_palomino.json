@@ -1,0 +1,31 @@
+{
+  "name": "Swift golden palomino",
+  "skeleton": "quadruped",
+  "species": "horse",
+  "coat_name": "palomino",
+  "coat": {
+    "coat": "#C7944A",
+    "coat_sh": "#8C6229",
+    "mane": "#EFE3C6",
+    "hoof": "#3A312B",
+    "sock": [
+      "fl",
+      "fr",
+      "hl",
+      "hr"
+    ],
+    "blaze": true,
+    "dapple": false,
+    "feather": false,
+    "build": 0.9,
+    "leg_w": 0.9,
+    "neck_w": 0.92,
+    "dish": 0.12,
+    "tail_lift": 0.35,
+    "eye_lid": 0.14
+  },
+  "tack": {
+    "blanket": "#2C5E4F",
+    "trim": "#E2B646"
+  }
+}

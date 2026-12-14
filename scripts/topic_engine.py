@@ -1,4 +1,4 @@
-#!/home/azureuser/yt-studio/.venv/bin/python
+#!/usr/bin/env python3
 """Stage A Topic Engine (`scripts/topic_engine.py`) — 100% Local, Zero API Keys.
 
 Maintains `data/topic_bank.json` (24 multi-genre topics across history, science,

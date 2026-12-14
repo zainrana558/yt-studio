@@ -1,0 +1,1435 @@
+{
+  "id": "roman_concrete_short",
+  "title": "How Roman Concrete Heals Itself",
+  "fps": 60,
+  "width": 1080,
+  "height": 1920,
+  "durationSec": 54.31,
+  "realDurationSec": 52.643,
+  "timeline": "reference (see remotion/public/timewarp.json)",
+  "voAudio": "vo.wav",
+  "voWords": "vo.json",
+  "lipsyncFile": "lipsync.json",
+  "loopSeamless": true,
+  "beats": [
+    {
+      "id": "s1a_bridge_intro",
+      "sceneKey": "s1a_crumble",
+      "startSec": 0.0,
+      "endSec": 1.35,
+      "framing": "waistUp",
+      "emotion": "worried",
+      "beat_type": "hook",
+      "camera_move": "pushIn",
+      "transition_in": "cut",
+      "sidekick_action": "dodge",
+      "sfx_cues": [
+        {
+          "cue": "bass_drop",
+          "offsetSec": 0.02,
+          "volume": 0.5
+        },
+        {
+          "cue": "stone_crack",
+          "offsetSec": 0.35,
+          "volume": 0.62
+        }
+      ],
+      "title": null,
+      "isHook": true,
+      "impact": true,
+      "impacts": [
+        0.02,
+        1.05
+      ],
+      "backdrop": {
+        "id": "roman_street",
+        "variant": "day",
+        "useSprite": false
+      },
+      "camera": {
+        "shot": "medium",
+        "move": "push",
+        "focusY": 0
+      },
+      "host": {
+        "gesture": "talk",
+        "x": 205,
+        "footY": 1320,
+        "scale": 0.6,
+        "flipX": false,
+        "accentGesture": "point",
+        "accentAtSec": 0.35,
+        "accentDurSec": 0.9,
+        "glanceAtSec": 0.35,
+        "glanceDurSec": 0.85,
+        "glanceX": 0.72,
+        "glanceY": -0.28
+      },
+      "sidekick": {
+        "visible": true,
+        "mood": "shocked",
+        "x": 765,
+        "y": 1010,
+        "scale": 0.85
+      },
+      "props": [],
+      "ambient": [
+        "dust_motes"
+      ],
+      "beatIndex": 1,
+      "durationSec": 1.35
+    },
+    {
+      "id": "s1a_bridge_fail",
+      "sceneKey": "s1a_crumble",
+      "startSec": 1.35,
+      "endSec": 2.3,
+      "framing": "closeupBust",
+      "emotion": "shock",
+      "beat_type": "hook",
+      "camera_move": "hold",
+      "transition_in": "zoomPush",
+      "sidekick_action": "none",
+      "sfx_cues": [
+        {
+          "cue": "stone_crack",
+          "offsetSec": 0.2,
+          "volume": 0.55
+        }
+      ],
+      "title": null,
+      "isHook": false,
+      "impact": true,
+      "impacts": [
+        1.55
+      ],
+      "backdrop": {
+        "id": "roman_street",
+        "variant": "day",
+        "useSprite": false
+      },
+      "camera": {
+        "shot": "close",
+        "move": "static",
+        "focusY": 0
+      },
+      "host": {
+        "gesture": "talk",
+        "x": 540,
+        "footY": 1120,
+        "scale": 0.88,
+        "flipX": false
+      },
+      "sidekick": {
+        "visible": false,
+        "mood": "idle"
+      },
+      "props": [],
+      "ambient": [
+        "dust_motes"
+      ],
+      "beatIndex": 2,
+      "durationSec": 0.95
+    },
+    {
+      "id": "s1b_aqueduct_wide",
+      "sceneKey": "s1b_roman_arch",
+      "startSec": 2.3,
+      "endSec": 4.1,
+      "framing": "full",
+      "emotion": "explaining",
+      "beat_type": "hook",
+      "camera_move": "pullOut",
+      "transition_in": "whipPan",
+      "sidekick_action": "none",
+      "sfx_cues": [
+        {
+          "cue": "whip_whoosh",
+          "offsetSec": 0.0,
+          "volume": 0.36
+        }
+      ],
+      "title": null,
+      "isHook": false,
+      "impact": false,
+      "impacts": [],
+      "backdrop": {
+        "id": "roman_street",
+        "variant": "day",
+        "useSprite": false
+      },
+      "camera": {
+        "shot": "wide",
+        "move": "pull",
+        "focusY": 0
+      },
+      "host": {
+        "gesture": "talk",
+        "x": 850,
+        "footY": 1330,
+        "scale": 0.56,
+        "flipX": true
+      },
+      "sidekick": {
+        "visible": false,
+        "mood": "idle"
+      },
+      "props": [],
+      "ambient": [
+        "dust_motes"
+      ],
+      "beatIndex": 3,
+      "durationSec": 1.8
+    },
+    {
+      "id": "s1b_aqueduct_heals",
+      "sceneKey": "s1b_roman_arch",
+      "startSec": 4.1,
+      "endSec": 6.26,
+      "framing": "waistUp",
+      "emotion": "excited",
+      "beat_type": "hook",
+      "camera_move": "pushIn",
+      "transition_in": "cut",
+      "sidekick_action": "point",
+      "sfx_cues": [
+        {
+          "cue": "crystal_chime",
+          "offsetSec": 0.05,
+          "volume": 0.4
+        }
+      ],
+      "title": null,
+      "isHook": false,
+      "impact": false,
+      "impacts": [],
+      "backdrop": {
+        "id": "roman_street",
+        "variant": "day",
+        "useSprite": false
+      },
+      "camera": {
+        "shot": "medium",
+        "move": "push",
+        "focusY": 0
+      },
+      "host": {
+        "gesture": "talk",
+        "x": 840,
+        "footY": 1320,
+        "scale": 0.6,
+        "flipX": true,
+        "accentGesture": "present",
+        "accentAtSec": 4.15,
+        "accentDurSec": 1.1,
+        "glanceAtSec": 4.12,
+        "glanceDurSec": 0.9,
+        "glanceX": 0.68,
+        "glanceY": -0.32
+      },
+      "sidekick": {
+        "visible": true,
+        "mood": "smug",
+        "x": 135,
+        "y": 1010,
+        "scale": 0.85
+      },
+      "props": [],
+      "ambient": [
+        "dust_motes"
+      ],
+      "beatIndex": 4,
+      "durationSec": 2.16
+    },
+    {
+      "id": "s2a_pantheon_reveal",
+      "sceneKey": "s2_pantheon",
+      "startSec": 6.26,
+      "endSec": 8.45,
+      "framing": "offscreen",
+      "emotion": "explaining",
+      "beat_type": "setup",
+      "camera_move": "pushIn",
+      "transition_in": "zoomPush",
+      "sidekick_action": "none",
+      "sfx_cues": [
+        {
+          "cue": "whip_whoosh",
+          "offsetSec": 0.0,
+          "volume": 0.35
+        }
+      ],
+      "title": null,
+      "isHook": false,
+      "impact": false,
+      "impacts": [],
+      "backdrop": {
+        "id": "roman_street",
+        "variant": "day",
+        "useSprite": false
+      },
+      "camera": {
+        "shot": "wide",
+        "move": "push",
+        "focusY": 0
+      },
+      "host": {
+        "gesture": "talk",
+        "x": 205,
+        "footY": 1320,
+        "scale": 0.56,
+        "flipX": false
+      },
+      "sidekick": {
+        "visible": false,
+        "mood": "idle"
+      },
+      "props": [],
+      "ambient": [
+        "sparkles"
+      ],
+      "beatIndex": 5,
+      "durationSec": 2.19
+    },
+    {
+      "id": "s2b_pantheon_dome",
+      "sceneKey": "s2_pantheon",
+      "startSec": 8.45,
+      "endSec": 10.6,
+      "framing": "full",
+      "emotion": "explaining",
+      "beat_type": "setup",
+      "camera_move": "panLeft",
+      "transition_in": "cut",
+      "sidekick_action": "none",
+      "sfx_cues": [
+        {
+          "cue": "riser",
+          "offsetSec": 0.7,
+          "volume": 0.38
+        }
+      ],
+      "title": null,
+      "isHook": false,
+      "impact": false,
+      "impacts": [],
+      "backdrop": {
+        "id": "roman_street",
+        "variant": "day",
+        "useSprite": false
+      },
+      "camera": {
+        "shot": "wide",
+        "move": "pan_left",
+        "focusY": 0
+      },
+      "host": {
+        "gesture": "talk",
+        "x": 195,
+        "footY": 1330,
+        "scale": 0.56,
+        "flipX": false,
+        "accentGesture": "point",
+        "accentAtSec": 8.6,
+        "accentDurSec": 1.1,
+        "glanceAtSec": 8.55,
+        "glanceDurSec": 1.0,
+        "glanceX": 0.78,
+        "glanceY": -0.35
+      },
+      "sidekick": {
+        "visible": false,
+        "mood": "idle"
+      },
+      "props": [],
+      "ambient": [
+        "sparkles"
+      ],
+      "beatIndex": 6,
+      "durationSec": 2.15
+    },
+    {
+      "id": "s2c_pantheon_zero",
+      "sceneKey": "s2_pantheon",
+      "startSec": 10.6,
+      "endSec": 12.65,
+      "framing": "waistUp",
+      "emotion": "excited",
+      "beat_type": "setup",
+      "camera_move": "hold",
+      "transition_in": "zoomPush",
+      "sidekick_action": "goggleReact",
+      "sfx_cues": [
+        {
+          "cue": "bass_drop",
+          "offsetSec": 0.12,
+          "volume": 0.56
+        }
+      ],
+      "title": null,
+      "isHook": false,
+      "impact": true,
+      "impacts": [
+        10.7
+      ],
+      "backdrop": {
+        "id": "roman_street",
+        "variant": "day",
+        "useSprite": false
+      },
+      "camera": {
+        "shot": "medium",
+        "move": "static",
+        "focusY": 0
+      },
+      "host": {
+        "gesture": "talk",
+        "x": 195,
+        "footY": 1320,
+        "scale": 0.6,
+        "flipX": false,
+        "accentGesture": "point",
+        "accentAtSec": 10.75,
+        "accentDurSec": 1.1,
+        "glanceAtSec": 10.7,
+        "glanceDurSec": 1.0,
+        "glanceX": 0.75,
+        "glanceY": -0.35
+      },
+      "sidekick": {
+        "visible": true,
+        "mood": "shocked",
+        "x": 775,
+        "y": 1010,
+        "scale": 0.85
+      },
+      "props": [],
+      "ambient": [
+        "sparkles"
+      ],
+      "beatIndex": 7,
+      "durationSec": 2.05
+    },
+    {
+      "id": "s2d_pantheon_125ad",
+      "sceneKey": "s2_pantheon",
+      "startSec": 12.65,
+      "endSec": 14.49,
+      "framing": "offscreen",
+      "emotion": "explaining",
+      "beat_type": "setup",
+      "camera_move": "pullOut",
+      "transition_in": "cut",
+      "sidekick_action": "none",
+      "sfx_cues": [
+        {
+          "cue": "crystal_chime",
+          "offsetSec": 0.35,
+          "volume": 0.36
+        }
+      ],
+      "title": null,
+      "isHook": false,
+      "impact": false,
+      "impacts": [],
+      "backdrop": {
+        "id": "roman_street",
+        "variant": "day",
+        "useSprite": false
+      },
+      "camera": {
+        "shot": "wide",
+        "move": "pull",
+        "focusY": 0
+      },
+      "host": {
+        "gesture": "talk",
+        "x": 205,
+        "footY": 1320,
+        "scale": 0.56,
+        "flipX": false
+      },
+      "sidekick": {
+        "visible": false,
+        "mood": "idle"
+      },
+      "props": [],
+      "ambient": [
+        "sparkles"
+      ],
+      "beatIndex": 8,
+      "durationSec": 1.84
+    },
+    {
+      "id": "s3a_wall_wide",
+      "sceneKey": "s3_wall_myth",
+      "startSec": 14.49,
+      "endSec": 16.55,
+      "framing": "full",
+      "emotion": "skeptical",
+      "beat_type": "setup",
+      "camera_move": "panRight",
+      "transition_in": "whipPan",
+      "sidekick_action": "none",
+      "sfx_cues": [
+        {
+          "cue": "whip_whoosh",
+          "offsetSec": 0.0,
+          "volume": 0.35
+        }
+      ],
+      "title": null,
+      "isHook": false,
+      "impact": false,
+      "impacts": [],
+      "backdrop": {
+        "id": "roman_street",
+        "variant": "day",
+        "useSprite": false
+      },
+      "camera": {
+        "shot": "wide",
+        "move": "pan_right",
+        "focusY": 0
+      },
+      "host": {
+        "gesture": "talk",
+        "x": 850,
+        "footY": 1330,
+        "scale": 0.56,
+        "flipX": true,
+        "accentGesture": "point",
+        "accentAtSec": 15.8,
+        "accentDurSec": 0.7,
+        "glanceAtSec": 15.75,
+        "glanceDurSec": 0.7,
+        "glanceX": 0.75,
+        "glanceY": -0.25
+      },
+      "sidekick": {
+        "visible": false,
+        "mood": "idle"
+      },
+      "props": [],
+      "ambient": [
+        "dust_motes"
+      ],
+      "beatIndex": 9,
+      "durationSec": 2.06
+    },
+    {
+      "id": "s3b_wall_clasts_insert",
+      "sceneKey": "s3_wall_myth",
+      "startSec": 16.55,
+      "endSec": 18.55,
+      "framing": "offscreen",
+      "emotion": "skeptical",
+      "beat_type": "setup",
+      "camera_move": "pushIn",
+      "transition_in": "zoomPush",
+      "sidekick_action": "none",
+      "sfx_cues": [
+        {
+          "cue": "crystal_chime",
+          "offsetSec": 0.1,
+          "volume": 0.32
+        }
+      ],
+      "title": null,
+      "isHook": false,
+      "impact": false,
+      "impacts": [],
+      "backdrop": {
+        "id": "roman_street",
+        "variant": "day",
+        "useSprite": false
+      },
+      "camera": {
+        "shot": "wide",
+        "move": "push",
+        "focusY": 0
+      },
+      "host": {
+        "gesture": "talk",
+        "x": 205,
+        "footY": 1320,
+        "scale": 0.56,
+        "flipX": false
+      },
+      "sidekick": {
+        "visible": false,
+        "mood": "idle"
+      },
+      "props": [],
+      "ambient": [
+        "dust_motes"
+      ],
+      "beatIndex": 10,
+      "durationSec": 2.0
+    },
+    {
+      "id": "s3c_wall_sloppy",
+      "sceneKey": "s3_wall_myth",
+      "startSec": 18.55,
+      "endSec": 20.36,
+      "framing": "waistUp",
+      "emotion": "skeptical",
+      "beat_type": "setup",
+      "camera_move": "hold",
+      "transition_in": "cut",
+      "sidekick_action": "dodge",
+      "sfx_cues": [
+        {
+          "cue": "stone_crack",
+          "offsetSec": 0.1,
+          "volume": 0.52
+        }
+      ],
+      "title": null,
+      "isHook": false,
+      "impact": true,
+      "impacts": [
+        18.65
+      ],
+      "backdrop": {
+        "id": "roman_street",
+        "variant": "day",
+        "useSprite": false
+      },
+      "camera": {
+        "shot": "medium",
+        "move": "static",
+        "focusY": 0
+      },
+      "host": {
+        "gesture": "talk",
+        "x": 845,
+        "footY": 1320,
+        "scale": 0.6,
+        "flipX": true
+      },
+      "sidekick": {
+        "visible": true,
+        "mood": "laugh",
+        "x": 135,
+        "y": 1010,
+        "scale": 0.85
+      },
+      "props": [],
+      "ambient": [
+        "dust_motes"
+      ],
+      "beatIndex": 11,
+      "durationSec": 1.81
+    },
+    {
+      "id": "s4a_twist_wrong",
+      "sceneKey": "s4_mit_lab",
+      "startSec": 20.36,
+      "endSec": 22.1,
+      "framing": "closeupBust",
+      "emotion": "smug",
+      "beat_type": "twist",
+      "camera_move": "pushIn",
+      "transition_in": "zoomPush",
+      "sidekick_action": "none",
+      "sfx_cues": [
+        {
+          "cue": "bass_drop",
+          "offsetSec": 0.45,
+          "volume": 0.68
+        }
+      ],
+      "title": null,
+      "isHook": false,
+      "impact": true,
+      "impacts": [
+        20.85
+      ],
+      "backdrop": {
+        "id": "roman_street",
+        "variant": "day",
+        "useSprite": false
+      },
+      "camera": {
+        "shot": "close",
+        "move": "push",
+        "focusY": 0
+      },
+      "host": {
+        "gesture": "talk",
+        "x": 540,
+        "footY": 1120,
+        "scale": 0.88,
+        "flipX": false
+      },
+      "sidekick": {
+        "visible": false,
+        "mood": "idle"
+      },
+      "props": [],
+      "ambient": [
+        "sparkles"
+      ],
+      "beatIndex": 12,
+      "durationSec": 1.74
+    },
+    {
+      "id": "s4b_mit_discovery",
+      "sceneKey": "s4_mit_lab",
+      "startSec": 22.1,
+      "endSec": 24.65,
+      "framing": "waistUp",
+      "emotion": "explaining",
+      "beat_type": "twist",
+      "camera_move": "panLeft",
+      "transition_in": "cut",
+      "sidekick_action": "none",
+      "sfx_cues": [
+        {
+          "cue": "whip_whoosh",
+          "offsetSec": 0.0,
+          "volume": 0.3
+        }
+      ],
+      "title": null,
+      "isHook": false,
+      "impact": false,
+      "impacts": [],
+      "backdrop": {
+        "id": "roman_street",
+        "variant": "day",
+        "useSprite": false
+      },
+      "camera": {
+        "shot": "medium",
+        "move": "pan_left",
+        "focusY": 0
+      },
+      "host": {
+        "gesture": "talk",
+        "x": 205,
+        "footY": 1320,
+        "scale": 0.6,
+        "flipX": false,
+        "glanceAtSec": 23.3,
+        "glanceDurSec": 1.0,
+        "glanceX": 0.72,
+        "glanceY": -0.28
+      },
+      "sidekick": {
+        "visible": false,
+        "mood": "idle"
+      },
+      "props": [],
+      "ambient": [
+        "sparkles"
+      ],
+      "beatIndex": 13,
+      "durationSec": 2.55
+    },
+    {
+      "id": "s4c_mit_superpower",
+      "sceneKey": "s4_mit_lab",
+      "startSec": 24.65,
+      "endSec": 27.21,
+      "framing": "full",
+      "emotion": "excited",
+      "beat_type": "twist",
+      "camera_move": "pushIn",
+      "transition_in": "cut",
+      "sidekick_action": "point",
+      "sfx_cues": [
+        {
+          "cue": "crystal_chime",
+          "offsetSec": 1.25,
+          "volume": 0.48
+        }
+      ],
+      "title": null,
+      "isHook": false,
+      "impact": false,
+      "impacts": [],
+      "backdrop": {
+        "id": "roman_street",
+        "variant": "day",
+        "useSprite": false
+      },
+      "camera": {
+        "shot": "wide",
+        "move": "push",
+        "focusY": 0
+      },
+      "host": {
+        "gesture": "talk",
+        "x": 205,
+        "footY": 1330,
+        "scale": 0.56,
+        "flipX": false,
+        "accentGesture": "present",
+        "accentAtSec": 25.4,
+        "accentDurSec": 1.15
+      },
+      "sidekick": {
+        "visible": true,
+        "mood": "smug",
+        "x": 790,
+        "y": 1010,
+        "scale": 0.85
+      },
+      "props": [],
+      "ambient": [
+        "sparkles"
+      ],
+      "beatIndex": 14,
+      "durationSec": 2.56
+    },
+    {
+      "id": "s5a_hotmix_pour",
+      "sceneKey": "s5a_hot_mixing",
+      "startSec": 27.21,
+      "endSec": 29.55,
+      "framing": "offscreen",
+      "emotion": "explaining",
+      "beat_type": "payoff",
+      "camera_move": "pushIn",
+      "transition_in": "whipPan",
+      "sidekick_action": "none",
+      "sfx_cues": [
+        {
+          "cue": "whip_whoosh",
+          "offsetSec": 0.0,
+          "volume": 0.36
+        },
+        {
+          "cue": "fire_roar",
+          "offsetSec": 0.35,
+          "volume": 0.46
+        }
+      ],
+      "title": null,
+      "isHook": false,
+      "impact": false,
+      "impacts": [],
+      "backdrop": {
+        "id": "roman_street",
+        "variant": "day",
+        "useSprite": false
+      },
+      "camera": {
+        "shot": "wide",
+        "move": "push",
+        "focusY": 0
+      },
+      "host": {
+        "gesture": "talk",
+        "x": 205,
+        "footY": 1320,
+        "scale": 0.56,
+        "flipX": false
+      },
+      "sidekick": {
+        "visible": false,
+        "mood": "idle"
+      },
+      "props": [],
+      "ambient": [
+        "fire",
+        "smoke"
+      ],
+      "beatIndex": 15,
+      "durationSec": 2.34
+    },
+    {
+      "id": "s5a_hotmix_fire",
+      "sceneKey": "s5a_hot_mixing",
+      "startSec": 29.55,
+      "endSec": 31.82,
+      "framing": "waistUp",
+      "emotion": "shock",
+      "beat_type": "payoff",
+      "camera_move": "pullOut",
+      "transition_in": "cut",
+      "sidekick_action": "none",
+      "sfx_cues": [
+        {
+          "cue": "fire_roar",
+          "offsetSec": 0.5,
+          "volume": 0.44
+        }
+      ],
+      "title": null,
+      "isHook": false,
+      "impact": false,
+      "impacts": [],
+      "backdrop": {
+        "id": "roman_street",
+        "variant": "day",
+        "useSprite": false
+      },
+      "camera": {
+        "shot": "medium",
+        "move": "pull",
+        "focusY": 0
+      },
+      "host": {
+        "gesture": "talk",
+        "x": 860,
+        "footY": 1320,
+        "scale": 0.6,
+        "flipX": true
+      },
+      "sidekick": {
+        "visible": false,
+        "mood": "idle"
+      },
+      "props": [],
+      "ambient": [
+        "fire",
+        "smoke"
+      ],
+      "beatIndex": 16,
+      "durationSec": 2.27
+    },
+    {
+      "id": "s5b_crystals_cavern",
+      "sceneKey": "s5b_crystals",
+      "startSec": 31.82,
+      "endSec": 34.72,
+      "framing": "offscreen",
+      "emotion": "explaining",
+      "beat_type": "payoff",
+      "camera_move": "pushIn",
+      "transition_in": "zoomPush",
+      "sidekick_action": "none",
+      "sfx_cues": [
+        {
+          "cue": "crystal_chime",
+          "offsetSec": 0.45,
+          "volume": 0.46
+        }
+      ],
+      "title": null,
+      "isHook": false,
+      "impact": false,
+      "impacts": [],
+      "backdrop": {
+        "id": "roman_street",
+        "variant": "day",
+        "useSprite": false
+      },
+      "camera": {
+        "shot": "wide",
+        "move": "push",
+        "focusY": 0
+      },
+      "host": {
+        "gesture": "talk",
+        "x": 205,
+        "footY": 1320,
+        "scale": 0.56,
+        "flipX": false
+      },
+      "sidekick": {
+        "visible": false,
+        "mood": "idle"
+      },
+      "props": [],
+      "ambient": [
+        "sparkles"
+      ],
+      "beatIndex": 17,
+      "durationSec": 2.9
+    },
+    {
+      "id": "s6a_crack_opens",
+      "sceneKey": "s6_self_healing",
+      "startSec": 34.72,
+      "endSec": 36.85,
+      "framing": "waistUp",
+      "emotion": "shock",
+      "beat_type": "payoff",
+      "camera_move": "pushIn",
+      "transition_in": "whipPan",
+      "sidekick_action": "umbrella",
+      "sfx_cues": [
+        {
+          "cue": "stone_crack",
+          "offsetSec": 0.56,
+          "volume": 0.62
+        },
+        {
+          "cue": "rain_pour",
+          "offsetSec": 1.55,
+          "volume": 0.4
+        }
+      ],
+      "title": null,
+      "isHook": false,
+      "impact": true,
+      "impacts": [
+        35.28
+      ],
+      "backdrop": {
+        "id": "roman_street",
+        "variant": "day",
+        "useSprite": false
+      },
+      "camera": {
+        "shot": "medium",
+        "move": "push",
+        "focusY": 0
+      },
+      "host": {
+        "gesture": "talk",
+        "x": 190,
+        "footY": 1320,
+        "scale": 0.6,
+        "flipX": false,
+        "glanceAtSec": 35.4,
+        "glanceDurSec": 1.1,
+        "glanceX": 0.78,
+        "glanceY": -0.22
+      },
+      "sidekick": {
+        "visible": true,
+        "mood": "shocked",
+        "x": 795,
+        "y": 1010,
+        "scale": 0.85
+      },
+      "props": [],
+      "ambient": [
+        "rain"
+      ],
+      "beatIndex": 18,
+      "durationSec": 2.13
+    },
+    {
+      "id": "s6b_rain_dissolves",
+      "sceneKey": "s6_self_healing",
+      "startSec": 36.85,
+      "endSec": 39.45,
+      "framing": "offscreen",
+      "emotion": "explaining",
+      "beat_type": "payoff",
+      "camera_move": "panLeft",
+      "transition_in": "cut",
+      "sidekick_action": "umbrella",
+      "sfx_cues": [
+        {
+          "cue": "rain_pour",
+          "offsetSec": 0.1,
+          "volume": 0.36
+        }
+      ],
+      "title": null,
+      "isHook": false,
+      "impact": false,
+      "impacts": [],
+      "backdrop": {
+        "id": "roman_street",
+        "variant": "day",
+        "useSprite": false
+      },
+      "camera": {
+        "shot": "wide",
+        "move": "pan_left",
+        "focusY": 0
+      },
+      "host": {
+        "gesture": "talk",
+        "x": 205,
+        "footY": 1320,
+        "scale": 0.56,
+        "flipX": false
+      },
+      "sidekick": {
+        "visible": true,
+        "mood": "eyebrow",
+        "x": 795,
+        "y": 1010,
+        "scale": 0.85
+      },
+      "props": [],
+      "ambient": [
+        "rain"
+      ],
+      "beatIndex": 19,
+      "durationSec": 2.6
+    },
+    {
+      "id": "s6c_calcite_grows",
+      "sceneKey": "s6_self_healing",
+      "startSec": 39.45,
+      "endSec": 41.55,
+      "framing": "full",
+      "emotion": "explaining",
+      "beat_type": "payoff",
+      "camera_move": "pushIn",
+      "transition_in": "cut",
+      "sidekick_action": "none",
+      "sfx_cues": [
+        {
+          "cue": "crystal_chime",
+          "offsetSec": 1.25,
+          "volume": 0.52
+        }
+      ],
+      "title": null,
+      "isHook": false,
+      "impact": false,
+      "impacts": [],
+      "backdrop": {
+        "id": "roman_street",
+        "variant": "day",
+        "useSprite": false
+      },
+      "camera": {
+        "shot": "wide",
+        "move": "push",
+        "focusY": 0
+      },
+      "host": {
+        "gesture": "talk",
+        "x": 190,
+        "footY": 1330,
+        "scale": 0.56,
+        "flipX": false,
+        "accentGesture": "point",
+        "accentAtSec": 40.5,
+        "accentDurSec": 1.0
+      },
+      "sidekick": {
+        "visible": false,
+        "mood": "idle"
+      },
+      "props": [],
+      "ambient": [
+        "sparkles"
+      ],
+      "beatIndex": 20,
+      "durationSec": 2.1
+    },
+    {
+      "id": "s6d_sealed_shut",
+      "sceneKey": "s6_self_healing",
+      "startSec": 41.55,
+      "endSec": 43.42,
+      "framing": "offscreen",
+      "emotion": "excited",
+      "beat_type": "payoff",
+      "camera_move": "pullOut",
+      "transition_in": "zoomPush",
+      "sidekick_action": "none",
+      "sfx_cues": [
+        {
+          "cue": "bass_drop",
+          "offsetSec": 0.9,
+          "volume": 0.5
+        }
+      ],
+      "title": null,
+      "isHook": false,
+      "impact": true,
+      "impacts": [
+        42.48
+      ],
+      "backdrop": {
+        "id": "roman_street",
+        "variant": "day",
+        "useSprite": false
+      },
+      "camera": {
+        "shot": "wide",
+        "move": "pull",
+        "focusY": 0
+      },
+      "host": {
+        "gesture": "talk",
+        "x": 205,
+        "footY": 1320,
+        "scale": 0.56,
+        "flipX": false
+      },
+      "sidekick": {
+        "visible": false,
+        "mood": "idle"
+      },
+      "props": [],
+      "ambient": [
+        "sparkles"
+      ],
+      "beatIndex": 21,
+      "durationSec": 1.87
+    },
+    {
+      "id": "s7a_lab_crack",
+      "sceneKey": "s7_lab_timelapse",
+      "startSec": 43.42,
+      "endSec": 46.15,
+      "framing": "waistUp",
+      "emotion": "explaining",
+      "beat_type": "payoff",
+      "camera_move": "panLeft",
+      "transition_in": "whipPan",
+      "sidekick_action": "none",
+      "sfx_cues": [
+        {
+          "cue": "whip_whoosh",
+          "offsetSec": 0.0,
+          "volume": 0.34
+        }
+      ],
+      "title": null,
+      "isHook": false,
+      "impact": false,
+      "impacts": [],
+      "backdrop": {
+        "id": "roman_street",
+        "variant": "day",
+        "useSprite": false
+      },
+      "camera": {
+        "shot": "medium",
+        "move": "pan_left",
+        "focusY": 0
+      },
+      "host": {
+        "gesture": "talk",
+        "x": 195,
+        "footY": 1320,
+        "scale": 0.6,
+        "flipX": false,
+        "glanceAtSec": 45.0,
+        "glanceDurSec": 0.9,
+        "glanceX": 0.72,
+        "glanceY": -0.28
+      },
+      "sidekick": {
+        "visible": false,
+        "mood": "idle"
+      },
+      "props": [],
+      "ambient": [
+        "sparkles"
+      ],
+      "beatIndex": 22,
+      "durationSec": 2.73
+    },
+    {
+      "id": "s7b_lab_two_weeks",
+      "sceneKey": "s7_lab_timelapse",
+      "startSec": 46.15,
+      "endSec": 49.37,
+      "framing": "full",
+      "emotion": "excited",
+      "beat_type": "payoff",
+      "camera_move": "pushIn",
+      "transition_in": "cut",
+      "sidekick_action": "none",
+      "sfx_cues": [
+        {
+          "cue": "crystal_chime",
+          "offsetSec": 1.15,
+          "volume": 0.46
+        }
+      ],
+      "title": null,
+      "isHook": false,
+      "impact": false,
+      "impacts": [],
+      "backdrop": {
+        "id": "roman_street",
+        "variant": "day",
+        "useSprite": false
+      },
+      "camera": {
+        "shot": "wide",
+        "move": "push",
+        "focusY": 0
+      },
+      "host": {
+        "gesture": "talk",
+        "x": 195,
+        "footY": 1330,
+        "scale": 0.56,
+        "flipX": false,
+        "accentGesture": "count",
+        "accentAtSec": 47.1,
+        "accentDurSec": 1.2
+      },
+      "sidekick": {
+        "visible": false,
+        "mood": "idle"
+      },
+      "props": [],
+      "ambient": [
+        "sparkles"
+      ],
+      "beatIndex": 23,
+      "durationSec": 3.22
+    },
+    {
+      "id": "s8a_water_destroys",
+      "sceneKey": "s8_water_shield",
+      "startSec": 49.37,
+      "endSec": 51.45,
+      "framing": "closeupBust",
+      "emotion": "worried",
+      "beat_type": "loop",
+      "camera_move": "pushIn",
+      "transition_in": "zoomPush",
+      "sidekick_action": "none",
+      "sfx_cues": [
+        {
+          "cue": "rain_pour",
+          "offsetSec": 0.25,
+          "volume": 0.34
+        }
+      ],
+      "title": null,
+      "isHook": false,
+      "impact": false,
+      "impacts": [],
+      "backdrop": {
+        "id": "roman_street",
+        "variant": "day",
+        "useSprite": false
+      },
+      "camera": {
+        "shot": "close",
+        "move": "push",
+        "focusY": 0
+      },
+      "host": {
+        "gesture": "talk",
+        "x": 540,
+        "footY": 1120,
+        "scale": 0.88,
+        "flipX": false
+      },
+      "sidekick": {
+        "visible": false,
+        "mood": "idle"
+      },
+      "props": [],
+      "ambient": [
+        "sparkles"
+      ],
+      "beatIndex": 24,
+      "durationSec": 2.08
+    },
+    {
+      "id": "s8b_water_shield",
+      "sceneKey": "s8_water_shield",
+      "startSec": 51.45,
+      "endSec": 53.65,
+      "framing": "full",
+      "emotion": "excited",
+      "beat_type": "loop",
+      "camera_move": "pullOut",
+      "transition_in": "cut",
+      "sidekick_action": "none",
+      "sfx_cues": [
+        {
+          "cue": "bass_drop",
+          "offsetSec": 0.55,
+          "volume": 0.58
+        }
+      ],
+      "title": null,
+      "isHook": false,
+      "impact": true,
+      "impacts": [
+        52.0
+      ],
+      "backdrop": {
+        "id": "roman_street",
+        "variant": "day",
+        "useSprite": false
+      },
+      "camera": {
+        "shot": "wide",
+        "move": "pull",
+        "focusY": 0
+      },
+      "host": {
+        "gesture": "talk",
+        "x": 850,
+        "footY": 1330,
+        "scale": 0.56,
+        "flipX": true,
+        "accentGesture": "present",
+        "accentAtSec": 51.9,
+        "accentDurSec": 1.25,
+        "glanceAtSec": 52.0,
+        "glanceDurSec": 0.7,
+        "glanceX": 0.5,
+        "glanceY": -0.35
+      },
+      "sidekick": {
+        "visible": false,
+        "mood": "idle"
+      },
+      "props": [],
+      "ambient": [
+        "sparkles"
+      ],
+      "beatIndex": 25,
+      "durationSec": 2.2
+    },
+    {
+      "id": "s8c_loop_outro",
+      "sceneKey": "s8b_loop_outro",
+      "startSec": 53.65,
+      "endSec": 54.31,
+      "framing": "offscreen",
+      "emotion": "neutral",
+      "beat_type": "loop",
+      "camera_move": "pushIn",
+      "transition_in": "whipPan",
+      "sidekick_action": "none",
+      "sfx_cues": [
+        {
+          "cue": "whip_whoosh",
+          "offsetSec": 0.0,
+          "volume": 0.34
+        }
+      ],
+      "title": null,
+      "isHook": false,
+      "impact": false,
+      "impacts": [],
+      "backdrop": {
+        "id": "roman_street",
+        "variant": "day",
+        "useSprite": false
+      },
+      "camera": {
+        "shot": "wide",
+        "move": "push",
+        "focusY": 0
+      },
+      "host": {
+        "gesture": "talk",
+        "x": 205,
+        "footY": 1320,
+        "scale": 0.56,
+        "flipX": false
+      },
+      "sidekick": {
+        "visible": false,
+        "mood": "idle"
+      },
+      "props": [],
+      "ambient": [
+        "dust_motes"
+      ],
+      "loopToBeat": "s1a_bridge_intro",
+      "beatIndex": 26,
+      "durationSec": 0.66
+    }
+  ]
+}

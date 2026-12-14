@@ -1,4 +1,4 @@
-#!/home/azureuser/yt-studio/.venv/bin/python
+#!/usr/bin/env python3
 """Piecewise-linear time warp between the REFERENCE VO timeline (storyboard + scene animation timings,
 assets/vo_ref.json) and the REAL final VO timeline (assets/vo.json, after Phase 5 pacing/silence tightening).
 

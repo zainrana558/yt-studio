@@ -45,7 +45,7 @@ curl -sSL -A 'yt-studio-foley/1.0' -o /tmp/cc0_foley/gunshots_pd.ogg \
   'https://upload.wikimedia.org/wikipedia/commons/e/ee/Gunshots_8.ogg'
 
 # 2. Mix continuous Kokoro bm_george VO + CC0 foley + ducked music bed
-/home/azureuser/yt-studio/.venv/bin/python pipeline/flipbook_24fps/mix_flipbook_15s_cc0.py
+.venv/bin/python pipeline/flipbook_24fps/mix_flipbook_15s_cc0.py
 ```
 
 ### Step 4 — Stitch, Mux & Upscale to `1080×1920`

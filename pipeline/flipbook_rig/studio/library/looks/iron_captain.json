@@ -1,0 +1,77 @@
+{
+  "name": "The Iron Captain",
+  "skeleton": "biped",
+  "notes": "towering, ruthless commander: huge broad shoulders, full dark beard, hooded eyes, crimson & charcoal steel",
+  "build": {
+    "belly": 1.24,
+    "head_w": 1.12,
+    "head_h": 0.96,
+    "scale_vs_horse": 1.66,
+    "proportions": {
+      "thigh": 0.2,
+      "shin": 0.19,
+      "spine": 0.28,
+      "upper": 0.178,
+      "fore": 0.165,
+      "hip_w": 0.054,
+      "sh_w": 0.088,
+      "head_r": 0.142
+    }
+  },
+  "face": {
+    "style": "A",
+    "lid": 0.34,
+    "tweak": {
+      "rx": 0.132,
+      "ry": 0.145,
+      "pr": 0.056,
+      "lid": 0.34,
+      "brow_w": 0.145,
+      "brow_gap": 0.03,
+      "mw": 0.92
+    }
+  },
+  "colors": {
+    "shirt": "#7A1E22",
+    "shirt_sh": "#420F12",
+    "pants": "#2E2B2E",
+    "pants_sh": "#1A181A",
+    "boots": "#262224",
+    "puttee": "#262224",
+    "leather": "#4D3326",
+    "leather_sh": "#2B1C14",
+    "brass": "#D1A943",
+    "hair": "#1E191B",
+    "hair_sh": "#0E0B0D",
+    "steel": "#7C8388",
+    "steel_sh": "#42474B",
+    "plume": "#9E2228",
+    "fur": "#3A312C",
+    "hat_col": "#6E757A",
+    "hat_sh": "#3C4145"
+  },
+  "parts": {
+    "helmet": "winged_helm",
+    "hair_back": "mail_aventail",
+    "facial_hair": [
+      "full_beard",
+      "bushy_mustache"
+    ],
+    "coat": "quilted",
+    "armour": "scale_vest",
+    "waist": "belt_buckle",
+    "collar": "fur",
+    "shoulder": "plate_pauldron",
+    "bracer": "steel",
+    "legwear": {
+      "kind": "riding_boots",
+      "spur": true,
+      "width": 1.5,
+      "thigh": 0.055
+    }
+  },
+  "hands": {
+    "r": "spear_leaf",
+    "l": "shield_iron"
+  }
+}

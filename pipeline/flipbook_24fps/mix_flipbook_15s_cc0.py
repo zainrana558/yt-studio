@@ -17,7 +17,7 @@ DUR = 15.0
 N = int(SR * DUR)
 
 FOLEY_ROOT = os.environ.get("FOLEY_ROOT", "/tmp/cc0_foley")
-BED_PATH = os.environ.get("BED_PATH", "/home/azureuser/yt-studio/assets/music/curiosity_bed.wav")
+BED_PATH = os.environ.get("BED_PATH", os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "assets", "music", "curiosity_bed.wav"))
 OUT_WAV = os.environ.get("OUT_WAV", "/tmp/flipbook_15s_cc0_mix.wav")
 
 

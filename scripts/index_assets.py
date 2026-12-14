@@ -1,4 +1,4 @@
-#!/home/azureuser/yt-studio/.venv/bin/python
+#!/usr/bin/env python3
 """Scan local asset vaults and build .agent/memory/asset_catalog.json.
 
 100% local, zero API keys. Indexes props, backdrops, textures, SFX, music,

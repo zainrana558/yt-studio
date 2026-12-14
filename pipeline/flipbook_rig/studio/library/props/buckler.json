@@ -1,0 +1,13 @@
+{
+  "name": "Small steel buckler",
+  "kind": "shield",
+  "attach": "hand",
+  "shape": "buckler",
+  "radius": 0.095,
+  "face": [
+    "#B5BBC0",
+    "#2F6B6E"
+  ],
+  "steel": "#B5BBC0",
+  "steel_sh": "#6A7176"
+}

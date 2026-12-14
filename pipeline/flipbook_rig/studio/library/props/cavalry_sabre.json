@@ -1,0 +1,14 @@
+{
+  "name": "Curved cavalry sabre",
+  "kind": "sabre",
+  "attach": "hand",
+  "grip": 0.1,
+  "length": 0.9,
+  "blade_w": 0.036,
+  "bend": 0.095,
+  "curve": 1.0,
+  "grip_col": "#4A2E1B",
+  "brass": "#E2B646",
+  "steel": "#C4CCD1",
+  "steel_sh": "#6F787E"
+}

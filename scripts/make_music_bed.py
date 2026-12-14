@@ -1,4 +1,4 @@
-#!/home/azureuser/yt-studio/.venv/bin/python
+#!/usr/bin/env python3
 """3-act local music bed (100% offline, no API keys).
 
 Sources, in order:

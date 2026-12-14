@@ -1,0 +1,65 @@
+{
+  "format": "yt-studio shot list v1",
+  "episode_id": "karansebes_1788_ai_test_15s",
+  "title_card": "THE ARMY THAT DEFEATED ITSELF",
+  "aspect": "9:16",
+  "width": 704,
+  "height": 1280,
+  "fps": 24,
+  "style": "stylized 3D animated film still, cartoon characters with big expressive faces and soft skin shading, highly detailed realistic 18th-century environment, cinematic lighting, volumetric haze, shallow depth of field, rich color grading",
+  "negative_style": "photo of real people, flat 2D drawing, stick figure, text, letters, watermark, logo, blurry, deformed hands, extra fingers, extra limbs, duplicate face, cropped head",
+  "cast": [
+    {
+      "id": "austrian_hussar",
+      "name": "the hussar",
+      "look": "a tall Austrian hussar scout, thick brown handlebar mustache, dark navy blue uniform jacket with a white cross strap, black hat, brown boots, cheerful face"
+    },
+    {
+      "id": "austrian_infantry",
+      "name": "the infantryman",
+      "look": "a short Austrian infantry soldier, round gold glasses, blond hair, off-white uniform coat with a white cross strap, black hat, nervous face"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s01_hook",
+      "chars": [],
+      "camera": "high wide establishing shot, slow push in",
+      "keyframe_prompt": "Night. A huge Austrian army camp in a river valley in 1788: hundreds of soldiers in navy and white uniforms between tents, campfires and muskets stacked in rows, a stone bridge over a dark river, moonlight and orange firelight, the crowd stretches to the horizon.",
+      "motion_prompt": "Slow aerial push in over the camp, campfire smoke drifting, soldiers walking between tents, flags moving in the wind.",
+      "vo": {"text": "In 1788, one hundred thousand Austrian soldiers marched to war.", "delivery": "hook", "pre_silence_s": 0.15, "post_hold_s": 0.2}
+    },
+    {
+      "id": "s02_scouts",
+      "chars": ["austrian_hussar"],
+      "camera": "low angle from behind, over the shoulder",
+      "keyframe_prompt": "Night. The hussar from picture 1 rides a brown horse across a shallow river, seen from behind and slightly to the side, two more hussars riding behind him, torches, mist on the water, dark forest on the far bank.",
+      "motion_prompt": "The horses splash forward through the shallow river, the camera follows from behind, torch flames flicker, water sprays from the hooves.",
+      "vo": {"text": "Scouts crossed the river to look for the enemy.", "delivery": "explainer", "pre_silence_s": 0.0, "post_hold_s": 0.15}
+    },
+    {
+      "id": "s03_schnapps",
+      "chars": ["austrian_hussar"],
+      "camera": "medium close up, eye level",
+      "keyframe_prompt": "Night. The hussar from picture 1 stands next to a wooden cart stacked with big wooden barrels, holding up a tin cup with a huge delighted grin, a group of traders in colorful clothes and other hussars laugh around him, lantern light.",
+      "motion_prompt": "The hussar lifts the cup to his lips and drinks, then laughs, the people around him cheer and raise their cups, lantern light flickers.",
+      "vo": {"text": "Instead, they found barrels of schnapps. [chuckle]", "delivery": "chuckling", "pre_silence_s": 0.0, "post_hold_s": 0.2}
+    },
+    {
+      "id": "s04_argument",
+      "chars": ["austrian_hussar", "austrian_infantry"],
+      "camera": "two-shot, over the infantryman's shoulder onto the hussar",
+      "keyframe_prompt": "Night by the barrels. The infantryman from picture 2, seen over his shoulder, reaches for a barrel, and the hussar from picture 1 blocks him, arms crossed, refusing. A crowd of infantry soldiers in off-white coats gathers behind, angry faces, lanterns.",
+      "motion_prompt": "The hussar shakes his head and pushes the infantryman's hand away, the infantryman steps forward angrily, the crowd behind them shouts and shoves.",
+      "vo": {"text": "When the infantry asked for a share, the hussars refused.", "delivery": "witty", "pre_silence_s": 0.0, "post_hold_s": 0.15}
+    },
+    {
+      "id": "s05_panic",
+      "chars": ["austrian_infantry"],
+      "camera": "wide shot, handheld, low angle",
+      "keyframe_prompt": "Night. Chaos in the camp: the infantryman from picture 1 in the foreground screams with his hands on his hat, behind him dozens of soldiers run in every direction, a musket flash lights the smoke, barrels knocked over.",
+      "motion_prompt": "A musket fires with a bright flash, the infantryman screams and turns to run, soldiers behind him scatter in panic, smoke rolls across the frame, shaky handheld camera.",
+      "vo": {"text": "Then a shot rang out, and someone yelled: Turks!", "delivery": "urgent", "pre_silence_s": 0.0, "post_hold_s": 0.35}
+    }
+  ]
+}

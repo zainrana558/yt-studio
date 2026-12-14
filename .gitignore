@@ -1,7 +1,12 @@
 .env
 token.json
 client_secret.json
-out/
+# Render outputs stay local, but the two Remotion Shorts import these storyboards
+# at build time, so they are committed (rebuild with scripts/build_storyboard.py
+# and scripts/build_napoleon_storyboard.py).
+out/*
+!out/storyboard.json
+!out/napoleon_rabbits_storyboard.json
 .venv/
 node_modules/
 __pycache__/

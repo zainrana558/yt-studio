@@ -1,4 +1,4 @@
-#!/home/azureuser/yt-studio/.venv/bin/python
+#!/usr/bin/env python3
 """Synthesize punchy, viral-retention 44s storytelling VO for 'How Roman Concrete Heals Itself'.
 
 Crafted with viral-hooks + viral-youtube-shorts principles:

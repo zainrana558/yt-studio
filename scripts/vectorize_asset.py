@@ -1,4 +1,4 @@
-#!/home/azureuser/yt-studio/.venv/bin/python
+#!/usr/bin/env python3
 """VTracer 1.0 Palette-Lock Helper (100% local, MIT license, zero API keys).
 
 Converts any alpha-matted PNG prop, animal, or costume part into clean SVG vector

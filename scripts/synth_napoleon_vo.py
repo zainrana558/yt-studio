@@ -1,4 +1,4 @@
-#!/home/azureuser/yt-studio/.venv/bin/python
+#!/usr/bin/env python3
 """Synthesize paced local Kokoro VO + Whisper word timestamps + Rhubarb lip sync
 for 'Napoleon's Rabbit Attack (1807)' — 100% local, zero API keys.
 """

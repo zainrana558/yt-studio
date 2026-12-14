@@ -1,4 +1,4 @@
-#!/home/azureuser/yt-studio/.venv/bin/python
+#!/usr/bin/env python3
 """Motion QA v2 (60fps) for ~/yt-studio/out/motion_test_v2.mp4.
 
 Checks (all pixel-verified + rig telemetry cross-checked):

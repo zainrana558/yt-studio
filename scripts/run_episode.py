@@ -1,4 +1,4 @@
-#!/home/azureuser/yt-studio/.venv/bin/python
+#!/usr/bin/env python3
 """Autonomous Episode Runner (`scripts/run_episode.py`) — Stage B Headless Local Worker.
 
 Executes end-to-end deterministic pipeline with self-healing QA (up to 3 attempts):

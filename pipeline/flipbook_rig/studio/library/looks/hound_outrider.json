@@ -1,0 +1,82 @@
+{
+  "name": "The Hound Outrider",
+  "skeleton": "biped",
+  "notes": "tall, cocky flanker: spiked wrapped helmet, goatee, sharp alert eyes, teal & silver",
+  "build": {
+    "belly": 0.92,
+    "head_w": 0.94,
+    "head_h": 1.08,
+    "scale_vs_horse": 1.6,
+    "proportions": {
+      "thigh": 0.218,
+      "shin": 0.215,
+      "spine": 0.275,
+      "upper": 0.18,
+      "fore": 0.175,
+      "hip_w": 0.045,
+      "sh_w": 0.064,
+      "head_r": 0.132
+    }
+  },
+  "face": {
+    "style": "A",
+    "lid": 0.14,
+    "tweak": {
+      "rx": 0.172,
+      "ry": 0.165,
+      "pr": 0.058,
+      "lid": 0.14,
+      "brow_w": 0.065,
+      "brow_gap": 0.095,
+      "mw": 1.02
+    }
+  },
+  "colors": {
+    "shirt": "#1F6E78",
+    "shirt_sh": "#124249",
+    "pants": "#2B363E",
+    "pants_sh": "#182026",
+    "boots": "#2C2E32",
+    "puttee": "#2C2E32",
+    "leather": "#4E433B",
+    "leather_sh": "#2C2621",
+    "brass": "#C8D1D6",
+    "hair": "#252126",
+    "hair_sh": "#131014",
+    "steel": "#B2BCC2",
+    "steel_sh": "#677077",
+    "plume": "#1F6E78",
+    "fur": "#3D4449",
+    "hat_col": "#1E5B68",
+    "hat_sh": "#123840",
+    "sash": "#9E4638",
+    "sash_sh": "#5E271E",
+    "wrap": "#1E5B68",
+    "wrap_sh": "#113840",
+    "lacing": "#9E4638"
+  },
+  "parts": {
+    "helmet": "spiked_wrap",
+    "hair_back": "braid",
+    "facial_hair": [
+      "curled_mustache",
+      "goatee"
+    ],
+    "coat": "split_hem",
+    "armour": "lamellar",
+    "waist": "sash_knot",
+    "collar": "high_collar",
+    "shoulder": "cloth_wrap",
+    "bracer": "steel",
+    "legwear": {
+      "kind": "riding_boots",
+      "spur": true,
+      "width": 1.18,
+      "thigh": 0.042
+    }
+  },
+  "hands": {
+    "r": "lance_long",
+    "l": "buckler"
+  }
+}

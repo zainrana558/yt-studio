@@ -1,0 +1,88 @@
+{
+  "name": "The Last Courier",
+  "skeleton": "biped",
+  "notes": "nimble, quick-thinking scout: compact build, bright alert eyes, trailing braid, saffron gold & forest green",
+  "build": {
+    "belly": 0.88,
+    "head_w": 0.96,
+    "head_h": 1.04,
+    "scale_vs_horse": 1.56,
+    "proportions": {
+      "thigh": 0.21,
+      "shin": 0.21,
+      "spine": 0.26,
+      "upper": 0.178,
+      "fore": 0.172,
+      "hip_w": 0.044,
+      "sh_w": 0.06,
+      "head_r": 0.132
+    }
+  },
+  "face": {
+    "style": "A",
+    "lid": 0.12,
+    "tweak": {
+      "rx": 0.17,
+      "ry": 0.175,
+      "pr": 0.062,
+      "lid": 0.12,
+      "brow_w": 0.075,
+      "brow_gap": 0.09,
+      "mw": 0.96
+    }
+  },
+  "colors": {
+    "shirt": "#D69E2E",
+    "shirt_sh": "#8A5E14",
+    "pants": "#3D342B",
+    "pants_sh": "#241E19",
+    "boots": "#4A3222",
+    "puttee": "#4A3222",
+    "leather": "#6E492C",
+    "leather_sh": "#402918",
+    "brass": "#E2B646",
+    "hair": "#3D2618",
+    "hair_sh": "#21140C",
+    "steel": "#A8B0B5",
+    "steel_sh": "#60686E",
+    "plume": "#2C5E4F",
+    "fur": "#5C4735",
+    "hat_col": "#2C5E4F",
+    "hat_sh": "#1A3B31",
+    "sash": "#2C5E4F",
+    "sash_sh": "#1A3B31",
+    "wrap": "#2C5E4F",
+    "wrap_sh": "#1A3B31",
+    "lacing": "#2C5E4F"
+  },
+  "parts": {
+    "helmet": {
+      "kind": "kettle_hat",
+      "brim": 1.48
+    },
+    "hair_back": {
+      "kind": "flowing_cape",
+      "color": "plume",
+      "length": 1.05
+    },
+    "facial_hair": [
+      "curled_mustache"
+    ],
+    "coat": "split_hem",
+    "armour": "lamellar",
+    "waist": "sash_knot",
+    "collar": "high_collar",
+    "shoulder": "cloth_wrap",
+    "bracer": "leather",
+    "legwear": {
+      "kind": "riding_boots",
+      "spur": true,
+      "width": 1.15,
+      "thigh": 0.04
+    }
+  },
+  "hands": {
+    "r": "cavalry_sabre",
+    "l": "buckler"
+  }
+}
