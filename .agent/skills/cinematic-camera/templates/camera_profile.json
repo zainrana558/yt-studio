@@ -1,0 +1,12 @@
+{
+  "_about": "EXAMPLE camera profile: how tall each subject is and where it stands, in the scene's own units. camera_math.py reads it to turn a shot size into flipbook x, y, zoom or a Blender camera distance. Values here match the made-up example shot list; measure your own characters from their look sheet.",
+  "units": "1 unit = the scene's unit (flipbook horse scenes: 1 unit = a horse's withers height)",
+  "unit_m": 1.6,
+  "default": {"height_u": 1.0, "ground_u": 0.0, "x_u": 0.0, "landmarks": "landmarks_big_head", "lane_scale": 1.0, "lane_lift": 0.0},
+  "subjects": {
+    "general":  {"height_u": 1.0, "ground_u": 0.0, "x_u": -1.0},
+    "rider":    {"height_u": 0.95, "ground_u": 0.85, "x_u": 1.2, "_note": "mounted: ground_u is the saddle line, height is the seated body"},
+    "horse":    {"height_u": 1.15, "ground_u": 0.0, "x_u": 1.2, "landmarks": "landmarks_default"},
+    "soldiers": {"height_u": 0.9, "ground_u": 0.0, "x_u": -0.6, "lane_scale": 0.9, "lane_lift": 0.32}
+  }
+}

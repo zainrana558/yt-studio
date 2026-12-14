@@ -11,6 +11,16 @@ frame count and every cut. This skill is the exact method used to build the stic
 
 Read this whole file before starting. Follow the checklists in order. Do not skip the review loop.
 
+### Related skills (load the one that fits the step)
+
+| Step | Skill |
+|---|---|
+| Story, VO script, beats, hook, handoff to a shot list | `screenwriter` |
+| Blocking, acting beats, pacing, cut rhythm | `film-director` |
+| Lens, shot size, camera moves, mapping to camera keys and camera.json | `cinematic-camera` |
+| Hero characters, animals, props, motion and acting (2D layers) | `flipbook-animator` (this) |
+| The 3D world behind them: set, crowd extras, weather, light, Blender on Colab, fast EEVEE/Cycles renders, a Blender camera that follows this skill's camera.json | `blender-living-world` |
+
 ## 0. Hard rules (read first)
 
 - [ ] Read `.agent/rules/00-global.md`, `.agent/rules/animation-quality.md` and `.agent/rules/skills-notes.md`.
@@ -325,6 +335,8 @@ See `references/critique_before_after.jpg` for the before/after of the design an
 - `camera.json`: per frame `shot`, `x`, `y`, `zoom`, `shake`, and per lane `ground_y_px` + `px_per_unit`.
   Drive the Blender camera from it so the background pans, zooms and shakes with the characters, and put the
   ground plane at `ground_y_px`.
+  `blender-living-world` does this for you: give its world spec a `"flipbook": {"camera_json": ...}` block and
+  it renders the matching 3D background (with crowds and weather), then composites these layers over it.
 - Encodes: preview H.264 mp4; ProRes 4444 `.mov` (yuva444p10le, alpha) for editing; VP9 `.webm` (yuva420p) as a
   small alpha copy; shadow layer as its own ProRes 4444.
 

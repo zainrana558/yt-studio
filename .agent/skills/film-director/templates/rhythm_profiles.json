@@ -1,0 +1,43 @@
+{
+  "_about": "Cut-rhythm profiles for shotlist_tools.py check. Pick one in shotlist meta.rhythm. Numbers are seconds. Add your own profile; nothing here is tied to a scene.",
+  "reel_fast": {
+    "use": "vertical 3D/2D story reels, 15-60 s (the user's target reel cuts about every 2.5 s)",
+    "target_mean": 2.5, "mean_tolerance": 0.6,
+    "min": 0.8, "max": 4.0,
+    "long_ok_reasons": ["establishing", "key_action", "reveal", "ending"], "long_max": 6.0,
+    "max_same_size_run": 1,
+    "first_shot_max": 2.0,
+    "reaction_every_n_shots": 5,
+    "establishing_required": true
+  },
+  "short_explainer": {
+    "use": "30-60 s Shorts with a narrator and cutaways (older Remotion lane)",
+    "target_mean": 1.9, "mean_tolerance": 0.6,
+    "min": 0.6, "max": 3.0,
+    "long_ok_reasons": ["establishing", "reveal"], "long_max": 4.5,
+    "max_same_size_run": 1,
+    "first_shot_max": 1.5,
+    "reaction_every_n_shots": 6,
+    "establishing_required": false
+  },
+  "long_doc": {
+    "use": "8-20 min 16:9 documentary chapters; slower, lets acting and places breathe",
+    "target_mean": 4.0, "mean_tolerance": 1.5,
+    "min": 1.0, "max": 9.0,
+    "long_ok_reasons": ["establishing", "key_action", "reveal", "ending", "map", "montage"], "long_max": 15.0,
+    "max_same_size_run": 2,
+    "first_shot_max": 4.0,
+    "reaction_every_n_shots": 6,
+    "establishing_required": true
+  },
+  "action_burst": {
+    "use": "a fight, chase or disaster section inside any video",
+    "target_mean": 1.4, "mean_tolerance": 0.5,
+    "min": 0.4, "max": 2.5,
+    "long_ok_reasons": ["key_action", "slow_motion"], "long_max": 4.0,
+    "max_same_size_run": 1,
+    "first_shot_max": 2.5,
+    "reaction_every_n_shots": 4,
+    "establishing_required": false
+  }
+}

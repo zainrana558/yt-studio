@@ -1,0 +1,71 @@
+{
+  "_about": "EXAMPLE script in the universal format (screenwriter skill). The topic is the 1932 'Emu War' in Western Australia, used only as a labelled example; re-verify every fact before using any of it. Keep the keys, replace the values. Lines are what is SPOKEN; visual is what the SCREEN does.",
+  "meta": {
+    "slug": "example_emu_war",
+    "title": "The Army That Lost to Birds",
+    "format": "short",
+    "aspect": "9:16", "fps": 24,
+    "target_s": 30, "min_s": 15, "max_s": 60,
+    "language": "en",
+    "narrator": "narrator",
+    "wps": 2.8,
+    "loop": true,
+    "research": "episodes/example_emu_war/research.json",
+    "tone": "deadpan narrator over chaotic visuals"
+  },
+  "characters": [
+    {"id": "narrator", "role": "narrator", "speaks": true, "voice": {"gender": "any", "age": "adult", "delivery": "deadpan", "pace": "medium"}},
+    {"id": "major", "role": "lead", "name": "the army major (named in research as f04)", "want": "win quickly and look good doing it", "quirk": "over-confident, loves his plan", "look": "1930s officer, peaked cap, moustache", "speaks": true, "voice": {"gender": "male", "age": "40s", "accent": "british-australian", "delivery": "pompous"}},
+    {"id": "gunner", "role": "support", "want": "not be blamed", "quirk": "nervous, sweats", "look": "young soldier, slouch hat", "speaks": false},
+    {"id": "emus", "role": "crowd", "kind": "animal", "count": "dozens on screen", "want": "eat the wheat", "quirk": "act like a coordinated squad", "speaks": false}
+  ],
+  "locations": [
+    {"id": "wheatfield", "place": "wheat farms, Western Australia", "era": "1932", "time_of_day": "day", "weather": "hot, dry, dust"},
+    {"id": "hq", "place": "army tent", "era": "1932", "time_of_day": "evening", "weather": "still"}
+  ],
+  "beats": [
+    {
+      "id": "b01", "act": "hook", "connector": "HOOK", "purpose": "paradox in the first second",
+      "fact_ids": ["f01"], "location": "wheatfield",
+      "visual": "a machine gun crew in a wheat field; an emu calmly walks past the barrel",
+      "lines": [
+        {"id": "l01", "speaker": "narrator", "kind": "vo", "text": "In 1932, an army went to war with birds. [pause 0.3] The birds won.", "delivery": "deadpan"}
+      ],
+      "music": "PLAY"
+    },
+    {
+      "id": "b02", "act": "setup", "connector": "THEREFORE", "purpose": "stakes: why soldiers were sent",
+      "fact_ids": ["f02", "f03"], "location": "wheatfield",
+      "visual": "emus flatten a fence; farmers in old uniforms shake fists",
+      "lines": [
+        {"id": "l02", "speaker": "narrator", "kind": "vo", "text": "Thousands of emus were eating the wheat, so the farmers asked for machine guns.", "delivery": "matter_of_fact"}
+      ]
+    },
+    {
+      "id": "b03", "act": "escalation", "connector": "BUT", "purpose": "the plan meets reality",
+      "fact_ids": ["f04", "f05"], "location": "wheatfield",
+      "visual": "the major's map; the emus scatter in every direction the moment he points",
+      "lines": [
+        {"id": "l03", "speaker": "major", "kind": "dialogue", "text": "Gentlemen, this will take a week.", "delivery": "pompous"},
+        {"id": "l04", "speaker": "narrator", "kind": "vo", "text": "But the emus split into small groups and ran faster than the trucks.", "delivery": "deadpan"}
+      ]
+    },
+    {
+      "id": "b04", "act": "twist", "connector": "BUT", "purpose": "the low point, played for the laugh",
+      "fact_ids": ["f06"], "location": "wheatfield",
+      "visual": "gun jams; gunner's eyes go down to the gun, then up to camera",
+      "lines": [
+        {"id": "l05", "speaker": "narrator", "kind": "vo", "text": "[pause 0.3] Then the gun jammed.", "delivery": "dramatic_drop"}
+      ],
+      "music": "CUT_TO_SILENCE"
+    },
+    {
+      "id": "b05", "act": "payoff", "connector": "THEREFORE", "purpose": "the result and the button",
+      "fact_ids": ["f07"], "location": "hq",
+      "visual": "the major writes a report; an emu reads it over his shoulder",
+      "lines": [
+        {"id": "l06", "speaker": "narrator", "kind": "vo", "text": "So the army went home, and the emus kept the wheat, which is why, in 1932,", "delivery": "deadpan"}
+      ]
+    }
+  ]
+}

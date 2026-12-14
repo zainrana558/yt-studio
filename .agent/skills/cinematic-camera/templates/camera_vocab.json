@@ -1,0 +1,105 @@
+{
+  "_about": "Shared camera vocabulary for screenwriter, film-director, cinematic-camera and blender-living-world. Universal: no scene values here. Every number is a default that a shot's camera block may override.",
+
+  "landmarks_default": {
+    "_about": "Height of body landmarks as a fraction of a standing character's full height (ground = 0, top of head = 1). Realistic adult, about 7.5 heads tall. Override per character in a camera profile (cartoon heads are bigger, see landmarks_big_head).",
+    "top": 1.0, "brow": 0.95, "eyes": 0.93, "nose": 0.9, "chin": 0.87, "shoulders": 0.82,
+    "chest": 0.72, "elbows": 0.63, "waist": 0.6, "hips": 0.52, "mid_thigh": 0.4, "knees": 0.28,
+    "shins": 0.15, "feet": 0.0
+  },
+  "landmarks_big_head": {
+    "_about": "Cartoon character with a head about 1/4 of the height (house flipbook style, stick soldier, toon rigs).",
+    "top": 1.0, "brow": 0.91, "eyes": 0.87, "nose": 0.84, "chin": 0.76, "shoulders": 0.72,
+    "chest": 0.63, "elbows": 0.55, "waist": 0.5, "hips": 0.44, "mid_thigh": 0.33, "knees": 0.22,
+    "shins": 0.11, "feet": 0.0
+  },
+
+  "sizes": {
+    "_about": "Shot sizes. cut = landmark at the bottom edge of the frame; top = landmark at the top edge (minus headroom); width_h = width the frame must hold, in character heights; frame_h = for EWS/WS the subject's share of the frame height instead of a cut line.",
+    "EWS": {"name": "extreme wide / establishing", "frame_h": 0.12, "use": "new place, scale, a crowd or army as a pattern, time-of-day change"},
+    "WS":  {"name": "wide", "frame_h": 0.4, "use": "geography of the scene, who is where, big body action, chases"},
+    "FS":  {"name": "full shot", "cut": "feet", "foot_room": 0.06, "width_h": 0.7, "use": "whole-body action and posture, entrances, falls"},
+    "MFS": {"name": "medium full / cowboy", "cut": "mid_thigh", "width_h": 0.6, "use": "two or three people talking while moving, weapons at the hip"},
+    "MS":  {"name": "medium", "cut": "hips", "width_h": 0.5, "use": "conversation, gestures, holding a prop"},
+    "MCU": {"name": "medium close-up", "cut": "chest", "width_h": 0.42, "use": "a line that matters, a decision"},
+    "CU":  {"name": "close-up", "cut": "shoulders", "width_h": 0.34, "use": "emotion, a reaction, a realization"},
+    "ECU": {"name": "extreme close-up", "top": "brow", "cut": "chin", "headroom": 0.0, "width_h": 0.2, "use": "eyes widening, a bead of sweat, a twitch; once or twice a video"},
+    "INSERT": {"name": "insert / cut-in on an object", "use": "a prop, a document, a map, a hand on a trigger; frame by the object's own size (prop_u)"},
+    "2S":  {"name": "two-shot", "use": "two characters in one frame, usually MS or MFS; frame their joint span"},
+    "OTS": {"name": "over the shoulder", "use": "dialogue coverage; near shoulder fills 1/4-1/3 of the frame edge, out of focus"},
+    "POV": {"name": "point of view", "use": "what a character sees; follow with a reaction shot of that character"}
+  },
+
+  "headroom": {
+    "_about": "Space above the top landmark, as a fraction of frame height. 9:16 has platform UI at the top, so it gets more.",
+    "16:9": {"FS": 0.08, "MFS": 0.08, "MS": 0.08, "MCU": 0.06, "CU": 0.05, "default": 0.08},
+    "9:16": {"FS": 0.15, "MFS": 0.15, "MS": 0.15, "MCU": 0.14, "CU": 0.14, "default": 0.15},
+    "1:1":  {"default": 0.08}
+  },
+  "ground_y": {
+    "_about": "Screen line (fraction of frame height) where the ground under the subject sits in EWS and WS.",
+    "16:9": 0.82, "9:16": 0.72, "1:1": 0.8
+  },
+  "eyes_min_y": {
+    "_about": "When the frame is limited by width (close sizes in 9:16), the eyes never sit higher on screen than this line.",
+    "16:9": 0.25, "9:16": 0.3, "1:1": 0.27
+  },
+  "bottom_limit": {
+    "_about": "Lowest screen line (fraction of frame height) that the cut landmark may sit on. 9:16 keeps the subject above the caption band (captions at 70-78 %) for wide sizes; close sizes may run under the captions.",
+    "16:9": {"default": 1.0},
+    "9:16": {"EWS": 0.78, "WS": 0.78, "FS": 0.78, "MFS": 0.9, "default": 1.0},
+    "1:1":  {"default": 1.0}
+  },
+
+  "angles": {
+    "eye":      {"camera_h": "eyes", "tilt_deg": 0, "feel": "neutral, equal"},
+    "low":      {"camera_h": "knees", "tilt_deg": 12, "feel": "power, threat, heroic, comic pomposity"},
+    "worm":     {"camera_h": "feet", "tilt_deg": 30, "feel": "giant, monumental, extreme comedy"},
+    "high":     {"camera_h_over_top": 0.6, "tilt_deg": -15, "feel": "small, weak, trapped, overview"},
+    "overhead": {"camera_h_over_top": 3.0, "tilt_deg": -90, "feel": "map-like, pattern of a crowd, fate, chess-board"},
+    "dutch":    {"camera_h": "eyes", "tilt_deg": 0, "roll_deg": 10, "feel": "unease, madness, chaos; use rarely"}
+  },
+
+  "moves": {
+    "_about": "One move per shot. amount meaning depends on the move. flipbook = what the 2D flipbook camera can do; blender = always possible.",
+    "static":      {"amount": 0.0,  "flipbook": "yes", "feel": "observe, let the acting play"},
+    "push_in":     {"amount": 0.12, "unit": "fraction of zoom/distance", "flipbook": "yes", "feel": "realization, tension, intimacy"},
+    "pull_out":    {"amount": 0.12, "unit": "fraction of zoom/distance", "flipbook": "yes", "feel": "reveal, isolation, ending"},
+    "pan":         {"amount": 0.25, "unit": "frame widths (+ right)", "flipbook": "yes (same as truck in 2D)", "feel": "follow a look, reveal sideways"},
+    "tilt":        {"amount": 0.2,  "unit": "frame heights (+ up)", "flipbook": "yes (same as pedestal in 2D)", "feel": "reveal height, a tower, a giant"},
+    "truck":       {"amount": 0.25, "unit": "frame widths (+ right)", "flipbook": "yes", "feel": "move alongside, parallax"},
+    "pedestal":    {"amount": 0.2,  "unit": "frame heights (+ up)", "flipbook": "yes", "feel": "rise with a character standing up"},
+    "crane_up":    {"amount": 0.3,  "unit": "frame heights + slight pull out", "flipbook": "approx", "feel": "lift away, scale, ending"},
+    "crane_down":  {"amount": 0.3,  "unit": "frame heights + slight push in", "flipbook": "approx", "feel": "arrive into a scene, opening"},
+    "follow":      {"amount": 0.0,  "flipbook": "yes (follow key)", "feel": "stay with a moving subject; lead room ahead"},
+    "orbit":       {"amount": 0.25, "unit": "turns (0.25 = 90 deg)", "flipbook": "no (Blender layer only)", "feel": "hero moment, standoff, tension"},
+    "handheld":    {"amount": 0.6,  "unit": "percent of frame", "flipbook": "yes (jitter keys)", "feel": "panic, chaos, documentary"},
+    "whip_pan":    {"amount": 0.9,  "unit": "frame widths in 4-6 frames", "flipbook": "yes, add blur in comp", "feel": "energy transition, comedy snap"},
+    "dolly_zoom":  {"amount": 2.2,  "unit": "end lens / start lens", "flipbook": "no (Blender background only)", "feel": "dread, shock, vertigo; at most once a video"},
+    "rack_focus":  {"amount": 0.0,  "flipbook": "no (Blender DOF or comp blur)", "feel": "shift attention between two subjects"},
+    "zoom":        {"amount": 0.15, "unit": "fraction of focal length", "flipbook": "yes (same as push in 2D)", "feel": "1970s crash zoom, comedy, documentary"}
+  },
+
+  "lens_bands": {
+    "_about": "Full-frame equivalent (36 mm on the frame's LONG side; in Blender sensor_fit AUTO + sensor_width 36 does this for 16:9 and 9:16).",
+    "ultra_wide": {"mm": [14, 20], "feel": "distorted, huge space, comic panic when close to a face"},
+    "wide":       {"mm": [21, 32], "feel": "energy, closeness to the action, deep space"},
+    "normal":     {"mm": [33, 55], "feel": "neutral, how the eye sees; default for story"},
+    "short_tele": {"mm": [56, 100], "feel": "flattering close-ups, separation from the background"},
+    "tele":       {"mm": [101, 300], "feel": "compressed, crowded, watched, heat-haze chases"}
+  },
+
+  "size_default_lens": {"EWS": 24, "WS": 28, "FS": 32, "MFS": 35, "MS": 40, "MCU": 50, "CU": 65, "ECU": 85, "INSERT": 60, "2S": 35, "OTS": 50, "POV": 32},
+  "size_default_fstop": {"EWS": 8.0, "WS": 5.6, "FS": 4.0, "MFS": 4.0, "MS": 2.8, "MCU": 2.2, "CU": 2.0, "ECU": 2.0, "INSERT": 2.8, "2S": 2.8, "OTS": 2.2, "POV": 4.0},
+
+  "transitions": {
+    "cut": "default; cut on action or on a look",
+    "match_cut": "shape, motion or sound continues across the cut",
+    "smash_cut": "hard jump from quiet to loud or from claim to truth (comedy, shock)",
+    "whip": "previous shot ends in a whip_pan, next starts mid-whip",
+    "j_cut": "next shot's sound starts 0.3-0.5 s before the picture",
+    "l_cut": "previous shot's sound runs 0.3-0.5 s over the next picture",
+    "dissolve": "time passing; long videos only",
+    "fade_black": "end of a chapter; long videos only"
+  }
+}

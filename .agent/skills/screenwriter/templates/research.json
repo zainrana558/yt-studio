@@ -1,0 +1,19 @@
+{
+  "_about": "EXAMPLE fact list (screenwriter skill, step 1). One claim per fact. Every fact used in a script needs 2+ independent sources or a hedge. Values below are placeholders for the labelled Emu War example: re-check them, and fill real sources, before using any of it.",
+  "topic": "The Emu War, Western Australia, 1932",
+  "question": "How did an army lose a campaign to birds?",
+  "facts": [
+    {"id": "f01", "claim": "In late 1932 the Australian army sent soldiers with machine guns against emus in Western Australia.", "date": "1932-11", "place": "Western Australia",
+     "sources": [{"title": "SOURCE 1 TITLE", "url": "https://...", "type": "encyclopedia"}, {"title": "SOURCE 2 TITLE", "url": "https://...", "type": "museum or archive"}],
+     "confidence": "high", "visual_potential": 5},
+    {"id": "f02", "claim": "Large numbers of emus (most retellings say about 20,000) were damaging wheat crops.", "numbers": {"emus": "about 20,000 (as reported)"},
+     "sources": [], "confidence": "medium", "hedge": "about / reportedly", "visual_potential": 4},
+    {"id": "f03", "claim": "Many of the farmers were ex-soldiers and asked the government for machine guns.", "sources": [], "confidence": "medium", "visual_potential": 3},
+    {"id": "f04", "claim": "The operation was led by an artillery officer (name, rank: from sources).", "sources": [], "confidence": "high", "visual_potential": 3},
+    {"id": "f05", "claim": "The emus split into small groups, making the guns ineffective.", "sources": [], "confidence": "medium", "visual_potential": 5},
+    {"id": "f06", "claim": "A gun jammed during an ambush.", "sources": [], "confidence": "medium", "hedge": "accounts say", "visual_potential": 5},
+    {"id": "f07", "claim": "The soldiers were withdrawn; the campaign is remembered as a failure.", "sources": [], "confidence": "high", "visual_potential": 4}
+  ],
+  "myths_to_avoid": ["any number you can't source twice", "quotes that only appear on meme pages"],
+  "anti_repetition_check": "PASS or the reason it failed"
+}

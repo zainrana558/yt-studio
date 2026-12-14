@@ -14,11 +14,11 @@ description: Master orchestrator for the 100% local, zero-API-key YT-Studio 2D a
 
 ## Strict 10-Stage Execution Order
 1. `yt-memory-and-research` — Read `.agent/memory/*`, verify 8–15 fact spine (2+ sources), avoid last 10 episodes.
-2. `yt-script-and-voice-direction` — Write 30–60s hook/setup/twist/payoff/loop script + delivery tags (`whisper_secret`, `fast_chaos`, `dramatic_drop`, `deadpan_comic`, `high_energy_hook`).
+2. `screenwriter` (extends/replaces `yt-script-and-voice-direction`) — Research fact spine (`research.json`), write hook/but-therefore/payoff/loop script (`script.json`), validate with `script_tools.py check`, and emit `timing.json`, `lines.json`, and draft `shotlist.json`.
 3. `yt-art-direction-dna` — Select genre theme palette, `STYLE_LOCK.md` raster vault props, and `d3-geo` map / layered backdrop plates.
-4. `yt-character-casting` — Assign Main Character role (cameo/costumed/narrator) + unique supporting cast rigs and voice tags.
-5. `yt-voice-and-lipsync` — Run Teacher–Student local CPU TTS (`Pocket TTS` / `Chatterbox Nano` / `kokoro-onnx` failsafe), ground-truth forced alignment, and Rhubarb 9-viseme lip sync.
-6. `yt-scenes-camera-motion` — Build 20–28 shot storyboard (`1.2–2.5s` avg cut, 0 consecutive same framing, `>=25%` offscreen, `<=35%` sidekick) using reusable Scene Archetypes.
+4. `yt-character-casting` + `flipbook-animator` — Assign Main Character role + unique supporting cast rigs (`pipeline/flipbook_rig/`), 24 fps motion craft, acting expressions, and 14-point critique rules.
+5. `yt-voice-and-lipsync` — Run Teacher–Student local CPU TTS (`Pocket TTS` / `Chatterbox Nano` / `kokoro-onnx` failsafe), ground-truth forced alignment, and Rhubarb 9-viseme lip sync. Re-run `script_tools.py timing --measured` after voice lock.
+6. `film-director` + `cinematic-camera` (replaces `yt-scenes-camera-motion` for character/story videos) — Block scenes, enforce 180° rule and cut rhythm, compute framing/lens/moves with `camera_math.py`, validate with `shotlist_tools.py check`, and export via `shotlist_tools.py to-flipbook` or `to-director-plan`. Run the director's critique pass on stills before full render.
 7. `yt-typography-and-captions` — Lock ground-truth 1–3 word captions at `y=70–75%`, consistent single highlight color, zero permanent top banners, unified `Lilita One` + `Poppins`.
 8. `yt-foley-and-score` — Build foley spotlist, key-locked stereo SFX, 1.0s twist music drop, `-6 dB` ducking, and `-14 LUFS / -2 dBFS` master.
 9. `yt-thumbnail-ab` — Generate 3 single-variable A/B thumbnail variants (max 3–4 words, max 3 colors, 120px squint test) + `post.txt`.

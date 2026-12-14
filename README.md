@@ -44,6 +44,7 @@ Mount Google Drive in your Colab session (`colab drivemount -s <session>`) — `
 | `episodes/karansebes_1788/` | Full Karánsebes (1788) episode (`director_plan.json`, `audio_timeline.json`, `shots.json`, `master_mix_v2.wav`, `run_kar_fast_allinone.py`, QA sheets) + `proof_10s/` 5-shot living-world proof package |
 | `refs/` | Reference videos (`proof_10s_1080p.mp4`, `ref_cartoon.mp4`) and visual QA contact sheets (`qa_proof_10s.jpg`, `qa_sheet_v2.jpg`) |
 | `scripts/` | One-command Colab launchers (`run_proof_colab.ps1`, `run_proof_colab.sh`) |
+| `.agent/skills/` | Integrated studio agent skills including `screenwriter`, `film-director`, `cinematic-camera`, and `flipbook-animator` (plus rules in `.agent/rules/skills-notes.md`) |
 
 ---
 

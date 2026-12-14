@@ -1,0 +1,86 @@
+{
+  "_about": "EXAMPLE shot list in the universal format (film-director skill). Every value is an example for a made-up scene (a rider brings bad news to a camp at night). Replace all of it; keep the keys. Times are seconds on the edit timeline (t) or frames (f). camera blocks use the vocabulary in cinematic-camera/templates/camera_vocab.json.",
+  "meta": {
+    "slug": "example_bad_news",
+    "aspect": "9:16", "w": 1080, "h": 1920, "fps": 24,
+    "rhythm": "reel_fast",
+    "script": "episodes/example_bad_news/script.json",
+    "timing": "episodes/example_bad_news/timing.json",
+    "backend": "flipbook",
+    "profile": "episodes/example_bad_news/camera_profile.json"
+  },
+  "cast": {
+    "rider":   {"kind": "biped", "role": "messenger", "want": "deliver the news and get away", "look": "library look id or description"},
+    "general": {"kind": "biped", "role": "lead", "want": "keep the army calm"},
+    "horse":   {"kind": "animal", "species": "horse", "role": "mount of rider"},
+    "soldiers": {"kind": "crowd", "count": 30, "role": "background reaction", "layers": ["mid", "back"]}
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "location": "army camp, open ground with tents and fires",
+      "era": "any (set by the script)",
+      "time_of_day": "night",
+      "weather": "light wind, sparks from fires",
+      "beats": ["b01", "b02"],
+      "axis": {"a": "general", "b": "rider", "note": "general screen left, rider screen right, camera on side A"},
+      "travel": {"rider": "R2L"},
+      "blocking": "general by the main fire at x=-1, soldiers in an arc behind him, rider gallops in from screen right and stops at x=+1.2"
+    }
+  ],
+  "shots": [
+    {
+      "id": "sh01", "scene": "s01", "beat": "b01", "lines": ["l01"],
+      "t": [0.0, 2.0],
+      "subjects": ["general", "soldiers"],
+      "screen": {"general": "left", "rider": "offscreen_right"},
+      "action": "camp at rest; general warms his hands; a soldier laughs",
+      "acting": {"general": {"emotion": "calm", "look_at": "fire"}, "soldiers": {"emotion": "relaxed", "crowd_action": "idle_chat"}},
+      "camera": {"size": "WS", "angle": "high", "lens_mm": 28, "move": {"type": "crane_down", "amount": 0.25}},
+      "cut_in": "cut", "cut_reason": "establishing",
+      "sound": "fire crackle, distant laughter"
+    },
+    {
+      "id": "sh02", "scene": "s01", "beat": "b01", "lines": ["l02"],
+      "t": [2.0, 4.6],
+      "subjects": ["rider", "horse"],
+      "screen": {"rider": "right"}, "travel": {"rider": "R2L"},
+      "action": "rider gallops in out of the dark, cloak flying",
+      "acting": {"rider": {"emotion": "panic", "look_at": "general"}, "horse": {"emotion": "straining", "body": "ears pinned back, nostrils wide"}},
+      "camera": {"size": "MFS", "angle": "low", "lens_mm": 32, "move": {"type": "follow"}, "frame": {"look": "left"}},
+      "cut_in": "cut", "cut_reason": "on_action",
+      "sound": "hooves, J-cut: hooves start 0.4 s before this cut"
+    },
+    {
+      "id": "sh03", "scene": "s01", "beat": "b02", "lines": ["l03"],
+      "t": [4.6, 7.2],
+      "subjects": ["general"],
+      "screen": {"general": "left"},
+      "action": "general turns his head toward the sound",
+      "acting": {"general": {"emotion": "alarmed", "look_at": "rider", "beat": "eyes lead, head follows 3 frames later"}},
+      "camera": {"size": "CU", "angle": "eye", "lens_mm": 65, "move": {"type": "push_in", "amount": 0.1}, "frame": {"look": "right"}},
+      "cut_in": "cut", "cut_reason": "reaction"
+    },
+    {
+      "id": "sh04", "scene": "s01", "beat": "b02", "lines": ["l04"],
+      "t": [7.2, 9.6],
+      "subjects": ["general", "rider"],
+      "screen": {"general": "left", "rider": "right"},
+      "action": "rider pulls up hard; horse rears; soldiers behind freeze",
+      "acting": {"rider": {"emotion": "gasping"}, "general": {"emotion": "cold_stare", "look_at": "rider"}, "soldiers": {"emotion": "worried", "crowd_action": "turn_and_look", "stagger_s": [0.0, 0.5]}},
+      "camera": {"size": "2S", "angle": "eye", "lens_mm": 35, "move": {"type": "static"}, "frame": {"span_u": 2.2}},
+      "cut_in": "cut", "cut_reason": "on_action"
+    },
+    {
+      "id": "sh05", "scene": "s01", "beat": "b02", "lines": [],
+      "t": [9.6, 11.0],
+      "subjects": ["soldiers"],
+      "screen": {},
+      "action": "silence; a cup slips from a soldier's hand",
+      "acting": {"soldiers": {"emotion": "shocked", "crowd_action": "freeze"}},
+      "camera": {"size": "INSERT", "angle": "eye", "lens_mm": 85, "move": {"type": "static"}, "frame": {"prop_u": 0.3}},
+      "cut_in": "smash_cut", "cut_reason": "reveal",
+      "sound": "music cuts to silence 0.3 s, then the cup hits the ground"
+    }
+  ]
+}
