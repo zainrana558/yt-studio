@@ -77,3 +77,15 @@ ffmpeg -y -i /tmp/fb24_part1.mp4 -i /tmp/fb24_part2.mp4 -i /tmp/flipbook_15s_cc0
 9. **NEVER use `OPTIX` denoiser on Colab:** Colab's driver lacks OptiX AI Denoiser (`Failed to create OptiX denoiser`). Always use `OPENIMAGEDENOISE` (`denoising_use_gpu = False`) with `8` samples at `960×540` → Lanczos `1920×1080` (~3× faster & cleaner).
 10. **Mandatory Visual QA Gate:** Never deliver a full video without first rendering and visually inspecting a 6-scene contact sheet (`PREVIEW_MODE=1` / `qa_sheet_v2.jpg`) to verify lighting, sky/landmark backdrop, stylized materials, and physical acting.
 11. **Single-hit SFX only:** Never feed multi-second unedited gunshot compilations directly into `sfx_map.json`; always slice crisp `0.4–0.5s` single hits with clean tail fades, and avoid cartoonish BGM tracks (*Sneaky Snitch*) on serious history/war stories.
+
+
+---
+
+## v3 Battle-Tested Production Safeguards (24fps Living-World Upgrade)
+
+12. **ALWAYS Enable `scene.render.use_persistent_data = True` + True GPU Prototype Instancing:** Without `use_persistent_data = True`, Cycles rebuilds all OptiX BVHs from scratch on every single frame (`6.37s/frame` overhead). Enabling it + sharing mesh data across prototypes cuts render time **14×** (`7.88s` → `0.57s/frame` on L4).
+13. **Characters at True `24 fps` ("on ones") Inside `24 fps` Camera:** Running `flipbook_engine.py --fps 24` eliminates `12-vs-24` panning judder at **zero extra Blender render cost**, paired with multi-phase keyframed acting (`anticipation → action → reaction` using `ease_io` / `ease_out_back`).
+14. **Zero Boiling Noise Without Slow CPU OIDN:** Use `24` Cycles samples + `scene.cycles.use_animated_seed = False` (`seed = 0`) + `ffmpeg -vf "hqdn3d=1.6:1.6:3.5:3.5,scale=1920:1080:flags=lanczos"`. Avoids Colab OptiX denoiser crashes and avoids `+5s/frame` CPU OIDN stalls.
+15. **Zero Large Uploads to Colab (`>5 MB`):** Never upload big `.zip` or `.wav` files over `colab upload` (Windows proxy can drop with `ConnectionAbortedError 10053`). Upload only `<50 KB` JSON/Python scripts and generate flipbooks + download BGM directly inside Colab.
+16. **Realistic Living PBR World (Never Flatten Poly Haven Shaders):** Keep native PBR materials (no matte-toy override, no primitive cube buildings), and animate the world: wind-swaying trees/grass (`NOISE` f-curves), flickering lantern & distant campfire lights, rising glowing embers, and synced physical prop reactions + muzzle-flash light spikes.
+17. **Google Drive Asset Cache:** When Drive is mounted (`colab drivemount`), `forge_from_shots_colab.py` automatically caches Poly Haven 3D models & HDRIs in `/content/drive/MyDrive/yt_studio_cache/ph_studio_assets`.

@@ -1,0 +1,464 @@
+{
+  "aspect": "16:9",
+  "res": [
+    1920,
+    1080
+  ],
+  "fps": 24,
+  "total_frames": 240,
+  "motion_blur_shutter": 0.45,
+  "cast": [
+    {
+      "id": "austrian_hussar",
+      "archetype": "humanoid",
+      "uniform_hex": "#2B3F6B",
+      "uniform_shadow_hex": "#1B2846",
+      "hat_hex": "#22242E",
+      "hat_shadow_hex": "#12131A",
+      "hair_hex": "#5A3A22",
+      "mustache": true,
+      "glasses": false,
+      "hat": true,
+      "height_m": 1.82,
+      "start_x": -1.4,
+      "start_y": 0.25
+    },
+    {
+      "id": "austrian_infantry",
+      "archetype": "humanoid",
+      "uniform_hex": "#D8D4C8",
+      "uniform_shadow_hex": "#A8A498",
+      "hat_hex": "#2B2D38",
+      "hat_shadow_hex": "#181922",
+      "hair_hex": "#8A6238",
+      "mustache": false,
+      "glasses": true,
+      "hat": true,
+      "height_m": 1.74,
+      "start_x": 0.9,
+      "start_y": 0.35
+    }
+  ],
+  "shots": [
+    {
+      "shot_index": 1,
+      "beat_id": "b1_spot",
+      "camera_name": "Cam_01",
+      "scene_set": "night_camp_wide",
+      "lighting": "twilight_camp",
+      "frame_start": 1,
+      "frame_end": 48,
+      "pos_keys": [
+        [
+          1,
+          [
+            0.0,
+            -5.8,
+            1.85
+          ]
+        ],
+        [
+          48,
+          [
+            -0.3,
+            -4.5,
+            1.65
+          ]
+        ]
+      ],
+      "tgt_keys": [
+        [
+          1,
+          [
+            -0.2,
+            0.3,
+            1.15
+          ]
+        ],
+        [
+          48,
+          [
+            -0.6,
+            0.5,
+            1.1
+          ]
+        ]
+      ],
+      "lens_keys": [
+        [
+          1,
+          35.0
+        ],
+        [
+          48,
+          40.0
+        ]
+      ],
+      "fstop": 2.4,
+      "roll_deg": 0.0,
+      "noise_seed": 17,
+      "char_tracks": [
+        {
+          "char": "austrian_hussar",
+          "pos0": [
+            -1.8,
+            0.25
+          ],
+          "pos1": [
+            -0.55,
+            0.25
+          ],
+          "visible": true
+        },
+        {
+          "char": "austrian_infantry",
+          "pos0": [
+            1.6,
+            0.55
+          ],
+          "pos1": [
+            0.75,
+            0.45
+          ],
+          "visible": true
+        }
+      ]
+    },
+    {
+      "shot_index": 2,
+      "beat_id": "b2_drink",
+      "camera_name": "Cam_02",
+      "scene_set": "schnapps_barrels",
+      "lighting": "twilight_camp",
+      "frame_start": 49,
+      "frame_end": 96,
+      "pos_keys": [
+        [
+          49,
+          [
+            -0.8,
+            -2.9,
+            1.48
+          ]
+        ],
+        [
+          96,
+          [
+            -0.95,
+            -2.35,
+            1.42
+          ]
+        ]
+      ],
+      "tgt_keys": [
+        [
+          49,
+          [
+            -1.0,
+            0.45,
+            1.25
+          ]
+        ],
+        [
+          96,
+          [
+            -1.05,
+            0.5,
+            1.28
+          ]
+        ]
+      ],
+      "lens_keys": [
+        [
+          49,
+          55.0
+        ],
+        [
+          96,
+          62.0
+        ]
+      ],
+      "fstop": 1.8,
+      "roll_deg": 1.5,
+      "noise_seed": 34,
+      "char_tracks": [
+        {
+          "char": "austrian_hussar",
+          "pos0": [
+            -1.05,
+            0.45
+          ],
+          "pos1": [
+            -1.05,
+            0.45
+          ],
+          "visible": true
+        },
+        {
+          "char": "austrian_infantry",
+          "pos0": [
+            1.8,
+            0.9
+          ],
+          "pos1": [
+            0.9,
+            0.7
+          ],
+          "visible": true
+        }
+      ]
+    },
+    {
+      "shot_index": 3,
+      "beat_id": "b3_brawl",
+      "camera_name": "Cam_03",
+      "scene_set": "camp_brawl_shot",
+      "lighting": "twilight_camp",
+      "frame_start": 97,
+      "frame_end": 144,
+      "pos_keys": [
+        [
+          97,
+          [
+            0.2,
+            -3.6,
+            1.25
+          ]
+        ],
+        [
+          144,
+          [
+            -0.25,
+            -3.1,
+            1.35
+          ]
+        ]
+      ],
+      "tgt_keys": [
+        [
+          97,
+          [
+            -0.1,
+            0.35,
+            1.15
+          ]
+        ],
+        [
+          144,
+          [
+            0.1,
+            0.35,
+            1.18
+          ]
+        ]
+      ],
+      "lens_keys": [
+        [
+          97,
+          44.0
+        ],
+        [
+          144,
+          48.0
+        ]
+      ],
+      "fstop": 2.0,
+      "roll_deg": -3.0,
+      "noise_seed": 51,
+      "char_tracks": [
+        {
+          "char": "austrian_hussar",
+          "pos0": [
+            -0.75,
+            0.3
+          ],
+          "pos1": [
+            -0.35,
+            0.3
+          ],
+          "visible": true
+        },
+        {
+          "char": "austrian_infantry",
+          "pos0": [
+            0.35,
+            0.35
+          ],
+          "pos1": [
+            0.85,
+            0.35
+          ],
+          "visible": true
+        }
+      ]
+    },
+    {
+      "shot_index": 4,
+      "beat_id": "b4_fire",
+      "camera_name": "Cam_04",
+      "scene_set": "musket_shot",
+      "lighting": "firelight_chaos",
+      "frame_start": 145,
+      "frame_end": 192,
+      "pos_keys": [
+        [
+          145,
+          [
+            -0.45,
+            -2.85,
+            1.38
+          ]
+        ],
+        [
+          192,
+          [
+            -0.35,
+            -2.25,
+            1.44
+          ]
+        ]
+      ],
+      "tgt_keys": [
+        [
+          145,
+          [
+            -0.35,
+            0.25,
+            1.22
+          ]
+        ],
+        [
+          192,
+          [
+            -0.25,
+            0.25,
+            1.25
+          ]
+        ]
+      ],
+      "lens_keys": [
+        [
+          145,
+          52.0
+        ],
+        [
+          192,
+          65.0
+        ]
+      ],
+      "fstop": 1.6,
+      "roll_deg": 2.5,
+      "noise_seed": 68,
+      "char_tracks": [
+        {
+          "char": "austrian_hussar",
+          "pos0": [
+            -0.55,
+            0.25
+          ],
+          "pos1": [
+            -0.7,
+            0.25
+          ],
+          "visible": true
+        },
+        {
+          "char": "austrian_infantry",
+          "pos0": [
+            1.15,
+            0.35
+          ],
+          "pos1": [
+            1.35,
+            0.35
+          ],
+          "visible": true
+        }
+      ]
+    },
+    {
+      "shot_index": 5,
+      "beat_id": "b5_panic",
+      "camera_name": "Cam_05",
+      "scene_set": "battlefield_chaos",
+      "lighting": "firelight_chaos",
+      "frame_start": 193,
+      "frame_end": 240,
+      "pos_keys": [
+        [
+          193,
+          [
+            0.0,
+            -4.9,
+            1.75
+          ]
+        ],
+        [
+          240,
+          [
+            0.65,
+            -5.6,
+            2.05
+          ]
+        ]
+      ],
+      "tgt_keys": [
+        [
+          193,
+          [
+            0.0,
+            0.3,
+            1.15
+          ]
+        ],
+        [
+          240,
+          [
+            0.35,
+            0.4,
+            1.15
+          ]
+        ]
+      ],
+      "lens_keys": [
+        [
+          193,
+          32.0
+        ],
+        [
+          240,
+          28.0
+        ]
+      ],
+      "fstop": 2.8,
+      "roll_deg": -4.0,
+      "noise_seed": 85,
+      "char_tracks": [
+        {
+          "char": "austrian_hussar",
+          "pos0": [
+            -0.5,
+            0.25
+          ],
+          "pos1": [
+            -2.9,
+            0.15
+          ],
+          "visible": true
+        },
+        {
+          "char": "austrian_infantry",
+          "pos0": [
+            0.6,
+            0.35
+          ],
+          "pos1": [
+            3.2,
+            0.2
+          ],
+          "visible": true
+        }
+      ]
+    }
+  ]
+}

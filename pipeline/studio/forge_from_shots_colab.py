@@ -351,25 +351,11 @@ def main():
                 m.strength = 120.0
                 m.phase = idx * 9.1
 
-    # Distant background patrolling soldier silhouettes (makes camp feel like a real army!)
-    sil_mat = bpy.data.materials.new("PatrolSilhouette")
-    sil_mat.use_nodes = True
-    sil_mat.node_tree.nodes["Principled BSDF"].inputs["Base Color"].default_value = (0.04, 0.05, 0.06, 1.0)
-    sil_mat.node_tree.nodes["Principled BSDF"].inputs["Roughness"].default_value = 0.9
-    for idx, (x0, x1, py) in enumerate([(-4.5, 4.2, 4.6), (4.8, -3.6, 5.4), (-2.5, 5.2, 6.2)]):
-        bpy.ops.mesh.primitive_cylinder_add(vertices=10, radius=0.16, depth=1.55, location=(x0, py, 0.78))
-        so = bpy.context.active_object
-        so.name = f"BgPatrol_{idx}"
-        so.data.materials.append(sil_mat)
-        so.keyframe_insert("location", frame=1)
-        so.location = (x1, py, 0.78)
-        so.keyframe_insert("location", frame=NF)
-
-    # Dynamic 3D Muzzle Flash Light (fires on firelight_chaos shots to light up the whole camp!)
+    # Dynamic 3D Muzzle Flash Light (fires on firelight_chaos shots to light up the whole camp cleanly!)
     mf_d = bpy.data.lights.new("MuzzleFlashLight", type="POINT")
     mf_d.color = (1.0, 0.62, 0.18)
     mf_d.energy = 0.0
-    mf_d.shadow_soft_size = 0.35
+    mf_d.shadow_soft_size = 0.45
     mf_o = bpy.data.objects.new("MuzzleFlashLight", mf_d)
     mf_o.location = (0.0, 0.2, 1.35)
     scene.collection.objects.link(mf_o)
@@ -526,7 +512,7 @@ def main():
             hb.keyframe_insert("rotation_euler", frame=f1)
         if s.get("scene_set") in ("musket_shot", "battlefield_chaos"):
             f_bang = f0 + int((f1 - f0) * 0.48)
-            for kf_m, en in [(max(f0, f_bang - 2), 0.0), (f_bang, 2400.0), (f_bang + 2, 1400.0), (min(f1, f_bang + 5), 0.0)]:
+            for kf_m, en in [(max(f0, f_bang - 2), 0.0), (f_bang, 850.0), (f_bang + 2, 450.0), (min(f1, f_bang + 5), 0.0)]:
                 mf_d.energy = en
                 mf_d.keyframe_insert("energy", frame=kf_m)
 
