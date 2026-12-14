@@ -1,0 +1,29 @@
+{
+  "name": "Dappled blue-roan courser",
+  "skeleton": "quadruped",
+  "species": "horse",
+  "coat_name": "roan",
+  "coat": {
+    "coat": "#6D7B86",
+    "coat_sh": "#434E57",
+    "mane": "#242A30",
+    "hoof": "#2B2928",
+    "sock": [
+      "fl",
+      "hr"
+    ],
+    "blaze": true,
+    "dapple": true,
+    "feather": false,
+    "build": 0.96,
+    "leg_w": 0.96,
+    "neck_w": 0.96,
+    "dish": 0.1,
+    "tail_lift": 0.25,
+    "eye_lid": 0.18
+  },
+  "tack": {
+    "blanket": "#1E5B68",
+    "trim": "#C8D1D6"
+  }
+}

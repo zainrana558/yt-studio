@@ -1,0 +1,13 @@
+{
+  "name": "Iron Captain's heavy round shield",
+  "kind": "shield",
+  "attach": "hand",
+  "shape": "round",
+  "radius": 0.17,
+  "face": [
+    "#32353A",
+    "#7A1E22"
+  ],
+  "steel": "#A8AEB2",
+  "steel_sh": "#585E63"
+}

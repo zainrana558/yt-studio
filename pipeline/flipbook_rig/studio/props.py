@@ -270,7 +270,78 @@ def draw_shield(pr, st, ch, ctx, wrist, elbow, sc, t, lw):
     ctx.restore()
 
 
-KINDS = {"spear": draw_spear, "shield": draw_shield}
+def draw_sabre(pr, st, ch, ctx, wrist, elbow, sc, t, lw):
+    """Curved cavalry sabre with brass D-guard, tapered blade, fuller, and pommel tassel."""
+    a = st["ang"]
+    butt, head = spear_points(pr, st, wrist, sc)
+    ca, sa = math.cos(a), math.sin(a)
+    nx, ny = -sa, ca
+    curve_dir = pr.get("curve", 1.0) * ch.facing_dir
+    L = math.dist(butt, head)
+    guard = (wrist[0] + ca * 0.045 * sc, wrist[1] + sa * 0.045 * sc)
+    pommel = (wrist[0] - ca * 0.075 * sc, wrist[1] - sa * 0.075 * sc)
+
+    # Leather grip
+    gw = 0.015 * sc
+    ctx.new_path()
+    ctx.move_to(pommel[0] + nx * gw, pommel[1] + ny * gw)
+    ctx.line_to(guard[0] + nx * gw, guard[1] + ny * gw)
+    ctx.line_to(guard[0] - nx * gw, guard[1] - ny * gw)
+    ctx.line_to(pommel[0] - nx * gw, pommel[1] - ny * gw)
+    ctx.close_path()
+    fillink(ctx, hexrgb(pr.get("grip_col", "#4A2E1B")), lw * 0.7)
+
+    # Brass pommel + D-guard bow
+    brass = hexrgb(pr.get("brass", "#D6A83A"))
+    ctx.new_path()
+    ctx.arc(pommel[0], pommel[1], 0.018 * sc, 0, 2 * math.pi)
+    fillink(ctx, brass, lw * 0.65)
+    ctx.new_path()
+    ctx.move_to(guard[0] + nx * 0.055 * sc * curve_dir, guard[1] + ny * 0.055 * sc * curve_dir)
+    ctx.line_to(guard[0] - nx * 0.045 * sc * curve_dir, guard[1] - ny * 0.045 * sc * curve_dir)
+    ctx.set_source_rgb(*INK)
+    ctx.set_line_width(lw * 1.45)
+    ctx.stroke_preserve()
+    ctx.set_source_rgb(*brass)
+    ctx.set_line_width(lw * 0.85)
+    ctx.stroke()
+
+    # Curved steel blade
+    steel, steel_sh = col(pr, "steel"), col(pr, "steel_sh")
+    bw = pr.get("blade_w", 0.032) * sc
+    bend = pr.get("bend", 0.09) * L * curve_dir
+    mid_x = lerp(guard[0], head[0], 0.55) + nx * bend
+    mid_y = lerp(guard[1], head[1], 0.55) + ny * bend
+    ctx.new_path()
+    ctx.move_to(guard[0] + nx * bw * 0.55, guard[1] + ny * bw * 0.55)
+    ctx.curve_to(mid_x + nx * bw * 0.65, mid_y + ny * bw * 0.65,
+                 lerp(mid_x, head[0], 0.7) + nx * bw * 0.45, lerp(mid_y, head[1], 0.7) + ny * bw * 0.45,
+                 head[0], head[1])
+    ctx.curve_to(lerp(mid_x, head[0], 0.65) - nx * bw * 0.35, lerp(mid_y, head[1], 0.65) - ny * bw * 0.35,
+                 mid_x - nx * bw * 0.45, mid_y - ny * bw * 0.45,
+                 guard[0] - nx * bw * 0.45, guard[1] - ny * bw * 0.45)
+    ctx.close_path()
+    g = cairo.LinearGradient(mid_x + nx * bw, mid_y + ny * bw, mid_x - nx * bw, mid_y - ny * bw)
+    g.add_color_stop_rgb(0, *_light(steel, 0.55))
+    g.add_color_stop_rgb(0.55, *steel)
+    g.add_color_stop_rgb(1, *steel_sh)
+    ctx.set_source(g)
+    ctx.fill_preserve()
+    ctx.set_source_rgb(*INK)
+    ctx.set_line_width(lw * 0.8)
+    ctx.stroke()
+
+    # Fuller groove
+    ctx.new_path()
+    ctx.move_to(guard[0] + ca * 0.04 * sc, guard[1] + sa * 0.04 * sc)
+    ctx.curve_to(mid_x, mid_y, lerp(mid_x, head[0], 0.55), lerp(mid_y, head[1], 0.55),
+                 lerp(guard[0], head[0], 0.78) + nx * bend * 0.55, lerp(guard[1], head[1], 0.78) + ny * bend * 0.55)
+    ctx.set_source_rgba(*INK, 0.45)
+    ctx.set_line_width(lw * 0.35)
+    ctx.stroke()
+
+
+KINDS = {"spear": draw_spear, "shield": draw_shield, "sabre": draw_sabre}
 
 
 class Prop:

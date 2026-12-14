@@ -708,9 +708,156 @@ def spiked_wrap(ch, ctx, hd, opt):
     return ox - 0.3 * r, by - 0.6 * r
 
 
+@part("hair_back", "flowing_cape")
+def flowing_cape(ch, ctx, hd, opt):
+    """Dynamic velocity-trailed rider's scarf/cloak billowing behind the neck."""
+    r, back, drag, t = hd.r, hd.back, ch.drag(), hd.t
+    col_key = opt.get("color", "plume")
+    base = ch.col(col_key)
+    sh = R.shade(base, 0.72)
+    ln = (1.9 + 1.15 * drag) * r * opt.get("length", 1.0)
+    pt, pb = [], []
+    for i in range(9):
+        u = i / 8
+        wv = math.sin(t * 11.0 - u * 4.5) * (0.08 + 0.16 * u) * r
+        cx_ = back * (0.55 + u * ln / r * (0.65 + 0.35 * drag)) * r
+        cy_ = (0.35 + u * ln / r * (0.62 - 0.42 * drag)) * r + wv
+        w = (0.14 + 0.24 * math.sin(math.pi * min(1.0, u * 0.92))) * r
+        pt.append((cx_, cy_ - w))
+        pb.append((cx_, cy_ + w))
+    _streamer(ctx, pt, pb, base, hd.lw)
+    # inner fold shadow stripe
+    ctx.new_path()
+    ctx.move_to(pt[1][0], lerp(pt[1][1], pb[1][1], 0.55))
+    for k in range(2, len(pt) - 1):
+        ctx.line_to(pt[k][0], lerp(pt[k][1], pb[k][1], 0.58))
+    ctx.set_source_rgba(*sh, 0.75)
+    ctx.set_line_width(hd.lw_in * 1.1)
+    ctx.stroke()
+
+
+@part("helmet", "kettle_hat")
+def kettle_hat(ch, ctx, hd, opt):
+    """Wide-brimmed steel kettle hat for scouts and couriers."""
+    r, sph, syaw = hd.r, hd.sph, hd.syaw
+    steel, steel_sh = ch.col("steel"), ch.col("steel_sh")
+    hwk = ch.look.get("head_w", 1.0)
+    brim = opt.get("brim", 1.48)
+    ox = hd.brim_cx * 0.55
+    by = -0.30 * r
+    w0, hh = 0.98 * r * hwk, 0.88 * r
+    bw = w0 * brim
+
+    # Under-brim shadow
+    ctx.new_path()
+    ctx.move_to(ox - bw, by + 0.16 * r)
+    ctx.curve_to(ox - bw * 0.5, by + 0.28 * r, ox + bw * 0.5, by + 0.28 * r, ox + bw, by + 0.16 * r)
+    ctx.line_to(ox + w0, by - 0.04 * r)
+    ctx.line_to(ox - w0, by - 0.04 * r)
+    ctx.close_path()
+    fillink(ctx, steel_sh, hd.lw_in)
+
+    # Crown dome
+    def dome():
+        ctx.new_path()
+        ctx.move_to(ox - w0, by)
+        ctx.curve_to(ox - w0 * 1.02, by - hh * 0.72, ox - w0 * 0.52, by - hh, ox, by - hh)
+        ctx.curve_to(ox + w0 * 0.52, by - hh, ox + w0 * 1.02, by - hh * 0.72, ox + w0, by)
+        ctx.close_path()
+
+    ch._soft(ctx, dome, steel, steel_sh, hd.lw, (ox - w0, by - hh, ox + w0, by))
+
+    # Top brim flange
+    def brim_path():
+        ctx.new_path()
+        ctx.move_to(ox - bw, by + 0.14 * r)
+        ctx.curve_to(ox - bw * 0.65, by - 0.08 * r, ox - w0 * 0.85, by - 0.12 * r, ox, by - 0.10 * r)
+        ctx.curve_to(ox + w0 * 0.85, by - 0.12 * r, ox + bw * 0.65, by - 0.08 * r, ox + bw, by + 0.14 * r)
+        ctx.curve_to(ox + bw * 0.52, by + 0.02 * r, ox - bw * 0.52, by + 0.02 * r, ox - bw, by + 0.14 * r)
+        ctx.close_path()
+
+    ch._soft(ctx, brim_path, light(steel, 0.12), steel_sh, hd.lw, (ox - bw, by - 0.12 * r, ox + bw, by + 0.16 * r))
+
+    # Brass hatband & rivets
+    ctx.new_path()
+    ctx.move_to(ox - w0 * 1.01, by - 0.14 * r)
+    ctx.curve_to(ox - w0 * 0.5, by - 0.07 * r, ox + w0 * 0.5, by - 0.07 * r, ox + w0 * 1.01, by - 0.14 * r)
+    ctx.set_source_rgb(*ch.col("brass"))
+    ctx.set_line_width(hd.lw_in * 1.4)
+    ctx.stroke()
+    return ox - 0.3 * r, by - 0.5 * r
+
+
+@part("helmet", "winged_helm")
+def winged_helm(ch, ctx, hd, opt):
+    """Imposing commander's iron helm with swept brass-trimmed wing crests and nasal."""
+    r, sph, syaw = hd.r, hd.sph, hd.syaw
+    steel, steel_sh = ch.col("steel"), ch.col("steel_sh")
+    brass = ch.col("brass")
+    plume = ch.col("plume")
+    hwk = ch.look.get("head_w", 1.0)
+    ox = hd.brim_cx * 0.5
+    by = -0.32 * r
+    w0, hh = 1.04 * r * hwk, 1.02 * r
+
+    # Swept wing crests on the sides of the helm
+    for side_s in (-1, 1):
+        wx0 = ox + side_s * w0 * 0.72
+        wy0 = by - hh * 0.42
+        tip_x = ox + side_s * (w0 * 1.48) + hd.back * 0.32 * r
+        tip_y = by - hh * 1.38
+        ctx.new_path()
+        ctx.move_to(wx0, wy0 + 0.12 * r)
+        ctx.curve_to(wx0 + side_s * 0.45 * r, wy0 - 0.15 * r, tip_x + side_s * 0.1 * r, tip_y + 0.35 * r, tip_x, tip_y)
+        ctx.curve_to(tip_x - side_s * 0.25 * r, tip_y + 0.32 * r, wx0 + side_s * 0.12 * r, wy0 - 0.35 * r,
+                     wx0 - side_s * 0.05 * r, wy0 - 0.16 * r)
+        ctx.close_path()
+        fillink(ctx, plume, hd.lw_in)
+        # brass leading edge on wing
+        ctx.new_path()
+        ctx.move_to(wx0, wy0 + 0.08 * r)
+        ctx.curve_to(wx0 + side_s * 0.4 * r, wy0 - 0.18 * r, tip_x + side_s * 0.06 * r, tip_y + 0.35 * r, tip_x, tip_y)
+        ctx.set_source_rgb(*brass)
+        ctx.set_line_width(hd.lw_in * 1.1)
+        ctx.stroke()
+
+    # Main dome
+    def dome():
+        ctx.new_path()
+        ctx.move_to(ox - w0, by)
+        ctx.curve_to(ox - w0 * 1.05, by - hh * 0.75, ox - w0 * 0.48, by - hh, ox, by - hh * 1.06)
+        ctx.curve_to(ox + w0 * 0.48, by - hh, ox + w0 * 1.05, by - hh * 0.75, ox + w0, by)
+        ctx.close_path()
+
+    ch._soft(ctx, dome, steel, steel_sh, hd.lw, (ox - w0, by - hh, ox + w0, by))
+
+    # Heavy brass brow band
+    ctx.new_path()
+    ctx.move_to(ox - w0 * 1.04, by - 0.1 * r)
+    ctx.curve_to(ox - w0 * 0.5, by + 0.02 * r, ox + w0 * 0.5, by + 0.02 * r, ox + w0 * 1.04, by - 0.1 * r)
+    ctx.line_to(ox + w0 * 1.04, by + 0.08 * r)
+    ctx.curve_to(ox + w0 * 0.5, by + 0.2 * r, ox - w0 * 0.5, by + 0.2 * r, ox - w0 * 1.04, by + 0.08 * r)
+    ctx.close_path()
+    fillink(ctx, brass, hd.lw_in)
+
+    # Nasal guard
+    nx_, _, nd = sph(0.0, 0.3)
+    if nd > 0.15:
+        ny0, ny1 = by + 0.08 * r, sph(0.0, -0.38)[1]
+        ctx.new_path()
+        ctx.move_to(nx_ - 0.065 * r, ny0)
+        ctx.line_to(nx_ + 0.065 * r, ny0)
+        ctx.line_to(nx_ + 0.045 * r, ny1)
+        ctx.line_to(nx_ - 0.045 * r, ny1)
+        ctx.close_path()
+        fillink(ctx, steel, hd.lw_in)
+    return ox - 0.32 * r, by - 0.55 * r
+
+
 def get(slot, name):
     fn = REGISTRY.get((slot, name))
     if fn is None:
         raise KeyError(f"no part '{name}' in slot '{slot}'. Known: "
                        + ", ".join(n for s, n in REGISTRY if s == slot))
     return fn
+
