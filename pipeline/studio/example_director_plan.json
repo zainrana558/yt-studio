@@ -1,0 +1,110 @@
+{
+  "episode_id": "example_story_template",
+  "aspect": "16:9",
+  "fps": 24,
+  "default_world_kit": "outback_sandbag_ambush",
+  "mmaudio_prompt": "foley sound effects, footsteps on dirt, cloth rustle, metallic mechanical click, rapid running footsteps",
+  "cast": [
+    {
+      "id": "officer",
+      "archetype": "humanoid",
+      "height_m": 1.78,
+      "start_x": -0.95,
+      "start_y": 0.30,
+      "uniform_hex": "#6B6B45",
+      "uniform_shadow_hex": "#53532F",
+      "hat_hex": "#8C7A4B",
+      "hat_shadow_hex": "#6E5F38",
+      "hair_hex": "#5A3A22",
+      "mustache": true,
+      "glasses": false,
+      "hat": true
+    },
+    {
+      "id": "gunner",
+      "archetype": "humanoid",
+      "height_m": 1.66,
+      "start_x": 0.45,
+      "start_y": 0.20,
+      "uniform_hex": "#6B6B45",
+      "uniform_shadow_hex": "#53532F",
+      "hat_hex": "#8C7A4B",
+      "hat_shadow_hex": "#6E5F38",
+      "hair_hex": "#E9C46A",
+      "mustache": false,
+      "glasses": true,
+      "hat": true
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01_hook",
+      "connector": "HOOK",
+      "star": "camera",
+      "visual_sketch": "Crane down onto two soldiers sneaking into an outback ambush.",
+      "world_kit": "outback_sandbag_ambush",
+      "lighting": "golden_day",
+      "vo": {
+        "text": "In 1932, a modern army declared war on birds... and lost.",
+        "delivery": "curious",
+        "pre_silence_s": 0.0,
+        "post_hold_s": 0.25
+      },
+      "music": { "state": "PLAY", "track": "sneaky_bed", "volume_db": -18.0 },
+      "sfx": [
+        { "anchor": "beat_start+0.2", "tag": "footsteps_dirt", "loudness_tier": "foley", "volume_db": -11.0 }
+      ],
+      "camera": { "rig_type": "establishing_crane", "move": "crane_down", "focus_xy": [-0.3, 0.25] },
+      "acting": [
+        { "char": "officer", "pose": "sneak", "emotion": "smug", "macro": "eye_dart_right", "asymmetry": 0.7, "lip_sync_source": "vo" },
+        { "char": "gunner",  "pose": "sneak", "emotion": "calm", "macro": "strategic_blink", "asymmetry": 0.6, "lip_sync_source": "none" }
+      ]
+    },
+    {
+      "id": "b02_jam",
+      "connector": "BUT",
+      "star": "acting",
+      "visual_sketch": "Music cuts to dead silence. Dry metallic click. Gunner darts eyes down, blinks, panics.",
+      "world_kit": "outback_sandbag_ambush",
+      "lighting": "golden_day",
+      "vo": {
+        "text": "Oh sure, [chuckle] the plan was foolproof... until the gun jammed.",
+        "delivery": "witty",
+        "pre_silence_s": 0.30,
+        "post_hold_s": 0.35
+      },
+      "music": { "state": "CUT_TO_SILENCE", "track": "NONE", "volume_db": -99.0 },
+      "sfx": [
+        { "anchor": "beat_start+0.08", "tag": "metal_click_dry", "loudness_tier": "hero", "volume_db": -4.0 }
+      ],
+      "camera": { "rig_type": "dutch_cu", "move": "subtle_push_in_3pct", "focus_xy": [0.45, 0.20] },
+      "acting": [
+        { "char": "officer", "pose": "idle", "emotion": "angry", "macro": "double_take", "asymmetry": 0.75, "lip_sync_source": "vo" },
+        { "char": "gunner",  "pose": "crouch", "emotion": "shock", "macro": "eye_dart_down_then_blink", "asymmetry": 0.7, "lip_sync_source": "none" }
+      ]
+    },
+    {
+      "id": "b03_payoff",
+      "connector": "THEREFORE",
+      "star": "camera",
+      "visual_sketch": "Tracking dolly follows both soldiers sprinting in chaotic retreat.",
+      "world_kit": "outback_sandbag_ambush",
+      "lighting": "golden_day",
+      "vo": {
+        "text": "Therefore, the army packed up and retreated.",
+        "delivery": "chuckling",
+        "pre_silence_s": 0.0,
+        "post_hold_s": 0.30
+      },
+      "music": { "state": "PLAY", "track": "chase_bed", "volume_db": -16.0 },
+      "sfx": [
+        { "anchor": "beat_start-0.25", "tag": "whip_whoosh", "loudness_tier": "hero", "volume_db": -5.0 }
+      ],
+      "camera": { "rig_type": "tracking_dolly", "move": "slow_dolly_right", "focus_xy": [0.0, 0.25] },
+      "acting": [
+        { "char": "officer", "pose": "sprint", "emotion": "angry", "macro": "", "asymmetry": 0.8, "lip_sync_source": "vo" },
+        { "char": "gunner",  "pose": "sprint", "emotion": "shock", "macro": "", "asymmetry": 0.7, "lip_sync_source": "none" }
+      ]
+    }
+  ]
+}
