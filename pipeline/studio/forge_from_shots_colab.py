@@ -101,11 +101,13 @@ def main():
     prefs.refresh_devices()
     for d in prefs.devices:
         d.use = d.type in ("OPTIX", "CUDA")
-    scene.cycles.samples = 12 if PREVIEW_MODE else 10
+    scene.cycles.samples = 16 if PREVIEW_MODE else 24
     scene.cycles.use_adaptive_sampling = True
-    scene.cycles.adaptive_threshold = 0.06
-    scene.cycles.use_denoising = False  # CPU OIDN adds +5s/frame; 10-sample L4 OPTIX is ~0.5-0.8s/frame
-    scene.render.use_persistent_data = True  # CRITICAL: keep OptiX BVH & textures in VRAM across all frames (9x faster!)
+    scene.cycles.adaptive_threshold = 0.03
+    scene.cycles.use_animated_seed = False  # Fixed seed prevents frame-to-frame noise boil!
+    scene.cycles.seed = 0
+    scene.cycles.use_denoising = False  # 24 samples + fixed seed + hqdn3d temporal denoise = clean & fast (~0.95s/frame)
+    scene.render.use_persistent_data = True  # CRITICAL: keep OptiX BVH & textures in VRAM across all frames (14x faster!)
     scene.cycles.max_bounces = 4
     scene.cycles.diffuse_bounces = 2
     scene.cycles.glossy_bounces = 1
@@ -186,24 +188,7 @@ def main():
             if col.name not in scene.collection.children:
                 scene.collection.children.link(col)
             PROTO[aid] = [o for o in added if o.type == "MESH"]
-            # Apply stylized matte-toy cartoon material pass ONCE per prototype (preserves true GPU instancing!)
-            for o in PROTO[aid]:
-                if o.data and o.data.materials:
-                    for idx_m, om in enumerate(o.data.materials):
-                        if om and om.use_nodes and not om.get("_toy_styled"):
-                            for nd in om.node_tree.nodes:
-                                if nd.type == "BSDF_PRINCIPLED":
-                                    nd.inputs["Roughness"].default_value = 0.86
-                                    if "Specular IOR Level" in nd.inputs:
-                                        nd.inputs["Specular IOR Level"].default_value = 0.18
-                                    if nd.inputs["Base Color"].is_linked:
-                                        src = nd.inputs["Base Color"].links[0].from_socket
-                                        hs = om.node_tree.nodes.new("ShaderNodeHueSaturation")
-                                        hs.inputs["Saturation"].default_value = 1.28
-                                        hs.inputs["Value"].default_value = 1.08
-                                        om.node_tree.links.new(src, hs.inputs["Color"])
-                                        om.node_tree.links.new(hs.outputs["Color"], nd.inputs["Base Color"])
-                            om["_toy_styled"] = True
+            # Preserve REAL Poly Haven PBR materials (no cartoonish flattening!) & true GPU instancing
             for o in added:
                 for c in list(o.users_collection):
                     c.objects.unlink(o)
@@ -231,8 +216,19 @@ def main():
                     dup.data.materials.append(mat_override)
         return parent
 
-    # ---------- LUSH 28-PROP MINIATURE TOY-DIORAMA CAMP ----------
+    # ---------- LUSH REALISTIC LIVING 3D PBR CAMP ----------
+    def add_wind_sway(obj, strength_deg=2.2, scale_t=18.0, phase=0.0):
+        obj.keyframe_insert("rotation_euler", frame=1)
+        if obj.animation_data and obj.animation_data.action:
+            for fc in obj.animation_data.action.fcurves:
+                if fc.array_index in (0, 1):
+                    m = fc.modifiers.new(type="NOISE")
+                    m.scale = scale_t
+                    m.strength = math.radians(strength_deg)
+                    m.phase = phase + fc.array_index * 7.3
+
     # Hero Schnapps Barrels Stash (prominent in midground left-center!)
+    hero_barrels = []
     for bx, by, bz, rot, sc in [
         (-1.45, 0.95, 0.0, (0, 0, 15), 1.15),
         (-1.95, 0.70, 0.0, (0, 0, -25), 1.10),
@@ -240,7 +236,9 @@ def main():
         ( 1.95, 1.15, 0.0, (0, 0, -18), 1.12),
         ( 2.45, 0.85, 0.0, (0, 0, 32), 1.05),
     ]:
-        place_asset("wooden_barrels_01", (bx, by, bz), rot, sc)
+        bo = place_asset("wooden_barrels_01", (bx, by, bz), rot, sc)
+        if bo:
+            hero_barrels.append(bo)
 
     # Sandbag military fortifications & crates
     for sx, sy, sz, rz in [
@@ -258,37 +256,126 @@ def main():
     place_asset("ammo_box", (-0.35, 1.45, 0.0), (0, 0, 28), 1.25)
     place_asset("ammo_box", ( 0.85, 1.55, 0.0), (0, 0, -34), 1.20)
 
-    # Glowing camp lanterns on barrels & crates!
+    # Flickering camp lanterns & warm campfire lights!
     lantern_locs = [(-1.45, 0.95, 1.05), (1.95, 1.15, 1.05), (0.0, 2.5, 0.95), (-3.1, 0.6, 0.95)]
     lantern_lights = []
     for idx, (lx, ly, lz) in enumerate(lantern_locs):
         place_asset("Lantern_01", (lx, ly, lz - 0.12), (0, 0, idx * 45), 1.35)
         ld = bpy.data.lights.new(f"LanternGlow_{idx}", type="POINT")
-        ld.color = (1.0, 0.68, 0.26)
-        ld.energy = 160.0
-        ld.shadow_soft_size = 0.25
+        ld.color = (1.0, 0.65, 0.24)
+        ld.energy = 190.0
+        ld.shadow_soft_size = 0.28
         lo = bpy.data.objects.new(f"LanternGlow_{idx}", ld)
         lo.location = (lx, ly, lz + 0.15)
         scene.collection.objects.link(lo)
+        # Live firelight flicker curve!
+        ld.keyframe_insert("energy", frame=1)
+        if ld.animation_data and ld.animation_data.action:
+            for fc in ld.animation_data.action.fcurves:
+                m = fc.modifiers.new(type="NOISE")
+                m.scale = 5.5
+                m.strength = 75.0
+                m.phase = idx * 13.7
         lantern_lights.append(ld)
 
-    # Background trees, rocks, wildflowers & foreground out-of-focus multiplane grass!
-    for tx, ty, rz, sc in [
-        (-5.0, 4.5, 12, 1.45), (-2.5, 5.8, -28, 1.60), (0.8, 6.2, 42, 1.55),
-        ( 3.5, 5.2, -18, 1.50), ( 5.5, 4.2, 25, 1.40),
+    # Wind-swaying trees, rocky Carpathian forest horizon & foreground grass (NO cheap cube buildings!)
+    for idx, (tx, ty, rz, sc) in enumerate([
+        (-5.2, 4.4, 12, 1.55), (-2.6, 5.8, -28, 1.75), (0.9, 6.4, 42, 1.68),
+        ( 3.6, 5.2, -18, 1.60), ( 5.6, 4.2, 25, 1.50),
+        (-7.2, 8.5, 30, 2.35), (-3.8, 9.6, -15, 2.55), (0.0, 10.2, 55, 2.60),
+        ( 4.2, 9.4, -40, 2.45), ( 7.4, 8.2, 18, 2.30),
+    ]):
+        aid_t = "island_tree_01" if (idx % 3 == 0 and "island_tree_01" in model_paths) else "tree_small_02"
+        to = place_asset(aid_t, (tx, ty, 0.0), (0, 0, rz), sc)
+        if to:
+            add_wind_sway(to, strength_deg=2.4, scale_t=16.0, phase=idx * 4.1)
+
+    for rx, ry, rz, sc in [
+        (-4.2, 3.0, 15, 1.35), (3.8, 3.2, -30, 1.40), (0.2, 4.4, 50, 1.25),
+        (-5.8, 7.2, 22, 2.40), (5.5, 7.6, -18, 2.50), (-1.4, 8.8, 65, 2.20),
     ]:
-        place_asset("tree_small_02", (tx, ty, 0.0), (0, 0, rz), sc)
-    for rx, ry, rz, sc in [(-4.0, 3.0, 15, 1.2), (3.8, 3.2, -30, 1.25), (0.2, 4.2, 50, 1.1)]:
         place_asset("namaqualand_rocks_01", (rx, ry, 0.0), (0, 0, rz), sc)
-    for gx, gy, rz, sc in [
+
+    for idx, (gx, gy, rz, sc) in enumerate([
         (-3.2, -1.9, 15, 1.55), (-1.5, -2.2, -22, 1.35), (1.6, -2.1, 28, 1.35), (3.3, -1.9, -18, 1.55),
         (-2.4, 2.8, 12, 1.40), (2.2, 2.9, -15, 1.40),
-    ]:
-        place_asset("grass_medium_01", (gx, gy, 0.0), (0, 0, rz), sc)
+    ]):
+        go = place_asset("grass_medium_01", (gx, gy, 0.0), (0, 0, rz), sc)
+        if go:
+            add_wind_sway(go, strength_deg=4.5, scale_t=9.0, phase=idx * 6.3)
+
     for fx, fy, sc in [(-1.8, -1.3, 1.4), (1.4, -1.4, 1.4), (0.4, 1.8, 1.3)]:
         place_asset("flower_gazania", (fx, fy, 0.0), (0, 0, 20), sc)
 
-    # ---------- REAL LANDMARK BACKDROP (Cyclorama Image OR Stylized 3D Landmark Horizon!) ----------
+    # ---------- LIVING WORLD: RISING GLOWING EMBERS + DISTANT CAMPFIRES + PATROL SILHOUETTES ----------
+    ember_mat = bpy.data.materials.new("GlowingEmber")
+    ember_mat.use_nodes = True
+    ent = ember_mat.node_tree; ent.nodes.clear()
+    eout = ent.nodes.new("ShaderNodeOutputMaterial")
+    eem = ent.nodes.new("ShaderNodeEmission")
+    eem.inputs["Color"].default_value = (1.0, 0.48, 0.08, 1.0)
+    eem.inputs["Strength"].default_value = 18.0
+    ent.links.new(eem.outputs["Emission"], eout.inputs["Surface"])
+
+    bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=1, radius=0.018, location=(0, 0, -10))
+    ember_proto = bpy.context.active_object
+    ember_proto.data.materials.append(ember_mat)
+    ember_proto.hide_render = True
+    for i in range(42):
+        em = ember_proto.copy()
+        em.data = ember_proto.data
+        em.hide_render = False
+        scene.collection.objects.link(em)
+        bx = -3.8 + (i * 0.67 % 7.6)
+        by = -1.2 + ((i * 1.13) % 5.6)
+        bz0 = 0.15 + ((i * 0.37) % 1.8)
+        em.location = (bx, by, bz0)
+        em.keyframe_insert("location", frame=1)
+        em.location = (bx + math.sin(i * 1.7) * 0.85, by + math.cos(i * 2.1) * 0.45, bz0 + 2.4)
+        em.keyframe_insert("location", frame=NF)
+
+    # Distant glowing army campfires tucked into the forest treeline
+    for idx, (fx, fy) in enumerate([(-3.2, 8.2), (1.8, 8.8), (4.6, 7.6)]):
+        cfd = bpy.data.lights.new(f"DistantCampfire_{idx}", type="POINT")
+        cfd.color = (1.0, 0.45, 0.12)
+        cfd.energy = 320.0
+        cfd.shadow_soft_size = 0.6
+        cfo = bpy.data.objects.new(f"DistantCampfire_{idx}", cfd)
+        cfo.location = (fx, fy, 0.85)
+        scene.collection.objects.link(cfo)
+        cfd.keyframe_insert("energy", frame=1)
+        if cfd.animation_data and cfd.animation_data.action:
+            for fc in cfd.animation_data.action.fcurves:
+                m = fc.modifiers.new(type="NOISE")
+                m.scale = 4.5
+                m.strength = 120.0
+                m.phase = idx * 9.1
+
+    # Distant background patrolling soldier silhouettes (makes camp feel like a real army!)
+    sil_mat = bpy.data.materials.new("PatrolSilhouette")
+    sil_mat.use_nodes = True
+    sil_mat.node_tree.nodes["Principled BSDF"].inputs["Base Color"].default_value = (0.04, 0.05, 0.06, 1.0)
+    sil_mat.node_tree.nodes["Principled BSDF"].inputs["Roughness"].default_value = 0.9
+    for idx, (x0, x1, py) in enumerate([(-4.5, 4.2, 4.6), (4.8, -3.6, 5.4), (-2.5, 5.2, 6.2)]):
+        bpy.ops.mesh.primitive_cylinder_add(vertices=10, radius=0.16, depth=1.55, location=(x0, py, 0.78))
+        so = bpy.context.active_object
+        so.name = f"BgPatrol_{idx}"
+        so.data.materials.append(sil_mat)
+        so.keyframe_insert("location", frame=1)
+        so.location = (x1, py, 0.78)
+        so.keyframe_insert("location", frame=NF)
+
+    # Dynamic 3D Muzzle Flash Light (fires on firelight_chaos shots to light up the whole camp!)
+    mf_d = bpy.data.lights.new("MuzzleFlashLight", type="POINT")
+    mf_d.color = (1.0, 0.62, 0.18)
+    mf_d.energy = 0.0
+    mf_d.shadow_soft_size = 0.35
+    mf_o = bpy.data.objects.new("MuzzleFlashLight", mf_d)
+    mf_o.location = (0.0, 0.2, 1.35)
+    scene.collection.objects.link(mf_o)
+    mf_d.keyframe_insert("energy", frame=1)
+
+    # Optional real landmark cyclorama backdrop if provided
     backdrop_p = os.environ.get("BACKDROP_IMG", "/content/backdrop.png")
     if os.path.exists(backdrop_p):
         bpy.ops.mesh.primitive_plane_add(size=1.0, location=(0.0, 12.5, 4.8), rotation=(math.pi / 2, 0, 0))
@@ -304,29 +391,6 @@ def main():
         bnt.links.new(btex.outputs["Color"], bem.inputs["Color"])
         bnt.links.new(bem.outputs["Emission"], bout.inputs["Surface"])
         bd.data.materials.append(bm)
-    else:
-        # Stylized 3D 1788 Karánsebes Landmark Horizon: Carpathian hills + Danube stone bridge + glowing hilltop fortress!
-        hill_m = bpy.data.materials.new("StylizedHill"); hill_m.use_nodes = True
-        hill_m.node_tree.nodes["Principled BSDF"].inputs["Base Color"].default_value = srgb_to_lin("#3B5238")
-        hill_m.node_tree.nodes["Principled BSDF"].inputs["Roughness"].default_value = 0.92
-        stone_m = bpy.data.materials.new("StylizedStone"); stone_m.use_nodes = True
-        stone_m.node_tree.nodes["Principled BSDF"].inputs["Base Color"].default_value = srgb_to_lin("#8A7E70")
-        stone_m.node_tree.nodes["Principled BSDF"].inputs["Roughness"].default_value = 0.88
-        win_m = bpy.data.materials.new("WarmWindow"); win_m.use_nodes = True
-        win_m.node_tree.nodes["Principled BSDF"].inputs["Emission Color"].default_value = srgb_to_lin("#FFB84D")
-        win_m.node_tree.nodes["Principled BSDF"].inputs["Emission Strength"].default_value = 5.0
-        # Rolling stylized hills
-        for hx, hy, hz, sx, sy, sz in [(-7.5, 14.5, -0.5, 8.5, 4.5, 3.2), (1.5, 16.5, -0.5, 9.5, 5.0, 4.0), (9.0, 14.0, -0.5, 7.5, 4.0, 2.8)]:
-            bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=3, radius=1.0, location=(hx, hy, hz))
-            h_o = bpy.context.active_object; h_o.scale = (sx, sy, sz); h_o.data.materials.append(hill_m); bpy.ops.object.shade_smooth()
-        # Distant 1788 Karánsebes hilltop stone fortress & towers with warm glowing windows!
-        for tx, ty, tz, rx, rz in [(-1.8, 12.2, 2.6, 0.55, 2.2), (0.0, 12.6, 3.0, 0.75, 2.8), (1.8, 12.2, 2.6, 0.55, 2.2)]:
-            bpy.ops.mesh.primitive_cylinder_add(vertices=12, radius=rx, depth=rz, location=(tx, ty, tz))
-            tw = bpy.context.active_object; tw.data.materials.append(stone_m)
-            bpy.ops.mesh.primitive_cube_add(size=0.28, location=(tx, ty - rx - 0.05, tz + 0.35))
-            wo = bpy.context.active_object; wo.data.materials.append(win_m)
-        bpy.ops.mesh.primitive_cube_add(size=1.0, location=(0.0, 12.4, 2.1))
-        wl = bpy.context.active_object; wl.scale = (3.8, 0.6, 1.3); wl.data.materials.append(stone_m)
     smoke_objs = []
 
     # ---------- DATA-DRIVEN 2D CHARACTER PLANES WITH REAL 3D LOCOMOTION & VISIBILITY ----------
@@ -448,12 +512,23 @@ def main():
             for ld in lantern_lights:
                 ld.energy = lan_e
                 ld.keyframe_insert("energy", frame=kf_f)
-            show_smoke = (s.get("scene_set") in ("battlefield_chaos", "morning_ottoman_arrival"))
-            for idx, (so, sx, sy) in enumerate(smoke_objs):
-                so.hide_render = (not show_smoke)
-                so.location = (sx, sy, 0.75 + (0.65 if kf_f == f1 else 0.0) + idx * 0.15)
-                so.keyframe_insert("hide_render", frame=kf_f)
-                so.keyframe_insert("location", frame=kf_f)
+        # Physical 3D prop reactions synced to acting beats!
+        if s.get("scene_set") == "camp_brawl_shot" and hero_barrels:
+            hb = hero_barrels[0]
+            mid_b = f0 + int((f1 - f0) * 0.42)
+            hb.rotation_euler = (0.0, 0.0, math.radians(15))
+            hb.keyframe_insert("rotation_euler", frame=max(f0, mid_b - 3))
+            hb.rotation_euler = (math.radians(-14), math.radians(10), math.radians(22))
+            hb.keyframe_insert("rotation_euler", frame=mid_b + 3)
+            hb.rotation_euler = (math.radians(4), math.radians(-3), math.radians(18))
+            hb.keyframe_insert("rotation_euler", frame=min(f1, mid_b + 10))
+            hb.rotation_euler = (0.0, 0.0, math.radians(17))
+            hb.keyframe_insert("rotation_euler", frame=f1)
+        if s.get("scene_set") in ("musket_shot", "battlefield_chaos"):
+            f_bang = f0 + int((f1 - f0) * 0.48)
+            for kf_m, en in [(max(f0, f_bang - 2), 0.0), (f_bang, 2400.0), (f_bang + 2, 1400.0), (min(f1, f_bang + 5), 0.0)]:
+                mf_d.energy = en
+                mf_d.keyframe_insert("energy", frame=kf_m)
 
     # ---------- SEPARATE PRO CAMERA RIGS SWITCHED VIA scene.timeline_markers ----------
     def set_bezier(obj):

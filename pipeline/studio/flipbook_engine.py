@@ -194,10 +194,30 @@ def draw_turban(c: Canvas, cx, cy, col, shad, sc=1.0, tilt=0.0):
     c.circle(jx, jy, 4 * sc, GOLD, 0)
 
 
-def draw_humanoid_frame(spec, f_local, f_total, acting, viseme, prev_y_offset):
+def clamp01(x):
+    return 0.0 if x < 0.0 else (1.0 if x > 1.0 else x)
+
+
+def ease_io(x):
+    x = clamp01(x)
+    return x * x * (3.0 - 2.0 * x)
+
+
+def ease_out_back(x):
+    x = clamp01(x)
+    c1, c3 = 1.70158, 2.70158
+    return 1.0 + c3 * ((x - 1.0) ** 3) + c1 * ((x - 1.0) ** 2)
+
+
+def seg(u, a, b):
+    return clamp01((u - a) / max(1e-6, b - a))
+
+
+def draw_humanoid_frame(spec, f_local, f_total, acting, viseme, prev_y_offset, u=0.5, fps=24):
     """
-    Anti-Twinning Asymmetric Humanoid & Ottoman Puppet Renderer with REAL physical props & acting:
-    Poses: march_musket, drink_schnapps, brawl_shove, fire_musket, panic_flail, sprint, stroll_saber, sneak, crouch, idle
+    24fps Multi-Phase Keyframed Acting Puppet Renderer (Anticipation -> Action -> Reaction):
+    Poses: spot_barrels, drink_schnapps, brawl_shove, brawl_react, fire_musket, panic_sprint,
+           march_musket, panic_flail, sprint, stroll_saber, sneak, crouch, idle
     """
     c = Canvas(S)
     pose = acting.get("pose", "idle")
@@ -205,6 +225,7 @@ def draw_humanoid_frame(spec, f_local, f_total, acting, viseme, prev_y_offset):
     macro = acting.get("macro", "")
     asym = float(acting.get("asymmetry", 0.65))
     is_ottoman = (spec.get("archetype") == "ottoman")
+    t_s = f_total / float(fps)
 
     unif = hx(spec.get("uniform_hex", "#6B6B45"))
     unif_sh = hx(spec.get("uniform_shadow_hex", "#53532F"))
@@ -215,34 +236,152 @@ def draw_humanoid_frame(spec, f_local, f_total, acting, viseme, prev_y_offset):
     has_glasses = bool(spec.get("glasses", False))
     has_hat = bool(spec.get("hat", True))
 
-    breath = math.sin(f_total * 0.34) * 2.5
-    crouch = 52.0 if pose in ("sneak", "crouch") else (14.0 if pose == "brawl_shove" else 0.0)
-    recoil = -24.0 if (pose == "fire_musket" and (f_total % 14 in (4, 5, 6))) else 0.0
-    firing_now = (pose == "fire_musket" and (f_total % 14 in (4, 5)))
-    lean = 24.0 if pose in ("point_angry", "sprint", "sneak", "brawl_shove") else (-18.0 + recoil if pose == "fire_musket" else 6.0 * asym)
-    if pose == "brawl_shove":
-        lean += math.sin(f_total * 1.9) * 18.0
-
+    breath = math.sin(t_s * 3.8) * 2.4
+    crouch = 0.0
+    lean = 5.0 * asym
+    recoil = 0.0
+    firing_now = False
+    smoke_puff = 0.0
     walk = 0.0
-    if pose == "sprint":
-        walk = math.sin(f_total * 1.75) * 48.0
-    elif pose in ("march_musket", "stroll_saber"):
-        walk = math.sin(f_total * 1.05) * 32.0
-    elif pose == "sneak":
-        walk = math.sin(f_total * 1.15) * 28.0
+    hat_pop = 0.0
+    head_shift_y = 0.0
+    gaze_override = None
+
+    # ---- MULTI-PHASE KEYFRAMED ACTING (Anticipation -> Action -> Reaction) ----
+    if pose == "spot_barrels":
+        if u < 0.45:
+            walk = math.sin(t_s * 11.0) * 34.0
+            lean = 12.0
+            emo = "calm"
+        elif u < 0.62:
+            k = ease_out_back(seg(u, 0.45, 0.62))
+            crouch = 22.0 * math.sin(seg(u, 0.45, 0.62) * math.pi)
+            lean = 12.0 - 26.0 * k
+            hat_pop = -18.0 * math.sin(seg(u, 0.45, 0.62) * math.pi)
+            emo = "shock"
+            gaze_override = (8.0, 2.0)
+        else:
+            k = ease_out_back(seg(u, 0.62, 0.85))
+            lean = -14.0 + 44.0 * k
+            crouch = 12.0 * k
+            emo = "smug"
+            gaze_override = (8.5, 1.5)
+    elif pose == "drink_schnapps":
+        if u < 0.22:
+            k = ease_io(seg(u, 0.0, 0.22))
+            crouch = 20.0 * k
+            lean = 18.0 * k
+            emo = "smug"
+            gaze_override = (6.0, 5.0)
+        elif u < 0.62:
+            k = ease_out_back(seg(u, 0.22, 0.42))
+            gulp = math.sin(seg(u, 0.35, 0.62) * math.pi * 4.0) * 5.0
+            lean = 18.0 - 44.0 * k
+            head_shift_y = -12.0 * k + gulp
+            emo = "blink" if (0.36 < u < 0.56) else "smug"
+        elif u < 0.80:
+            k = ease_out_back(seg(u, 0.62, 0.80))
+            lean = -26.0 + 42.0 * k
+            crouch = 24.0 * math.sin(seg(u, 0.62, 0.80) * math.pi)
+            emo = "smug"
+        else:
+            lean = 10.0 + math.sin(t_s * 6.0) * 3.0
+            emo = "smug"
+            gaze_override = (4.0, -1.0)
+    elif pose == "brawl_shove":
+        if u < 0.24:
+            k = ease_io(seg(u, 0.0, 0.24))
+            crouch = 26.0 * k
+            lean = -24.0 * k
+            emo = "angry"
+        elif u < 0.52:
+            k = ease_out_back(seg(u, 0.24, 0.44))
+            lean = -24.0 + 72.0 * k
+            crouch = 26.0 - 16.0 * k
+            emo = "angry"
+        elif u < 0.74:
+            k = ease_io(seg(u, 0.52, 0.74))
+            lean = 48.0 - 58.0 * k
+            crouch = 18.0 * k
+            emo = "angry"
+        else:
+            k = ease_out_back(seg(u, 0.74, 0.94))
+            lean = -10.0 + 58.0 * k
+            emo = "angry"
+    elif pose == "brawl_react":
+        if u < 0.28:
+            lean = 22.0 + math.sin(t_s * 14.0) * 5.0
+            emo = "angry"
+        elif u < 0.62:
+            k = ease_out_back(seg(u, 0.28, 0.50))
+            lean = 22.0 - 62.0 * k
+            crouch = 24.0 * math.sin(seg(u, 0.28, 0.62) * math.pi)
+            hat_pop = -34.0 * math.sin(seg(u, 0.28, 0.62) * math.pi)
+            emo = "shock"
+        else:
+            k = ease_out_back(seg(u, 0.62, 0.88))
+            lean = -40.0 + 58.0 * k
+            crouch = 14.0 * (1.0 - k)
+            emo = "angry"
+    elif pose == "fire_musket":
+        if u < 0.30:
+            k = ease_io(seg(u, 0.0, 0.30))
+            crouch = 28.0 * k
+            lean = 18.0 * k
+            emo = "angry"
+        elif u < 0.45:
+            crouch = 28.0
+            lean = 18.0 + math.sin(t_s * 24.0) * 1.5
+            emo = "angry"
+        elif u < 0.56:
+            firing_now = True
+            k = ease_out_back(seg(u, 0.45, 0.54))
+            recoil = -44.0 * k
+            lean = 18.0 + recoil
+            crouch = 28.0 - 18.0 * k
+            hat_pop = -38.0 * math.sin(seg(u, 0.45, 0.62) * math.pi)
+            emo = "shock"
+        else:
+            k = ease_io(seg(u, 0.56, 0.95))
+            recoil = -44.0 * (1.0 - k)
+            lean = -26.0 + 18.0 * k
+            smoke_puff = seg(u, 0.52, 0.95)
+            emo = "shock"
+    elif pose == "panic_sprint":
+        if u < 0.22:
+            k = ease_out_back(seg(u, 0.0, 0.16))
+            lean = -22.0 * k
+            crouch = 22.0 * math.sin(seg(u, 0.0, 0.22) * math.pi)
+            hat_pop = -30.0 * math.sin(seg(u, 0.0, 0.22) * math.pi)
+            emo = "shock"
+        else:
+            k = ease_io(seg(u, 0.22, 0.35))
+            lean = -22.0 + 58.0 * k
+            walk = math.sin(t_s * 21.0) * 54.0
+            crouch = 14.0
+            emo = "shock"
+    else:
+        crouch = 52.0 if pose in ("sneak", "crouch") else 0.0
+        lean = 24.0 if pose in ("point_angry", "sprint", "sneak") else 6.0 * asym
+        if pose == "sprint":
+            walk = math.sin(t_s * 19.0) * 48.0
+        elif pose in ("march_musket", "stroll_saber"):
+            walk = math.sin(t_s * 11.0) * 32.0
+        elif pose == "sneak":
+            walk = math.sin(t_s * 12.0) * 28.0
 
     if macro == "double_take":
-        if f_local < 4:
+        if u < 0.25:
             emo = "deadpan"
-        elif f_local < 6:
+        elif u < 0.35:
             emo = "blink"
         else:
             emo = "shock"
             lean -= 20.0
 
-    cx = 265 + lean * 0.4 + recoil * 0.5
+    cx = 265 + lean * 0.42 + recoil * 0.55
     base_y = 495
-    bob = abs(math.sin(f_total * 1.05)) * -10.0 if walk != 0.0 else 0.0
+    bob = abs(math.sin(t_s * (21.0 if pose in ("panic_sprint", "sprint") else 11.0))) * -13.0 if walk != 0.0 else 0.0
     hip_y = base_y - 86 + crouch * 0.5 + breath + bob
     t_top = hip_y - 96 + crouch * 0.3
     tx = cx + lean * 0.65
@@ -253,25 +392,25 @@ def draw_humanoid_frame(spec, f_local, f_total, acting, viseme, prev_y_offset):
     c.shape(c.ell(cx - 18 - walk, base_y - 6, 18, 9), BELT, INK, w=WI)
     c.shape(c.ell(cx + 22 + walk, base_y - 6, 18, 9), BELT, INK, w=WI)
 
-    # Torso + Belt + Gold Cross-Sash for 18th-century military look!
+    # Torso + Belt + Gold/White Cross-Sash
     c.shape([(tx - 36, t_top), (tx + 36, t_top), (cx + 42, hip_y + 2), (cx - 42, hip_y + 2)], unif, unif_sh, w=WO)
     c.stroke([(tx - 30, t_top + 6), (cx + 34, hip_y - 14)], GOLD if is_ottoman else WHITE, 6, closed=False)
     c.shape([(cx - 40, hip_y - 22), (cx + 40, hip_y - 22), (cx + 40, hip_y - 10), (cx - 40, hip_y - 10)], BELT, INK, w=WI)
     c.shape([(cx + 2, hip_y - 24), (cx + 18, hip_y - 24), (cx + 18, hip_y - 8), (cx + 2, hip_y - 8)], BRASS, hat_sh, w=WI)
 
     # Head
-    hcx, hcy = tx + 6, t_top - 72
+    hcx, hcy = tx + 6, t_top - 72 + head_shift_y
     c.shape(c.ell(hcx, hcy, 80, 70), SKIN, SKIN_SH, rim=SKIN_RIM, w=WO)
     ex_l, ex_r = hcx - 12, hcx + 42
     ey = hcy + 8
     c.fill(c.ell(ex_l - 6, ey + 24, 15, 8), BLUSH)
     c.fill(c.ell(ex_r + 4, ey + 24, 15, 8), BLUSH)
 
-    blink = (emo == "blink") or (macro == "strategic_blink" and f_local in (2, 3)) or (
-        macro == "eye_dart_down_then_blink" and f_local in (4, 5)
+    blink = (emo == "blink") or (macro == "strategic_blink" and f_local in (4, 5, 6)) or (
+        macro == "eye_dart_down_then_blink" and f_local in (8, 9, 10)
     )
-    lx, ly = 3.5, 0.0
-    if macro == "eye_dart_left" or (macro == "eye_dart_down_then_blink" and f_local < 4):
+    lx, ly = gaze_override if gaze_override is not None else (3.5, 0.0)
+    if macro == "eye_dart_left" or (macro == "eye_dart_down_then_blink" and f_local < 8):
         lx, ly = (-4.0, 4.5) if "down" in macro else (-5.0, 0.0)
     elif macro == "eye_dart_right":
         lx, ly = (6.0, 0.0)
@@ -322,44 +461,97 @@ def draw_humanoid_frame(spec, f_local, f_total, acting, viseme, prev_y_offset):
                 (mx + 36, my - 10 + mb), (mx + 28, my + 2 + mb), (mx, my - 4 + mb), (mx - 28, my + 2 + mb)]
         c.shape(mpts, hair_col, BELT, w=WI)
 
-    # 2-Frame Staggered Follow-Through Hat / Turban!
-    hat_lag = (prev_y_offset - (hip_y - 409.0)) * 0.5 + (recoil * 0.6)
+    # 2-Frame Staggered Follow-Through Hat / Turban + Impact Pop!
+    hat_lag = (prev_y_offset - (hip_y - 409.0)) * 0.55 + (recoil * 0.65) + hat_pop
     if has_hat:
         if is_ottoman:
-            draw_turban(c, hcx - 2, hcy - 44 + hat_lag, hat_col, hat_sh, sc=1.02, tilt=-3 + lean * 0.12)
+            draw_turban(c, hcx - 2, hcy - 44 + hat_lag, hat_col, hat_sh, sc=1.02, tilt=-3 + lean * 0.14)
         else:
-            draw_hat(c, hcx - 2, hcy - 52 + hat_lag, hat_col, hat_sh, sc=1.0, tilt=-4 + lean * 0.18)
+            draw_hat(c, hcx - 2, hcy - 52 + hat_lag, hat_col, hat_sh, sc=1.0, tilt=-4 + lean * 0.22)
 
-    # REAL PHYSICAL ACTING ARMS & PROPS IN HAND!
+    # REAL PHYSICAL ACTING ARMS & PROPS IN HAND (24fps Keyframed!)
     sh_y = t_top + 16
     WOOD = hx("#7A4A24")
     MET = hx("#4A505A")
     FOAM = hx("#FAF6EE")
-    if pose == "drink_schnapps":
-        # Lifting foaming wooden schnapps mug to mouth!
-        lift = math.sin(f_total * 0.7) * 18.0
-        hx_m, hy_m = tx + 64, sh_y - 26 + lift
-        c.stroke([(tx + 30, sh_y), (tx + 54, sh_y + 4), (hx_m, hy_m)], INK, 9, closed=False)
+    if pose == "spot_barrels":
+        if u < 0.60:
+            # Marching with musket, then startled!
+            c.stroke([(tx + 30, sh_y), (tx + 58, sh_y + 16), (tx + 44, sh_y + 32)], INK, 9, closed=False)
+            c.stroke([(tx - 30, sh_y), (tx - 48, sh_y + 26), (tx - 30, sh_y + 42)], INK, 9, closed=False)
+            c.shape([(tx + 36, sh_y + 46), (tx + 52, sh_y + 46), (tx + 82, sh_y - 120), (tx + 70, sh_y - 120)], WOOD, BELT, w=WI)
+            c.stroke([(tx + 76, sh_y - 120), (tx + 92, sh_y - 185)], MET, 7, closed=False)
+            c.circle(tx + 44, sh_y + 32, 10, SKIN, WI)
+        else:
+            # Excitingly pointing straight at the schnapps barrels!
+            k = ease_out_back(seg(u, 0.60, 0.80))
+            px = tx + 52 + 88 * k
+            py = sh_y + 10 - 32 * k
+            c.stroke([(tx + 30, sh_y), (tx + 68, sh_y - 6 * k), (px, py)], INK, 9, closed=False)
+            c.stroke([(tx - 30, sh_y), (tx - 54, sh_y + 26), (tx - 36, hip_y - 14)], INK, 9, closed=False)
+            c.circle(px, py, 10, SKIN, WI)
+    elif pose == "drink_schnapps":
+        # Multi-phase: grab mug low -> lift & tilt high to mouth -> slam down!
+        if u < 0.22:
+            k = ease_io(seg(u, 0.0, 0.22))
+            hx_m, hy_m = tx + 74, sh_y + 36 - 12 * k
+        elif u < 0.62:
+            k = ease_out_back(seg(u, 0.22, 0.42))
+            hx_m = tx + 74 - 16 * k
+            hy_m = sh_y + 24 - 66 * k
+        elif u < 0.80:
+            k = ease_out_back(seg(u, 0.62, 0.80))
+            hx_m = tx + 58 + 20 * k
+            hy_m = sh_y - 42 + 72 * k
+        else:
+            hx_m, hy_m = tx + 78, sh_y + 30
+        c.stroke([(tx + 30, sh_y), (tx + 58, (sh_y + hy_m) * 0.5 + 10), (hx_m, hy_m)], INK, 9, closed=False)
         c.stroke([(tx - 30, sh_y), (tx - 52, sh_y + 28), (tx - 34, hip_y - 12)], INK, 9, closed=False)
         c.shape([(hx_m - 16, hy_m - 24), (hx_m + 18, hy_m - 24), (hx_m + 14, hy_m + 16), (hx_m - 12, hy_m + 16)], WOOD, BELT, w=WI)
         c.shape(c.ell(hx_m + 1, hy_m - 26, 18, 9), FOAM, SKIN_SH, w=WI)
         c.circle(hx_m - 12, hy_m, 9, SKIN, WI)
     elif pose == "march_musket":
-        # Shouldered 18th-century musket!
         c.stroke([(tx + 30, sh_y), (tx + 58, sh_y + 16), (tx + 44, sh_y + 32)], INK, 9, closed=False)
         c.stroke([(tx - 30, sh_y), (tx - 48, sh_y + 26), (tx - 30, sh_y + 42)], INK, 9, closed=False)
         c.shape([(tx + 36, sh_y + 46), (tx + 52, sh_y + 46), (tx + 82, sh_y - 120), (tx + 70, sh_y - 120)], WOOD, BELT, w=WI)
         c.stroke([(tx + 76, sh_y - 120), (tx + 92, sh_y - 185)], MET, 7, closed=False)
         c.circle(tx + 44, sh_y + 32, 10, SKIN, WI)
     elif pose == "brawl_shove":
-        # Aggressive two-arm shoving brawl!
-        shv = math.sin(f_total * 2.1) * 28.0
-        c.stroke([(tx + 30, sh_y), (tx + 78 + shv, sh_y - 16), (tx + 124 + shv, sh_y - 8)], INK, 9, closed=False)
-        c.stroke([(tx - 24, sh_y + 8), (tx + 42 - shv * 0.5, sh_y + 22), (tx + 88 - shv * 0.5, sh_y + 10)], INK, 9, closed=False)
-        c.circle(tx + 126 + shv, sh_y - 8, 11, SKIN, WI)
-        c.circle(tx + 90 - shv * 0.5, sh_y + 10, 10, SKIN, WI)
+        if u < 0.24:
+            shv = -32.0 * ease_io(seg(u, 0.0, 0.24))
+        elif u < 0.52:
+            shv = -32.0 + 96.0 * ease_out_back(seg(u, 0.24, 0.44))
+        elif u < 0.74:
+            shv = 64.0 - 80.0 * ease_io(seg(u, 0.52, 0.74))
+        else:
+            shv = -16.0 + 76.0 * ease_out_back(seg(u, 0.74, 0.94))
+        c.stroke([(tx + 30, sh_y), (tx + 70 + shv * 0.6, sh_y - 14), (tx + 110 + shv, sh_y - 8)], INK, 9, closed=False)
+        c.stroke([(tx - 24, sh_y + 8), (tx + 36 + shv * 0.4, sh_y + 20), (tx + 82 + shv * 0.8, sh_y + 10)], INK, 9, closed=False)
+        c.circle(tx + 112 + shv, sh_y - 8, 11, SKIN, WI)
+        c.circle(tx + 84 + shv * 0.8, sh_y + 10, 10, SKIN, WI)
+    elif pose == "brawl_react":
+        if u < 0.28:
+            # Angry wagging finger!
+            wag = math.sin(t_s * 24.0) * 14.0
+            c.stroke([(tx + 30, sh_y), (tx + 72, sh_y - 8), (tx + 116, sh_y - 24 + wag)], INK, 9, closed=False)
+            c.stroke([(tx - 30, sh_y), (tx - 54, sh_y + 24), (tx - 38, hip_y - 10)], INK, 9, closed=False)
+            c.circle(tx + 118, sh_y - 24 + wag, 10, SKIN, WI)
+        elif u < 0.62:
+            # Arms fly up in shock when shoved!
+            k = ease_out_back(seg(u, 0.28, 0.48))
+            c.stroke([(tx - 30, sh_y), (tx - 66, sh_y - 28 * k), (tx - 54, sh_y - 78 * k)], INK, 9, closed=False)
+            c.stroke([(tx + 30, sh_y), (tx + 72, sh_y - 34 * k), (tx + 62, sh_y - 86 * k)], INK, 9, closed=False)
+            c.circle(tx - 54, sh_y - 78 * k, 10, SKIN, WI)
+            c.circle(tx + 62, sh_y - 86 * k, 10, SKIN, WI)
+        else:
+            # Grabbing musket furiously!
+            gx, gy = tx + 24, sh_y + 10
+            c.stroke([(tx + 24, sh_y), (gx + 54, gy + 8)], INK, 9, closed=False)
+            c.stroke([(tx - 24, sh_y), (gx + 6, gy + 12)], INK, 9, closed=False)
+            c.shape([(gx - 28, gy - 2), (gx + 34, gy - 6), (gx + 34, gy + 10), (gx - 28, gy + 14)], WOOD, BELT, w=WI)
+            c.shape([(gx + 28, gy - 8), (gx + 150, gy - 8), (gx + 150, gy + 4), (gx + 28, gy + 4)], MET, INK, w=WI)
     elif pose == "fire_musket":
-        # Aiming & FIRING musket with bright comic muzzle flash + smoke puff!
+        # Keyframed aim -> BANG! muzzle flash + expanding smoke ring!
         gx, gy = tx + 34 + recoil, sh_y + 4
         c.stroke([(tx + 24, sh_y), (gx + 54, gy + 8)], INK, 9, closed=False)
         c.stroke([(tx - 24, sh_y), (gx + 6, gy + 12)], INK, 9, closed=False)
@@ -367,25 +559,30 @@ def draw_humanoid_frame(spec, f_local, f_total, acting, viseme, prev_y_offset):
         c.shape([(gx + 28, gy - 8), (gx + 158, gy - 8), (gx + 158, gy + 4), (gx + 28, gy + 4)], MET, INK, w=WI)
         if firing_now:
             tip = (gx + 168, gy - 2)
-            st = [(tip[0] + math.cos(2 * math.pi * k / 12) * (54 if k % 2 == 0 else 20),
-                   tip[1] + math.sin(2 * math.pi * k / 12) * (40 if k % 2 == 0 else 15)) for k in range(12)]
+            st = [(tip[0] + math.cos(2 * math.pi * k / 12) * (66 if k % 2 == 0 else 24),
+                   tip[1] + math.sin(2 * math.pi * k / 12) * (50 if k % 2 == 0 else 18)) for k in range(12)]
             c.shape(st, hx("#FF7B24"), None, w=WI)
-            c.fill(c.ell(tip[0], tip[1], 22, 16), hx("#FFE45E"))
+            c.fill(c.ell(tip[0], tip[1], 28, 20), hx("#FFF078"))
+        elif smoke_puff > 0.0:
+            # Subtle translucent comic smoke ring drifting up from barrel
+            a_sm = int(max(0, 150 * (1.0 - smoke_puff)))
+            sx_p = gx + 166 + smoke_puff * 42
+            sy_p = gy - 8 - smoke_puff * 65
+            c.fill(c.ell(sx_p, sy_p, 16 + smoke_puff * 26, 12 + smoke_puff * 20), (220, 224, 232, a_sm))
     elif pose == "stroll_saber":
-        # Ottoman commander casually holding curved golden-hilted saber!
-        sw = math.sin(f_total * 0.85) * 14.0
+        sw = math.sin(t_s * 7.5) * 14.0
         c.stroke([(tx + 30, sh_y), (tx + 68, sh_y + 16 + sw), (tx + 94, sh_y - 4 + sw)], INK, 9, closed=False)
         c.stroke([(tx - 30, sh_y), (tx - 54, sh_y + 24), (tx - 36, hip_y - 10)], INK, 9, closed=False)
         c.stroke([(tx + 96, sh_y - 6 + sw), (tx + 145, sh_y - 52 + sw), (tx + 168, sh_y - 98 + sw)], hx("#D8DEE8"), 8, closed=False)
         c.stroke([(tx + 96, sh_y - 6 + sw), (tx + 145, sh_y - 52 + sw), (tx + 168, sh_y - 98 + sw)], INK, 3, closed=False)
         c.circle(tx + 94, sh_y - 4 + sw, 10, GOLD, WI)
-    elif pose in ("panic_flail", "sprint") or emo == "shock":
-        fl1 = math.sin(f_total * 2.1) * 24
-        fl2 = math.sin((f_total - 2) * 2.1) * 26
-        c.stroke([(tx - 30, sh_y), (tx - 62, sh_y - 12 + fl1), (tx - 46, sh_y - 58 + fl1)], INK, 9, closed=False)
-        c.stroke([(tx + 30, sh_y), (tx + 68, sh_y - 24 - fl2), (tx + 56, sh_y - 72 - fl2)], INK, 9, closed=False)
-        c.circle(tx - 46, sh_y - 58 + fl1, 10, SKIN, WI)
-        c.circle(tx + 56, sh_y - 72 - fl2, 10, SKIN, WI)
+    elif pose in ("panic_sprint", "panic_flail", "sprint") or emo == "shock":
+        fl1 = math.sin(t_s * 22.0) * 26
+        fl2 = math.sin((t_s - 0.12) * 22.0) * 28
+        c.stroke([(tx - 30, sh_y), (tx - 62, sh_y - 12 + fl1), (tx - 46, sh_y - 62 + fl1)], INK, 9, closed=False)
+        c.stroke([(tx + 30, sh_y), (tx + 68, sh_y - 24 - fl2), (tx + 56, sh_y - 76 - fl2)], INK, 9, closed=False)
+        c.circle(tx - 46, sh_y - 62 + fl1, 10, SKIN, WI)
+        c.circle(tx + 56, sh_y - 76 - fl2, 10, SKIN, WI)
     else:
         c.stroke([(tx + 30, sh_y), (tx + 58, sh_y + 18), (tx + 76, sh_y + 8)], INK, 9, closed=False)
         c.stroke([(tx - 30, sh_y), (tx - 48, sh_y + 32), (tx - 34, sh_y + 52)], INK, 9, closed=False)
@@ -395,16 +592,19 @@ def draw_humanoid_frame(spec, f_local, f_total, acting, viseme, prev_y_offset):
 
 
 def main():
-    ap = argparse.ArgumentParser(description="Stage 3: Data-Driven 2D Acting & Flipbook Engine")
+    ap = argparse.ArgumentParser(description="Stage 3: 24fps Keyframed 2D Acting & Flipbook Engine")
     ap.add_argument("--plan", required=True)
     ap.add_argument("--timeline", required=True)
     ap.add_argument("--out-zip", required=True)
+    ap.add_argument("--fps", type=int, default=24, help="Output character FPS (default: 24 for zero camera judder)")
     args = ap.parse_args()
 
     plan = json.load(open(args.plan, encoding="utf-8"))
     tl = json.load(open(args.timeline, encoding="utf-8"))
-    visemes = tl.get("visemes_12fps_2f_early", ["closed_M"])
-    nf_12 = max(1, len(visemes))
+    visemes_12 = tl.get("visemes_12fps_2f_early", ["closed_M"])
+    fps = max(12, int(args.fps))
+    total_s = float(tl.get("total_duration_s", len(visemes_12) / 12.0))
+    nf = max(1, int(round(total_s * fps)))
 
     beat_map = {b["id"]: b for b in plan.get("beats", [])}
     cast = plan.get("cast", [{"id": "narrator_hero", "archetype": "humanoid"}])
@@ -416,10 +616,10 @@ def main():
         cid = char_spec["id"]
         cdir = os.path.join(out_dir, cid)
         os.makedirs(cdir, exist_ok=True)
-        y_hist = [0.0, 0.0]
+        y_hist = [0.0, 0.0, 0.0]
 
-        for f12 in range(1, nf_12 + 1):
-            t_s = (f12 - 1) / 12.0
+        for f_idx in range(1, nf + 1):
+            t_s = (f_idx - 1) / float(fps)
             active_beat = tl["beats"][-1]
             for tb in tl["beats"]:
                 if tb["start_s"] <= t_s < tb["end_s"]:
@@ -431,11 +631,15 @@ def main():
                 if a.get("char") == cid:
                     acting = a
                     break
-            f_local = max(0, f12 - int(round(active_beat["start_s"] * 12)) - 1)
-            vis = visemes[f12 - 1] if acting.get("lip_sync_source") == "vo" else "closed_M"
-            img, y_off = draw_humanoid_frame(char_spec, f_local, f12, acting, vis, y_hist[-2])
+            b_start = float(active_beat["start_s"])
+            b_dur = max(0.2, float(active_beat["end_s"]) - b_start)
+            u = clamp01((t_s - b_start) / b_dur)
+            f_local = max(0, f_idx - int(round(b_start * fps)) - 1)
+            v_idx = min(len(visemes_12) - 1, int(t_s * 12.0))
+            vis = visemes_12[v_idx] if acting.get("lip_sync_source") == "vo" else "closed_M"
+            img, y_off = draw_humanoid_frame(char_spec, f_local, f_idx, acting, vis, y_hist[-3], u=u, fps=fps)
             y_hist.append(y_off)
-            Image.fromarray(img, "RGBA").save(os.path.join(cdir, f"f_{f12:04d}.png"))
+            Image.fromarray(img, "RGBA").save(os.path.join(cdir, f"f_{f_idx:04d}.png"))
 
     os.makedirs(os.path.dirname(os.path.abspath(args.out_zip)), exist_ok=True)
     with zipfile.ZipFile(args.out_zip, "w", zipfile.ZIP_DEFLATED) as zf:
@@ -444,7 +648,7 @@ def main():
             cdir = os.path.join(out_dir, cid)
             for fn in sorted(os.listdir(cdir)):
                 zf.write(os.path.join(cdir, fn), f"{cid}/{fn}")
-    print(f"STAGE3_DONE {args.out_zip} ({len(cast)} chars x {nf_12} frames, {os.path.getsize(args.out_zip)//1024} KB)")
+    print(f"STAGE3_DONE {args.out_zip} ({len(cast)} chars x {nf} frames @ {fps}fps, {os.path.getsize(args.out_zip)//1024} KB)")
 
 
 if __name__ == "__main__":
