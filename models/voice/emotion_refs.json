@@ -1,0 +1,57 @@
+{
+  "chuckling": {
+    "wav": "chuckling_01_01.wav",
+    "dur": 6.41,
+    "text": "Seriously, you should have seen the look on his face when the whole thing tipped over. We spent three hours setting it up."
+  },
+  "urgent": {
+    "wav": "urgent_04_01.wav",
+    "dur": 4.6,
+    "text": "Move! Left side first, then clear the center. Three, two, one, go!"
+  },
+  "reflective": {
+    "wav": "reflective_08_02.wav",
+    "dur": 6.46,
+    "text": "You look back and you realize the detours weren't really wasted time. They were just the only way you were ever going to get here."
+  },
+  "surprised": {
+    "wav": "surprised_11_01.wav",
+    "dur": 6.85,
+    "text": "No way! I checked that box twice! How did nobody know is that? That changes everything we thought we knew about this case."
+  },
+  "witty": {
+    "wav": "witty_13_00.wav",
+    "dur": 7.24,
+    "text": "Oh sure, because waking up at 5 in the morning to maximize productivity has definitely never backfired on anyone."
+  },
+  "explainer": {
+    "wav": "explainer_17_00.wav",
+    "dur": 6.22,
+    "text": "In 1969, a team of engineers solved a problem that had stalled progress for nearly two decades."
+  },
+  "natural": {
+    "wav": "natural_18_02.wav",
+    "dur": 6.32,
+    "text": "And then, out of nowhere, this tiny little bird just swoops right past my nose."
+  },
+  "calm": {
+    "wav": "calm_21_03.wav",
+    "dur": 6.35,
+    "text": "It's not about chasing the biggest headline or the loudest room, it's about noticing the small details everyone else missed."
+  },
+  "excited": {
+    "wav": "excited_24_01b.wav",
+    "dur": 6.04,
+    "text": "I've been waiting months to catch something like this on camera, and it's happening right in front of us! This is unbelievable!"
+  },
+  "curious": {
+    "wav": "curious_26_00.wav",
+    "dur": 5.13,
+    "text": "Have you ever wondered why some ideas stick around for centuries, while others disappear overnight?"
+  },
+  "dramatic": {
+    "wav": "dramatic_28_00.wav",
+    "dur": 6.42,
+    "text": "Nobody spoke. The hallway was completely dark, except for one flickering light at the far end."
+  }
+}
