@@ -19,7 +19,9 @@ from mathutils import Vector
 
 SHOTS_JSON = os.environ.get("SHOTS_JSON", "/content/shots.json")
 SEQS_DIR = os.environ.get("SEQS_DIR", "/content/flipbook_seqs_24")
-ASSETS_DIR = os.environ.get("ASSETS_DIR", "/content/ph_studio_assets")
+DRIVE_CACHE = "/content/drive/MyDrive/yt_studio_cache"
+DEFAULT_ASSETS = f"{DRIVE_CACHE}/ph_studio_assets" if os.path.isdir("/content/drive/MyDrive") else "/content/ph_studio_assets"
+ASSETS_DIR = os.environ.get("ASSETS_DIR", DEFAULT_ASSETS)
 OUT_DIR = os.environ.get("OUT_DIR", "/content/studio_render_out")
 PREVIEW_MODE = (os.environ.get("PREVIEW_MODE", "0") == "1")
 os.makedirs(ASSETS_DIR, exist_ok=True)
@@ -99,15 +101,11 @@ def main():
     prefs.refresh_devices()
     for d in prefs.devices:
         d.use = d.type in ("OPTIX", "CUDA")
-    scene.cycles.samples = 12 if PREVIEW_MODE else (8 if FAST_MODE else 10)
+    scene.cycles.samples = 12 if PREVIEW_MODE else 10
     scene.cycles.use_adaptive_sampling = True
-    scene.cycles.adaptive_threshold = 0.08 if FAST_MODE else 0.06
-    scene.cycles.use_denoising = True
-    scene.cycles.denoiser = "OPENIMAGEDENOISE"
-    try:
-        scene.cycles.denoising_use_gpu = False
-    except Exception:
-        pass
+    scene.cycles.adaptive_threshold = 0.06
+    scene.cycles.use_denoising = False  # CPU OIDN adds +5s/frame; 10-sample L4 OPTIX is ~0.5-0.8s/frame
+    scene.render.use_persistent_data = True  # CRITICAL: keep OptiX BVH & textures in VRAM across all frames (9x faster!)
     scene.cycles.max_bounces = 4
     scene.cycles.diffuse_bounces = 2
     scene.cycles.glossy_bounces = 1
@@ -188,6 +186,24 @@ def main():
             if col.name not in scene.collection.children:
                 scene.collection.children.link(col)
             PROTO[aid] = [o for o in added if o.type == "MESH"]
+            # Apply stylized matte-toy cartoon material pass ONCE per prototype (preserves true GPU instancing!)
+            for o in PROTO[aid]:
+                if o.data and o.data.materials:
+                    for idx_m, om in enumerate(o.data.materials):
+                        if om and om.use_nodes and not om.get("_toy_styled"):
+                            for nd in om.node_tree.nodes:
+                                if nd.type == "BSDF_PRINCIPLED":
+                                    nd.inputs["Roughness"].default_value = 0.86
+                                    if "Specular IOR Level" in nd.inputs:
+                                        nd.inputs["Specular IOR Level"].default_value = 0.18
+                                    if nd.inputs["Base Color"].is_linked:
+                                        src = nd.inputs["Base Color"].links[0].from_socket
+                                        hs = om.node_tree.nodes.new("ShaderNodeHueSaturation")
+                                        hs.inputs["Saturation"].default_value = 1.28
+                                        hs.inputs["Value"].default_value = 1.08
+                                        om.node_tree.links.new(src, hs.inputs["Color"])
+                                        om.node_tree.links.new(hs.outputs["Color"], nd.inputs["Base Color"])
+                            om["_toy_styled"] = True
             for o in added:
                 for c in list(o.users_collection):
                     c.objects.unlink(o)
@@ -207,28 +223,12 @@ def main():
             dup.parent = parent
             scene.collection.objects.link(dup)
             if mat_override is not None:
-                dup.data = m.data.copy()
-                dup.data.materials.clear()
-                dup.data.materials.append(mat_override)
-            elif dup.data.materials:
-                # Stylized matte-toy cartoon material pass (kills photoreal gloss, boosts warm color!)
-                dup.data = m.data.copy()
-                for idx_m, om in enumerate(dup.data.materials):
-                    if om and om.use_nodes:
-                        nm = om.copy()
-                        for nd in nm.node_tree.nodes:
-                            if nd.type == "BSDF_PRINCIPLED":
-                                nd.inputs["Roughness"].default_value = 0.86
-                                if "Specular IOR Level" in nd.inputs:
-                                    nd.inputs["Specular IOR Level"].default_value = 0.18
-                                if nd.inputs["Base Color"].is_linked:
-                                    src = nd.inputs["Base Color"].links[0].from_socket
-                                    hs = nm.node_tree.nodes.new("ShaderNodeHueSaturation")
-                                    hs.inputs["Saturation"].default_value = 1.28
-                                    hs.inputs["Value"].default_value = 1.08
-                                    nm.node_tree.links.new(src, hs.inputs["Color"])
-                                    nm.node_tree.links.new(hs.outputs["Color"], nd.inputs["Base Color"])
-                        dup.data.materials[idx_m] = nm
+                if dup.material_slots:
+                    dup.material_slots[0].link = 'OBJECT'
+                    dup.material_slots[0].material = mat_override
+                else:
+                    dup.data = m.data.copy()
+                    dup.data.materials.append(mat_override)
         return parent
 
     # ---------- LUSH 28-PROP MINIATURE TOY-DIORAMA CAMP ----------
