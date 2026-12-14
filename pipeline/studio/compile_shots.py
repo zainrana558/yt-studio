@@ -82,9 +82,20 @@ def compile_shots(plan, timeline):
                 if f_start + 1 < rf < f_end - 3:
                     recoil_frames.append(rf)
 
+        char_tracks = []
+        for a in pb.get("acting", []):
+            char_tracks.append({
+                "char": a["char"],
+                "pos0": a.get("pos0", [0.0, 0.25]),
+                "pos1": a.get("pos1", a.get("pos0", [0.0, 0.25])),
+                "visible": bool(a.get("visible", True)),
+                "pose": a.get("pose", "idle"),
+            })
+
         compiled_shots.append({
             "shot_index": idx + 1,
             "beat_id": bid,
+            "scene_set": pb.get("scene_set", "night_camp_wide"),
             "world_kit": pb.get("world_kit", plan.get("default_world_kit", "outback_sandbag_ambush")),
             "lighting": pb.get("lighting", "golden_day"),
             "frame_start": f_start,
@@ -97,6 +108,7 @@ def compile_shots(plan, timeline):
             "tgt_keys": tgt_keys,
             "lens_keys": lens_keys,
             "recoil_frames": recoil_frames,
+            "char_tracks": char_tracks,
             "noise_seed": round((idx + 1) * 1.73, 2),
         })
 

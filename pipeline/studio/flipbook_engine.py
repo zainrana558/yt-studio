@@ -180,15 +180,31 @@ def draw_hat(c: Canvas, cx, cy, col, shad, sc=1.0, tilt=0.0):
                                   (cx + 61 * sc, cy + 7 * sc), (cx - 61 * sc, cy + 7 * sc)]], BELT, INK, w=WI)
 
 
+def draw_turban(c: Canvas, cx, cy, col, shad, sc=1.0, tilt=0.0):
+    ca, sa = math.cos(math.radians(tilt)), math.sin(math.radians(tilt))
+    def r(x, y):
+        lx, ly = x - cx, y - cy
+        return (cx + lx * ca - ly * sa, cy + lx * sa + ly * ca)
+    # Puffy layered Ottoman turban + gold jewel & red feather plume!
+    c.shape([r(x, y) for x, y in c.ell(cx, cy - 16 * sc, 82 * sc, 54 * sc)], col, shad, w=WO)
+    c.stroke([r(cx - 56 * sc, cy - 28 * sc), r(cx + 42 * sc, cy + 4 * sc)], INK, WI, closed=False)
+    c.stroke([r(cx + 56 * sc, cy - 28 * sc), r(cx - 42 * sc, cy + 4 * sc)], INK, WI, closed=False)
+    jx, jy = r(cx + 4 * sc, cy - 24 * sc)
+    c.circle(jx, jy, 9 * sc, RED, WI)
+    c.circle(jx, jy, 4 * sc, GOLD, 0)
+
+
 def draw_humanoid_frame(spec, f_local, f_total, acting, viseme, prev_y_offset):
     """
-    Anti-Twinning Asymmetric Humanoid Puppet Renderer (data-driven for ANY story character).
+    Anti-Twinning Asymmetric Humanoid & Ottoman Puppet Renderer with REAL physical props & acting:
+    Poses: march_musket, drink_schnapps, brawl_shove, fire_musket, panic_flail, sprint, stroll_saber, sneak, crouch, idle
     """
     c = Canvas(S)
     pose = acting.get("pose", "idle")
     emo = acting.get("emotion", "calm")
     macro = acting.get("macro", "")
-    asym = float(acting.get("asymmetry", 0.65))  # enforces non-mirrored limbs & brows!
+    asym = float(acting.get("asymmetry", 0.65))
+    is_ottoman = (spec.get("archetype") == "ottoman")
 
     unif = hx(spec.get("uniform_hex", "#6B6B45"))
     unif_sh = hx(spec.get("uniform_shadow_hex", "#53532F"))
@@ -199,13 +215,22 @@ def draw_humanoid_frame(spec, f_local, f_total, acting, viseme, prev_y_offset):
     has_glasses = bool(spec.get("glasses", False))
     has_hat = bool(spec.get("hat", True))
 
-    # Living Hold subtle breath + pose spine curve (Line of Action!)
-    breath = math.sin(f_total * 0.34) * 2.2
-    crouch = 58.0 if pose == "sneak" else (48.0 if pose == "crouch" else 0.0)
-    lean = 22.0 if pose in ("point_angry", "sprint", "sneak") else (-26.0 if pose in ("shock_lean", "trip") else 6.0 * asym)
-    walk = math.sin(f_total * 1.5) * 42.0 if pose == "sprint" else (math.sin(f_total * 1.0) * 26.0 if pose == "sneak" else 0.0)
+    breath = math.sin(f_total * 0.34) * 2.5
+    crouch = 52.0 if pose in ("sneak", "crouch") else (14.0 if pose == "brawl_shove" else 0.0)
+    recoil = -24.0 if (pose == "fire_musket" and (f_total % 14 in (4, 5, 6))) else 0.0
+    firing_now = (pose == "fire_musket" and (f_total % 14 in (4, 5)))
+    lean = 24.0 if pose in ("point_angry", "sprint", "sneak", "brawl_shove") else (-18.0 + recoil if pose == "fire_musket" else 6.0 * asym)
+    if pose == "brawl_shove":
+        lean += math.sin(f_total * 1.9) * 18.0
 
-    # Double-take macro: 4f blank hold -> 2f blink -> shock pop!
+    walk = 0.0
+    if pose == "sprint":
+        walk = math.sin(f_total * 1.75) * 48.0
+    elif pose in ("march_musket", "stroll_saber"):
+        walk = math.sin(f_total * 1.05) * 32.0
+    elif pose == "sneak":
+        walk = math.sin(f_total * 1.15) * 28.0
+
     if macro == "double_take":
         if f_local < 4:
             emo = "deadpan"
@@ -213,24 +238,25 @@ def draw_humanoid_frame(spec, f_local, f_total, acting, viseme, prev_y_offset):
             emo = "blink"
         else:
             emo = "shock"
-            lean -= 18.0
+            lean -= 20.0
 
-    cx = 265 + lean * 0.4
+    cx = 265 + lean * 0.4 + recoil * 0.5
     base_y = 495
-    hip_y = base_y - 86 + crouch * 0.5 + breath
+    bob = abs(math.sin(f_total * 1.05)) * -10.0 if walk != 0.0 else 0.0
+    hip_y = base_y - 86 + crouch * 0.5 + breath + bob
     t_top = hip_y - 96 + crouch * 0.3
     tx = cx + lean * 0.65
 
-    # Asymmetric Legs (weight shifted onto one hip to kill twinning)
-    w_shift = 12.0 * asym
-    c.stroke([(cx - 16 + w_shift * 0.3, hip_y), (cx - 18 - walk, base_y - 8)], INK, 9, closed=False)
-    c.stroke([(cx + 16 + w_shift * 0.3, hip_y), (cx + 22 + walk, base_y - 8)], INK, 9, closed=False)
+    # Asymmetric Legs
+    c.stroke([(cx - 16, hip_y), (cx - 18 - walk, base_y - 8)], INK, 9, closed=False)
+    c.stroke([(cx + 16, hip_y), (cx + 22 + walk, base_y - 8)], INK, 9, closed=False)
     c.shape(c.ell(cx - 18 - walk, base_y - 6, 18, 9), BELT, INK, w=WI)
     c.shape(c.ell(cx + 22 + walk, base_y - 6, 18, 9), BELT, INK, w=WI)
 
-    # Torso + Belt
-    c.shape([(tx - 35, t_top), (tx + 35, t_top), (cx + 40, hip_y + 2), (cx - 40, hip_y + 2)], unif, unif_sh, w=WO)
-    c.shape([(cx - 38, hip_y - 22), (cx + 38, hip_y - 22), (cx + 38, hip_y - 10), (cx - 38, hip_y - 10)], BELT, INK, w=WI)
+    # Torso + Belt + Gold Cross-Sash for 18th-century military look!
+    c.shape([(tx - 36, t_top), (tx + 36, t_top), (cx + 42, hip_y + 2), (cx - 42, hip_y + 2)], unif, unif_sh, w=WO)
+    c.stroke([(tx - 30, t_top + 6), (cx + 34, hip_y - 14)], GOLD if is_ottoman else WHITE, 6, closed=False)
+    c.shape([(cx - 40, hip_y - 22), (cx + 40, hip_y - 22), (cx + 40, hip_y - 10), (cx - 40, hip_y - 10)], BELT, INK, w=WI)
     c.shape([(cx + 2, hip_y - 24), (cx + 18, hip_y - 24), (cx + 18, hip_y - 8), (cx + 2, hip_y - 8)], BRASS, hat_sh, w=WI)
 
     # Head
@@ -241,7 +267,6 @@ def draw_humanoid_frame(spec, f_local, f_total, acting, viseme, prev_y_offset):
     c.fill(c.ell(ex_l - 6, ey + 24, 15, 8), BLUSH)
     c.fill(c.ell(ex_r + 4, ey + 24, 15, 8), BLUSH)
 
-    # Ed Hooks Eye Darts & Strategic Blink
     blink = (emo == "blink") or (macro == "strategic_blink" and f_local in (2, 3)) or (
         macro == "eye_dart_down_then_blink" and f_local in (4, 5)
     )
@@ -253,7 +278,7 @@ def draw_humanoid_frame(spec, f_local, f_total, acting, viseme, prev_y_offset):
 
     er = 16.5 if emo == "shock" else 13.0
     pr = 3.4 if emo == "shock" else 5.8
-    if blink:
+    if blink or firing_now:
         for ex in (ex_l, ex_r):
             c.stroke([(ex - 12, ey + 1), (ex, ey + 4), (ex + 12, ey + 1)], INK, 4, closed=False)
     else:
@@ -262,7 +287,6 @@ def draw_humanoid_frame(spec, f_local, f_total, acting, viseme, prev_y_offset):
             c.circle(ex + lx, ey + ly, pr, INK, 0)
             c.circle(ex + lx + 2, ey + ly - 2, 2.0, WHITE, 0)
             if emo == "smug":
-                # Heavy lowered upper eyelid (Unified Eye Mask!)
                 c.fill([(ex - 15, ey - 15), (ex + 15, ey - 15), (ex + 15, ey - 2), (ex - 15, ey - 2)], SKIN)
                 c.stroke([(ex - 13, ey - 2), (ex + 13, ey - 2)], INK, 3, closed=False)
             if has_glasses:
@@ -270,7 +294,7 @@ def draw_humanoid_frame(spec, f_local, f_total, acting, viseme, prev_y_offset):
         if has_glasses:
             c.stroke([(ex_l + 17, ey), (ex_r - 17, ey)], INK, 2, closed=False)
 
-    # Asymmetric Brows (Unified Eye Mask — skewed left vs right!)
+    # Asymmetric Brows
     by = ey - 20
     skew = 5.0 * asym
     if emo == "angry":
@@ -279,6 +303,8 @@ def draw_humanoid_frame(spec, f_local, f_total, acting, viseme, prev_y_offset):
     elif emo == "shock":
         c.stroke([(ex_l - 14, by - 2), (ex_l + 12, by - 14)], INK, 5, closed=False)
         c.stroke([(ex_r + 14, by - 5), (ex_r - 12, by - 16)], INK, 5, closed=False)
+        dy = hcy - 10 + (f_total % 8) * 2.6
+        c.shape([(hcx - 72, dy - 12), (hcx - 64, dy + 4), (hcx - 72, dy + 12), (hcx - 80, dy + 4)], SWEAT, WHITE, w=WI)
     elif emo == "smug":
         c.stroke([(ex_l - 14, by - 1), (ex_l + 12, by - 3)], INK, 5, closed=False)
         c.stroke([(ex_r - 12, by - 10), (ex_r + 14, by - 4)], INK, 5, closed=False)
@@ -296,24 +322,70 @@ def draw_humanoid_frame(spec, f_local, f_total, acting, viseme, prev_y_offset):
                 (mx + 36, my - 10 + mb), (mx + 28, my + 2 + mb), (mx, my - 4 + mb), (mx - 28, my + 2 + mb)]
         c.shape(mpts, hair_col, BELT, w=WI)
 
-    # 2-Frame Staggered Follow-Through Hat!
-    hat_lag = (prev_y_offset - (hip_y - 409.0)) * 0.5
+    # 2-Frame Staggered Follow-Through Hat / Turban!
+    hat_lag = (prev_y_offset - (hip_y - 409.0)) * 0.5 + (recoil * 0.6)
     if has_hat:
-        draw_hat(c, hcx - 2, hcy - 52 + hat_lag, hat_col, hat_sh, sc=1.0, tilt=-4 + lean * 0.18)
+        if is_ottoman:
+            draw_turban(c, hcx - 2, hcy - 44 + hat_lag, hat_col, hat_sh, sc=1.02, tilt=-3 + lean * 0.12)
+        else:
+            draw_hat(c, hcx - 2, hcy - 52 + hat_lag, hat_col, hat_sh, sc=1.0, tilt=-4 + lean * 0.18)
 
-    # Anti-Twinning Asymmetric Arms (always different angles & elbow bends!)
+    # REAL PHYSICAL ACTING ARMS & PROPS IN HAND!
     sh_y = t_top + 16
-    if pose == "point_angry":
-        c.stroke([(tx + 30, sh_y), (tx + 82, sh_y - 10), (tx + 128, sh_y - 18)], INK, 9, closed=False)
-        c.circle(tx + 130, sh_y - 18, 10, SKIN, WI)
-        c.stroke([(tx - 30, sh_y), (tx - 54, sh_y + 28), (tx - 30, hip_y - 12)], INK, 9, closed=False)
-    elif emo == "shock":
-        fl1 = math.sin(f_total * 2.0) * 20
-        fl2 = math.sin((f_total - 2) * 2.0) * 24  # 2-frame offset kills twinning!
-        c.stroke([(tx - 30, sh_y), (tx - 62, sh_y - 12 + fl1), (tx - 46, sh_y - 54 + fl1)], INK, 9, closed=False)
-        c.stroke([(tx + 30, sh_y), (tx + 68, sh_y - 24 - fl2), (tx + 56, sh_y - 68 - fl2)], INK, 9, closed=False)
-        c.circle(tx - 46, sh_y - 54 + fl1, 10, SKIN, WI)
-        c.circle(tx + 56, sh_y - 68 - fl2, 10, SKIN, WI)
+    WOOD = hx("#7A4A24")
+    MET = hx("#4A505A")
+    FOAM = hx("#FAF6EE")
+    if pose == "drink_schnapps":
+        # Lifting foaming wooden schnapps mug to mouth!
+        lift = math.sin(f_total * 0.7) * 18.0
+        hx_m, hy_m = tx + 64, sh_y - 26 + lift
+        c.stroke([(tx + 30, sh_y), (tx + 54, sh_y + 4), (hx_m, hy_m)], INK, 9, closed=False)
+        c.stroke([(tx - 30, sh_y), (tx - 52, sh_y + 28), (tx - 34, hip_y - 12)], INK, 9, closed=False)
+        c.shape([(hx_m - 16, hy_m - 24), (hx_m + 18, hy_m - 24), (hx_m + 14, hy_m + 16), (hx_m - 12, hy_m + 16)], WOOD, BELT, w=WI)
+        c.shape(c.ell(hx_m + 1, hy_m - 26, 18, 9), FOAM, SKIN_SH, w=WI)
+        c.circle(hx_m - 12, hy_m, 9, SKIN, WI)
+    elif pose == "march_musket":
+        # Shouldered 18th-century musket!
+        c.stroke([(tx + 30, sh_y), (tx + 58, sh_y + 16), (tx + 44, sh_y + 32)], INK, 9, closed=False)
+        c.stroke([(tx - 30, sh_y), (tx - 48, sh_y + 26), (tx - 30, sh_y + 42)], INK, 9, closed=False)
+        c.shape([(tx + 36, sh_y + 46), (tx + 52, sh_y + 46), (tx + 82, sh_y - 120), (tx + 70, sh_y - 120)], WOOD, BELT, w=WI)
+        c.stroke([(tx + 76, sh_y - 120), (tx + 92, sh_y - 185)], MET, 7, closed=False)
+        c.circle(tx + 44, sh_y + 32, 10, SKIN, WI)
+    elif pose == "brawl_shove":
+        # Aggressive two-arm shoving brawl!
+        shv = math.sin(f_total * 2.1) * 28.0
+        c.stroke([(tx + 30, sh_y), (tx + 78 + shv, sh_y - 16), (tx + 124 + shv, sh_y - 8)], INK, 9, closed=False)
+        c.stroke([(tx - 24, sh_y + 8), (tx + 42 - shv * 0.5, sh_y + 22), (tx + 88 - shv * 0.5, sh_y + 10)], INK, 9, closed=False)
+        c.circle(tx + 126 + shv, sh_y - 8, 11, SKIN, WI)
+        c.circle(tx + 90 - shv * 0.5, sh_y + 10, 10, SKIN, WI)
+    elif pose == "fire_musket":
+        # Aiming & FIRING musket with bright comic muzzle flash + smoke puff!
+        gx, gy = tx + 34 + recoil, sh_y + 4
+        c.stroke([(tx + 24, sh_y), (gx + 54, gy + 8)], INK, 9, closed=False)
+        c.stroke([(tx - 24, sh_y), (gx + 6, gy + 12)], INK, 9, closed=False)
+        c.shape([(gx - 28, gy - 2), (gx + 34, gy - 6), (gx + 34, gy + 10), (gx - 28, gy + 14)], WOOD, BELT, w=WI)
+        c.shape([(gx + 28, gy - 8), (gx + 158, gy - 8), (gx + 158, gy + 4), (gx + 28, gy + 4)], MET, INK, w=WI)
+        if firing_now:
+            tip = (gx + 168, gy - 2)
+            st = [(tip[0] + math.cos(2 * math.pi * k / 12) * (54 if k % 2 == 0 else 20),
+                   tip[1] + math.sin(2 * math.pi * k / 12) * (40 if k % 2 == 0 else 15)) for k in range(12)]
+            c.shape(st, hx("#FF7B24"), None, w=WI)
+            c.fill(c.ell(tip[0], tip[1], 22, 16), hx("#FFE45E"))
+    elif pose == "stroll_saber":
+        # Ottoman commander casually holding curved golden-hilted saber!
+        sw = math.sin(f_total * 0.85) * 14.0
+        c.stroke([(tx + 30, sh_y), (tx + 68, sh_y + 16 + sw), (tx + 94, sh_y - 4 + sw)], INK, 9, closed=False)
+        c.stroke([(tx - 30, sh_y), (tx - 54, sh_y + 24), (tx - 36, hip_y - 10)], INK, 9, closed=False)
+        c.stroke([(tx + 96, sh_y - 6 + sw), (tx + 145, sh_y - 52 + sw), (tx + 168, sh_y - 98 + sw)], hx("#D8DEE8"), 8, closed=False)
+        c.stroke([(tx + 96, sh_y - 6 + sw), (tx + 145, sh_y - 52 + sw), (tx + 168, sh_y - 98 + sw)], INK, 3, closed=False)
+        c.circle(tx + 94, sh_y - 4 + sw, 10, GOLD, WI)
+    elif pose in ("panic_flail", "sprint") or emo == "shock":
+        fl1 = math.sin(f_total * 2.1) * 24
+        fl2 = math.sin((f_total - 2) * 2.1) * 26
+        c.stroke([(tx - 30, sh_y), (tx - 62, sh_y - 12 + fl1), (tx - 46, sh_y - 58 + fl1)], INK, 9, closed=False)
+        c.stroke([(tx + 30, sh_y), (tx + 68, sh_y - 24 - fl2), (tx + 56, sh_y - 72 - fl2)], INK, 9, closed=False)
+        c.circle(tx - 46, sh_y - 58 + fl1, 10, SKIN, WI)
+        c.circle(tx + 56, sh_y - 72 - fl2, 10, SKIN, WI)
     else:
         c.stroke([(tx + 30, sh_y), (tx + 58, sh_y + 18), (tx + 76, sh_y + 8)], INK, 9, closed=False)
         c.stroke([(tx - 30, sh_y), (tx - 48, sh_y + 32), (tx - 34, sh_y + 52)], INK, 9, closed=False)

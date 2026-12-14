@@ -1,0 +1,211 @@
+{
+  "episode_id": "karansebes_1788_v2",
+  "title": "The Battle of Karansebes (1788) — The Night an Army Fought Itself Over Schnapps",
+  "aspect": "16:9",
+  "fps": 24,
+  "default_world_kit": "trench_ww1",
+  "mmaudio_prompt": "subtle night wind and crackling distant campfire ambience, boots on gravel, quiet outdoor camp",
+  "cast": [
+    {
+      "id": "austrian_hussar",
+      "archetype": "humanoid",
+      "height_m": 1.82,
+      "start_x": -1.2,
+      "start_y": 0.30,
+      "uniform_hex": "#2B3E5E",
+      "uniform_shadow_hex": "#1B283F",
+      "hat_hex": "#262328",
+      "hat_shadow_hex": "#161418",
+      "hair_hex": "#5A3A22",
+      "mustache": true,
+      "glasses": false,
+      "hat": true
+    },
+    {
+      "id": "austrian_infantry",
+      "archetype": "humanoid",
+      "height_m": 1.70,
+      "start_x": 0.8,
+      "start_y": 0.22,
+      "uniform_hex": "#D9D2C5",
+      "uniform_shadow_hex": "#ABA497",
+      "hat_hex": "#262328",
+      "hat_shadow_hex": "#161418",
+      "hair_hex": "#C89D54",
+      "mustache": false,
+      "glasses": true,
+      "hat": true
+    },
+    {
+      "id": "ottoman_commander",
+      "archetype": "ottoman",
+      "height_m": 1.84,
+      "start_x": -2.5,
+      "start_y": 0.25,
+      "uniform_hex": "#9E2A2B",
+      "uniform_shadow_hex": "#6E1B1C",
+      "hat_hex": "#F4EFE6",
+      "hat_shadow_hex": "#CFC7B8",
+      "hair_hex": "#2B1E18",
+      "mustache": true,
+      "glasses": false,
+      "hat": true
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01_hook",
+      "connector": "HOOK",
+      "star": "camera",
+      "scene_set": "night_camp_wide",
+      "visual_sketch": "Lantern-lit 1788 Austrian military camp at twilight; Hussar & Infantry march in carrying muskets past tents, sandbags & crates.",
+      "world_kit": "trench_ww1",
+      "lighting": "twilight_camp",
+      "vo": {
+        "text": "In 1788, an army of one hundred thousand soldiers fought a brutal midnight battle... and lost to themselves.",
+        "delivery": "curious",
+        "pre_silence_s": 0.0,
+        "post_hold_s": 0.22
+      },
+      "music": { "state": "PLAY", "track": "dramatic_curious", "volume_db": -17.0 },
+      "sfx": [
+        { "anchor": "beat_start+0.25", "tag": "footsteps_dirt", "loudness_tier": "foley", "volume_db": -10.0 },
+        { "anchor": "beat_start+1.10", "tag": "footsteps_dirt", "loudness_tier": "foley", "volume_db": -10.0 }
+      ],
+      "camera": { "rig_type": "establishing_crane", "move": "crane_down", "focus_xy": [-0.1, 0.25] },
+      "acting": [
+        { "char": "austrian_hussar",   "pose": "march_musket", "emotion": "calm", "macro": "eye_dart_right", "asymmetry": 0.7, "lip_sync_source": "vo",   "pos0": [-2.1, 0.30], "pos1": [-0.85, 0.30], "visible": true },
+        { "char": "austrian_infantry", "pose": "march_musket", "emotion": "calm", "macro": "strategic_blink", "asymmetry": 0.6, "lip_sync_source": "none", "pos0": [-0.4, 0.22], "pos1": [ 0.75, 0.22], "visible": true },
+        { "char": "ottoman_commander", "pose": "idle",         "emotion": "smug", "macro": "", "asymmetry": 0.6, "lip_sync_source": "none", "pos0": [-8.0, 0.25], "pos1": [-8.0, 0.25], "visible": false }
+      ]
+    },
+    {
+      "id": "b02_schnapps",
+      "connector": "THEREFORE",
+      "star": "acting",
+      "scene_set": "schnapps_barrels",
+      "visual_sketch": "Hussar sneaks up to stacked wooden schnapps barrels under a glowing lantern, hoists a foaming wooden mug and drinks smugly!",
+      "world_kit": "trench_ww1",
+      "lighting": "twilight_camp",
+      "vo": {
+        "text": "Therefore, the scouts rode ahead to check for enemies, [chuckle] and instead found barrels of schnapps.",
+        "delivery": "witty",
+        "pre_silence_s": 0.0,
+        "post_hold_s": 0.20
+      },
+      "music": { "state": "PLAY", "track": "dramatic_curious", "volume_db": -18.0 },
+      "sfx": [
+        { "anchor": "on_word:barrels", "tag": "wood_thud", "loudness_tier": "foley", "volume_db": -8.0 }
+      ],
+      "camera": { "rig_type": "hero_mcu", "move": "subtle_push_in_3pct", "focus_xy": [-0.55, 0.25] },
+      "acting": [
+        { "char": "austrian_hussar",   "pose": "drink_schnapps", "emotion": "smug", "macro": "eye_dart_right", "asymmetry": 0.75, "lip_sync_source": "vo", "pos0": [-1.25, 0.28], "pos1": [-0.55, 0.28], "visible": true },
+        { "char": "austrian_infantry", "pose": "sneak",          "emotion": "calm", "macro": "", "asymmetry": 0.6, "lip_sync_source": "none", "pos0": [ 1.65, 0.22], "pos1": [ 0.95, 0.22], "visible": true },
+        { "char": "ottoman_commander", "pose": "idle",           "emotion": "smug", "macro": "", "asymmetry": 0.6, "lip_sync_source": "none", "pos0": [-8.0, 0.25], "pos1": [-8.0, 0.25], "visible": false }
+      ]
+    },
+    {
+      "id": "b03_brawl",
+      "connector": "BUT",
+      "star": "camera",
+      "scene_set": "camp_brawl_shot",
+      "visual_sketch": "Infantry shoves Hussar over the schnapps barrels; Infantry raises musket & fires with bright orange muzzle flash + flying musket ball + whip-pan!",
+      "world_kit": "trench_ww1",
+      "lighting": "twilight_camp",
+      "vo": {
+        "text": "But when the infantry demanded a drink, a brawl broke out, and somebody fired a musket.",
+        "delivery": "dramatic",
+        "pre_silence_s": 0.0,
+        "post_hold_s": 0.18
+      },
+      "music": { "state": "PLAY", "track": "suspense_tension", "volume_db": -16.0 },
+      "sfx": [
+        { "anchor": "on_word:brawl",  "tag": "wood_thud",    "loudness_tier": "foley", "volume_db": -8.0 },
+        { "anchor": "on_word:musket", "tag": "musket_crack", "loudness_tier": "hero",  "volume_db": -3.5 },
+        { "anchor": "beat_end-0.25",  "tag": "whip_whoosh",  "loudness_tier": "hero",  "volume_db": -5.0 }
+      ],
+      "camera": { "rig_type": "two_shot_wide", "move": "whip_pan_right", "focus_xy": [-0.1, 0.25] },
+      "acting": [
+        { "char": "austrian_hussar",   "pose": "brawl_shove", "emotion": "angry", "macro": "", "asymmetry": 0.85, "lip_sync_source": "vo",   "pos0": [-0.75, 0.28], "pos1": [-0.45, 0.28], "visible": true },
+        { "char": "austrian_infantry", "pose": "fire_musket", "emotion": "shock", "macro": "", "asymmetry": 0.75, "lip_sync_source": "none", "pos0": [ 0.75, 0.22], "pos1": [ 0.55, 0.22], "visible": true },
+        { "char": "ottoman_commander", "pose": "idle",        "emotion": "smug",  "macro": "", "asymmetry": 0.6,  "lip_sync_source": "none", "pos0": [-8.0, 0.25], "pos1": [-8.0, 0.25], "visible": false }
+      ]
+    },
+    {
+      "id": "b04_turks_silence",
+      "connector": "BUT",
+      "star": "acting",
+      "scene_set": "midnight_panic_cu",
+      "visual_sketch": "DEAD SILENCE! Dutch close-up on Infantry doing a stunned Double-Take as someone screams Turks while camp lanterns glow!",
+      "world_kit": "trench_ww1",
+      "lighting": "twilight_camp",
+      "vo": {
+        "text": "Wait, someone yelled Turks! Even though the real Ottoman army was still two days away.",
+        "delivery": "surprised",
+        "pre_silence_s": 0.35,
+        "post_hold_s": 0.25
+      },
+      "music": { "state": "CUT_TO_SILENCE", "track": "NONE", "volume_db": -99.0 },
+      "sfx": [
+        { "anchor": "beat_start+0.05", "tag": "metal_click_dry", "loudness_tier": "hero", "volume_db": -5.0 }
+      ],
+      "camera": { "rig_type": "dutch_cu", "move": "subtle_push_in_3pct", "focus_xy": [0.55, 0.22] },
+      "acting": [
+        { "char": "austrian_hussar",   "pose": "panic_flail", "emotion": "shock", "macro": "eye_dart_down_then_blink", "asymmetry": 0.75, "lip_sync_source": "none", "pos0": [-0.95, 0.28], "pos1": [-1.35, 0.28], "visible": true },
+        { "char": "austrian_infantry", "pose": "panic_flail", "emotion": "shock", "macro": "double_take", "asymmetry": 0.8, "lip_sync_source": "vo",   "pos0": [ 0.55, 0.22], "pos1": [ 0.55, 0.22], "visible": true },
+        { "char": "ottoman_commander", "pose": "idle",        "emotion": "smug",  "macro": "", "asymmetry": 0.6, "lip_sync_source": "none", "pos0": [-8.0, 0.25], "pos1": [-8.0, 0.25], "visible": false }
+      ]
+    },
+    {
+      "id": "b05_chaos_dollyzoom",
+      "connector": "THEREFORE",
+      "star": "camera",
+      "scene_set": "battlefield_chaos",
+      "visual_sketch": "Dolly Zoom on the blazing camp as Hussar fires blindly right, Infantry sprints wildly left, 3D musket balls & smoke fill the air!",
+      "world_kit": "trench_ww1",
+      "lighting": "firelight_chaos",
+      "vo": {
+        "text": "Therefore, German officers screamed Halt, which sounded like Allah to the other troops, and the entire camp opened fire on each other!",
+        "delivery": "excited",
+        "pre_silence_s": 0.0,
+        "post_hold_s": 0.22
+      },
+      "music": { "state": "PLAY", "track": "battle_action", "volume_db": -16.0 },
+      "sfx": [
+        { "anchor": "on_word:Halt", "tag": "musket_crack", "loudness_tier": "hero", "volume_db": -3.5 },
+        { "anchor": "on_word:fire", "tag": "musket_crack", "loudness_tier": "hero", "volume_db": -3.0 }
+      ],
+      "camera": { "rig_type": "dolly_zoom", "move": "dolly_zoom_35_to_80", "focus_xy": [0.0, 0.25] },
+      "acting": [
+        { "char": "austrian_hussar",   "pose": "fire_musket", "emotion": "angry", "macro": "", "asymmetry": 0.85, "lip_sync_source": "vo",   "pos0": [-1.15, 0.30], "pos1": [-0.65, 0.30], "visible": true },
+        { "char": "austrian_infantry", "pose": "sprint",      "emotion": "shock", "macro": "", "asymmetry": 0.80, "lip_sync_source": "none", "pos0": [ 0.35, 0.22], "pos1": [ 2.45, 0.22], "visible": true },
+        { "char": "ottoman_commander", "pose": "idle",        "emotion": "smug",  "macro": "", "asymmetry": 0.6,  "lip_sync_source": "none", "pos0": [-8.0, 0.25], "pos1": [-8.0, 0.25], "visible": false }
+      ]
+    },
+    {
+      "id": "b06_payoff",
+      "connector": "PAYOFF",
+      "star": "acting",
+      "scene_set": "morning_ottoman_arrival",
+      "visual_sketch": "Warm golden morning sun over the empty smoking camp; smug Ottoman commander in red coat & white turban casually strolls right in with curved saber!",
+      "world_kit": "trench_ww1",
+      "lighting": "golden_day",
+      "vo": {
+        "text": "When the real Ottoman army arrived two days later... they just walked right in.",
+        "delivery": "reflective",
+        "pre_silence_s": 0.25,
+        "post_hold_s": 0.45
+      },
+      "music": { "state": "PLAY", "track": "somber_outro", "volume_db": -17.0 },
+      "sfx": [
+        { "anchor": "on_word:walked", "tag": "footsteps_dirt", "loudness_tier": "foley", "volume_db": -10.0 }
+      ],
+      "camera": { "rig_type": "tracking_dolly", "move": "slow_dolly_right", "focus_xy": [0.0, 0.25] },
+      "acting": [
+        { "char": "austrian_hussar",   "pose": "idle",        "emotion": "deadpan", "macro": "", "asymmetry": 0.6, "lip_sync_source": "none", "pos0": [-9.0, 0.30], "pos1": [-9.0, 0.30], "visible": false },
+        { "char": "austrian_infantry", "pose": "idle",        "emotion": "deadpan", "macro": "", "asymmetry": 0.6, "lip_sync_source": "none", "pos0": [ 9.0, 0.22], "pos1": [ 9.0, 0.22], "visible": false },
+        { "char": "ottoman_commander", "pose": "stroll_saber","emotion": "smug",    "macro": "strategic_blink", "asymmetry": 0.75, "lip_sync_source": "vo", "pos0": [-1.85, 0.25], "pos1": [0.45, 0.25], "visible": true }
+      ]
+    }
+  ]
+}

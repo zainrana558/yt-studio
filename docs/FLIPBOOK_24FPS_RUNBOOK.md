@@ -73,3 +73,7 @@ ffmpeg -y -i /tmp/fb24_part1.mp4 -i /tmp/fb24_part2.mp4 -i /tmp/flipbook_15s_cc0
    - Always run `colab stop -s <name>` immediately after verifying the local download.
 6. **Windows PowerShell 5.1 UTF-8 BOM:** `Set-Content -Encoding UTF8` writes a BOM (`U+FEFF`) that breaks Python on Colab. Always write scripts without BOM.
 7. **TTS voice overlap:** Always trim silence and place lines using a dynamic cursor (`t_start = max(target_t, cursor + 0.18)`) rather than hardcoded timestamps.
+8. **NEVER upload >25 MB zips to Colab:** Colab's upload proxy drops large HTTP POSTs (`ConnectionAbortedError 10053`). Upload only tiny JSON/Python files and run `flipbook_engine.py` directly inside Colab.
+9. **NEVER use `OPTIX` denoiser on Colab:** Colab's driver lacks OptiX AI Denoiser (`Failed to create OptiX denoiser`). Always use `OPENIMAGEDENOISE` (`denoising_use_gpu = False`) with `8` samples at `960×540` → Lanczos `1920×1080` (~3× faster & cleaner).
+10. **Mandatory Visual QA Gate:** Never deliver a full video without first rendering and visually inspecting a 6-scene contact sheet (`PREVIEW_MODE=1` / `qa_sheet_v2.jpg`) to verify lighting, sky/landmark backdrop, stylized materials, and physical acting.
+11. **Single-hit SFX only:** Never feed multi-second unedited gunshot compilations directly into `sfx_map.json`; always slice crisp `0.4–0.5s` single hits with clean tail fades, and avoid cartoonish BGM tracks (*Sneaky Snitch*) on serious history/war stories.

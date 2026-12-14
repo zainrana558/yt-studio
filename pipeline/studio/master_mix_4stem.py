@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """
-Stage 4C: Zero-Hardcoding 4-Stem Master Audio Mixer
+Stage 4C: Zero-Hardcoding 4-Stem Master Audio Mixer (Multi-Track BGM + Acoustic Pocket EQ)
 Mixes 4 clean stems driven 100% by audio_timeline.json:
-  1. VO Master (Chatterbox-Turbo LoRA 11-emotion narrator, 0 dB anchor)
-  2. MMAudio Video-to-Foley Stem (-10 dB, automatically gated to silence on CUT_TO_SILENCE beats!)
+  1. VO Master (Chatterbox-Turbo LoRA 11-emotion narrator, 80Hz HPF, 0 dB anchor)
+  2. MMAudio Video-to-Foley Stem (-10 dB, automatically gated to silence on CUT_TO_SILENCE beats)
   3. Director-Spotted Hero CC0 SFX Accents (word-anchored at exact volume_db)
-  4. Dynamic BGM Bed (-18 dB open / -26 dB sidechain-ducked under VO / -inf on CUT_TO_SILENCE!)
+  4. Multi-Track Dynamic BGM (-18 dB open / -26 dB sidechain-ducked / -3 dB @ 2.4kHz Voice Pocket EQ
+     / smooth crossfades between tracks / -inf on CUT_TO_SILENCE!)
 Masters cleanly to -16 LUFS (-1.5 dBTP) stereo 44.1 kHz WAV.
 """
 import argparse
@@ -24,11 +25,13 @@ def db_to_lin(db):
     return float(10.0 ** (db / 20.0))
 
 
-def load_stereo(path, dur_s=None):
+def load_stereo(path, dur_s=None, af=None):
     tmp = "/tmp/_mix4_tmp.wav"
     cmd = ["ffmpeg", "-y", "-v", "error", "-i", path]
     if dur_s is not None:
         cmd += ["-t", str(dur_s)]
+    if af:
+        cmd += ["-af", af]
     cmd += ["-ar", str(SR), "-ac", "2", tmp]
     subprocess.run(cmd, check=True)
     y, _ = sf.read(tmp, dtype="float32")
@@ -38,7 +41,6 @@ def load_stereo(path, dur_s=None):
 
 
 def apply_gate(buf, start_s, end_s, fade_s=0.05):
-    """Smoothly mute buffer between start_s and end_s (for Silence-Before-Impact)."""
     i0 = max(0, int(start_s * SR))
     i1 = min(len(buf), int(end_s * SR))
     if i1 <= i0:
@@ -56,7 +58,8 @@ def main():
     ap = argparse.ArgumentParser(description="Stage 4C: 4-Stem Master Audio Mixer")
     ap.add_argument("--timeline", required=True, help="Path to audio_timeline.json")
     ap.add_argument("--mmaudio", default="", help="Optional path to mmaudio_foley.wav")
-    ap.add_argument("--bgm", default="", help="Optional path to BGM bed WAV/MP3")
+    ap.add_argument("--bgm", default="", help="Fallback single BGM bed path")
+    ap.add_argument("--bgm-map", default="", help="JSON mapping music.track -> file path for multi-track mood switching")
     ap.add_argument("--sfx-map", default="", help="Optional JSON mapping sfx tag -> file path")
     ap.add_argument("--out", required=True, help="Output master_mix.wav path")
     args = ap.parse_args()
@@ -65,8 +68,8 @@ def main():
     dur_s = float(tl["total_duration_s"])
     N = int(round(dur_s * SR))
 
-    # Stem 1: VO (0 dB anchor)
-    vo = load_stereo(tl["vo_wav"], dur_s=dur_s)
+    # Stem 1: VO (80Hz HPF + 0 dB anchor)
+    vo = load_stereo(tl["vo_wav"], dur_s=dur_s, af="highpass=f=80")
     vo = np.pad(vo, ((0, max(0, N - len(vo))), (0, 0)))[:N]
 
     # Stem 2: MMAudio Video-to-Foley (-10 dB, gated during Silence-Before-Impact)
@@ -94,29 +97,49 @@ def main():
                 if end > idx >= 0:
                     hero_sfx[idx:end] += clip[: end - idx]
 
-    # Stem 4: BGM Bed (-18 dB open / -26 dB sidechain-ducked / -inf on CUT_TO_SILENCE)
+    # Stem 4: Multi-Track BGM with Acoustic Voice Pocket EQ (-3 dB @ 2.4kHz) + Smooth Crossfades + Ducking
     bgm = np.zeros((N, 2), dtype=np.float32)
-    if args.bgm and os.path.exists(args.bgm):
-        b = load_stereo(args.bgm, dur_s=dur_s)
-        while len(b) < N:
-            b = np.concatenate([b, b], axis=0)
-        bgm = b[:N] * db_to_lin(-18.0)
-        # Sidechain ducking under VO (-8 dB extra duck when speaking)
-        vo_mono = np.abs(vo.mean(axis=1))
-        win = int(SR * 0.16)
-        env = np.convolve(vo_mono, np.ones(win, dtype=np.float32) / win, mode="same")
-        duck = np.clip(1.0 - env * 5.0, 0.38, 1.0).astype(np.float32)[:, None]
-        bgm *= duck
-        # Apply per-beat CUT_TO_SILENCE & pre-silence drops
-        for beat in tl.get("beats", []):
-            if beat.get("pre_silence_s", 0.0) > 0.0:
-                apply_gate(bgm, beat["start_s"], beat["start_s"] + beat["pre_silence_s"])
-            if beat.get("music", {}).get("state") == "CUT_TO_SILENCE":
-                apply_gate(bgm, beat["start_s"], beat["end_s"])
-        # Gentle intro/outro fades
-        fin, fout = min(int(SR * 0.35), N // 4), min(int(SR * 0.65), N // 4)
-        bgm[:fin] *= np.linspace(0.0, 1.0, fin, dtype=np.float32)[:, None]
-        bgm[-fout:] *= np.linspace(1.0, 0.0, fout, dtype=np.float32)[:, None]
+    bgm_map = json.load(open(args.bgm_map, encoding="utf-8")) if (args.bgm_map and os.path.exists(args.bgm_map)) else {}
+    loaded_tracks = {}
+
+    def get_track(track_key):
+        p = bgm_map.get(track_key) or (args.bgm if args.bgm else None)
+        if not p or not os.path.exists(p):
+            return None
+        if p not in loaded_tracks:
+            # Carve -3 dB Acoustic Voice Pocket around 2.4kHz so VO cuts through cleanly!
+            y = load_stereo(p, af="equalizer=f=2400:t=q:w=1.2:g=-3.0")
+            while len(y) < N:
+                y = np.concatenate([y, y], axis=0)
+            loaded_tracks[p] = y[:N]
+        return loaded_tracks[p]
+
+    xfade = int(SR * 0.28)
+    for beat in tl.get("beats", []):
+        m = beat.get("music", {})
+        if m.get("state") == "CUT_TO_SILENCE" or m.get("track") == "NONE":
+            continue
+        trk = get_track(m.get("track", "default"))
+        if trk is None:
+            continue
+        gain = db_to_lin(float(m.get("volume_db", -18.0)))
+        i0 = max(0, int((beat["start_s"] + beat.get("pre_silence_s", 0.0)) * SR))
+        i1 = min(N, int(beat["end_s"] * SR))
+        if i1 <= i0:
+            continue
+        seg = trk[i0:i1].copy() * gain
+        f = min(xfade, len(seg) // 3)
+        if f > 1:
+            seg[:f] *= np.linspace(0.0, 1.0, f, dtype=np.float32)[:, None]
+            seg[-f:] *= np.linspace(1.0, 0.0, f, dtype=np.float32)[:, None]
+        bgm[i0:i1] += seg
+
+    # Smooth sidechain ducking under VO (250ms release feel) + pause swells!
+    vo_mono = np.abs(vo.mean(axis=1))
+    win = int(SR * 0.22)
+    env = np.convolve(vo_mono, np.ones(win, dtype=np.float32) / win, mode="same")
+    duck = np.clip(1.0 - env * 5.0, 0.36, 1.0).astype(np.float32)[:, None]
+    bgm *= duck
 
     mix = vo + foley + hero_sfx + bgm
     pk = float(np.max(np.abs(mix))) or 1.0
