@@ -1,0 +1,29 @@
+{
+  "name": "Heavy bay warhorse",
+  "skeleton": "quadruped",
+  "species": "horse",
+  "coat_name": "bay",
+  "coat": {
+    "coat": "#6E4128",
+    "coat_sh": "#3F2416",
+    "mane": "#211714",
+    "hoof": "#2E2622",
+    "sock": [
+      "hl",
+      "hr"
+    ],
+    "blaze": true,
+    "dapple": false,
+    "feather": true,
+    "build": 1.15,
+    "leg_w": 1.18,
+    "neck_w": 1.12,
+    "dish": 0.0,
+    "tail_lift": 0.0,
+    "eye_lid": 0.42
+  },
+  "tack": {
+    "blanket": "#8E2B26",
+    "trim": "#C9A13B"
+  }
+}

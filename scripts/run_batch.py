@@ -1,4 +1,4 @@
-#!/home/azureuser/yt-studio/.venv/bin/python
+#!/usr/bin/env python3
 """Headless Batch Worker (`scripts/run_batch.py`) — Stage B Azure VM Cron Target.
 
 Processes up to N queued episodes in `episodes/` deterministically (no prompts,

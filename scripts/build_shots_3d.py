@@ -181,6 +181,6 @@ def build_napoleon_story_shots(repo_root: Path) -> dict:
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("slug", nargs="?", default="napoleon-rabbits")
-    ap.add_argument("--repo", default="/home/azureuser/yt-studio")
+    ap.add_argument("--repo", default=str(Path(__file__).resolve().parent.parent))
     args = ap.parse_args()
     build_napoleon_story_shots(Path(args.repo))

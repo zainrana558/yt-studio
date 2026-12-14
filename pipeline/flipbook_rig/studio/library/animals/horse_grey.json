@@ -1,0 +1,26 @@
+{
+  "name": "Light dappled grey",
+  "skeleton": "quadruped",
+  "species": "horse",
+  "coat_name": "grey",
+  "coat": {
+    "coat": "#CFCBC2",
+    "coat_sh": "#8F8A80",
+    "mane": "#ECEAE4",
+    "hoof": "#4A4440",
+    "sock": [],
+    "blaze": false,
+    "dapple": true,
+    "feather": false,
+    "build": 0.92,
+    "leg_w": 0.86,
+    "neck_w": 0.9,
+    "dish": 1.0,
+    "tail_lift": 0.35,
+    "eye_lid": 0.18
+  },
+  "tack": {
+    "blanket": "#2F6B6E",
+    "trim": "#C99A3B"
+  }
+}

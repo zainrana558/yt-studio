@@ -1,4 +1,4 @@
-#!/home/azureuser/yt-studio/.venv/bin/python
+#!/usr/bin/env python3
 """Phase 5 Student Benchmark Script (`scripts/bench_voice_students.py`).
 
 Renders the exact same ~15-second multi-character test script (1 whisper, 1 shock,

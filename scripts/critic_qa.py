@@ -1,4 +1,4 @@
-#!/home/azureuser/yt-studio/.venv/bin/python
+#!/usr/bin/env python3
 """Hard-Fail Critic QA (`scripts/critic_qa.py`) — Pre-Render (<3s) & Post-Render Gates.
 
 100% local, zero API keys. Saves 4 vCPU budget by catching layout, duration,

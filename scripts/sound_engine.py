@@ -1,4 +1,4 @@
-#!/home/azureuser/yt-studio/.venv/bin/python
+#!/usr/bin/env python3
 """Phase 5 Foley Spotter, Key-Locked Stereo SFX & Broadcast Mastering Engine.
 
 100% local, zero API keys, commercial-safe only (pure-Python synthesis + CC0 local packs).

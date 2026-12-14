@@ -1,0 +1,880 @@
+{
+  "id": "napoleon_rabbits_short",
+  "title": "Napoleon's Rabbit Attack (1807)",
+  "fps": 60,
+  "width": 1080,
+  "height": 1920,
+  "durationSec": 49.697,
+  "voAudio": "napoleon/vo.wav",
+  "voWords": "napoleon/vo.json",
+  "lipsyncFile": "napoleon/lipsync.json",
+  "loopSeamless": true,
+  "beats": [
+    {
+      "id": "n01_europe_map",
+      "sceneKey": "s1_hook",
+      "startSec": 0.0,
+      "endSec": 1.95,
+      "durationSec": 1.95,
+      "framing": "waistUp",
+      "emotion": "explaining",
+      "beat_type": "hook",
+      "camera_move": "pushIn",
+      "transition_in": "cut",
+      "sidekick_action": "none",
+      "sfx_cues": [
+        {
+          "cue": "bass_drop",
+          "offsetSec": 0.02,
+          "volume": 0.5
+        }
+      ],
+      "impacts": [
+        0.02
+      ],
+      "title": null,
+      "host": {
+        "gesture": "talk",
+        "x": 205,
+        "footY": 1320,
+        "scale": 0.6,
+        "flipX": false,
+        "accentGesture": "point",
+        "accentAtSec": 0.25,
+        "accentDurSec": 1.1,
+        "glanceAtSec": 0.25,
+        "glanceDurSec": 1.0,
+        "glanceX": 0.72,
+        "glanceY": -0.28
+      },
+      "sidekick": {
+        "visible": false,
+        "mood": "idle"
+      },
+      "beatIndex": 1
+    },
+    {
+      "id": "n02_battle_lost",
+      "sceneKey": "s1_hook",
+      "startSec": 1.95,
+      "endSec": 3.85,
+      "durationSec": 1.9,
+      "framing": "offscreen",
+      "emotion": "shock",
+      "beat_type": "hook",
+      "camera_move": "pullOut",
+      "transition_in": "whipPan",
+      "sidekick_action": "none",
+      "sfx_cues": [
+        {
+          "cue": "whip_whoosh",
+          "offsetSec": 0.0,
+          "volume": 0.34
+        }
+      ],
+      "impacts": [],
+      "title": null,
+      "host": {
+        "gesture": "talk",
+        "x": 205,
+        "footY": 1320,
+        "scale": 0.56,
+        "flipX": false
+      },
+      "sidekick": {
+        "visible": false,
+        "mood": "idle"
+      },
+      "beatIndex": 2
+    },
+    {
+      "id": "n03_fluffy_rabbits",
+      "sceneKey": "s1_hook",
+      "startSec": 3.85,
+      "endSec": 5.95,
+      "durationSec": 2.1,
+      "framing": "closeupBust",
+      "emotion": "shock",
+      "beat_type": "hook",
+      "camera_move": "pushIn",
+      "transition_in": "zoomPush",
+      "sidekick_action": "none",
+      "sfx_cues": [
+        {
+          "cue": "stone_crack",
+          "offsetSec": 0.9,
+          "volume": 0.52
+        }
+      ],
+      "impacts": [
+        4.75
+      ],
+      "title": null,
+      "host": {
+        "gesture": "talk",
+        "x": 540,
+        "footY": 1120,
+        "scale": 0.88,
+        "flipX": false
+      },
+      "sidekick": {
+        "visible": false,
+        "mood": "idle"
+      },
+      "beatIndex": 3
+    },
+    {
+      "id": "n04_tilsit_scroll",
+      "sceneKey": "s2_treaty",
+      "startSec": 5.95,
+      "endSec": 8.2,
+      "durationSec": 2.25,
+      "framing": "full",
+      "emotion": "explaining",
+      "beat_type": "setup",
+      "camera_move": "panRight",
+      "transition_in": "whipPan",
+      "sidekick_action": "none",
+      "sfx_cues": [
+        {
+          "cue": "whip_whoosh",
+          "offsetSec": 0.0,
+          "volume": 0.34
+        },
+        {
+          "cue": "crystal_chime",
+          "offsetSec": 0.75,
+          "volume": 0.36
+        }
+      ],
+      "impacts": [],
+      "title": null,
+      "host": {
+        "gesture": "talk",
+        "x": 845,
+        "footY": 1330,
+        "scale": 0.56,
+        "flipX": true,
+        "accentGesture": "present",
+        "accentAtSec": 6.6,
+        "accentDurSec": 1.1
+      },
+      "sidekick": {
+        "visible": false,
+        "mood": "idle"
+      },
+      "beatIndex": 4
+    },
+    {
+      "id": "n05_grand_hunt",
+      "sceneKey": "s2_treaty",
+      "startSec": 8.2,
+      "endSec": 10.45,
+      "durationSec": 2.25,
+      "framing": "waistUp",
+      "emotion": "excited",
+      "beat_type": "setup",
+      "camera_move": "pushIn",
+      "transition_in": "cut",
+      "sidekick_action": "goggleReact",
+      "sfx_cues": [],
+      "impacts": [],
+      "title": null,
+      "host": {
+        "gesture": "talk",
+        "x": 200,
+        "footY": 1320,
+        "scale": 0.6,
+        "flipX": false,
+        "glanceAtSec": 8.5,
+        "glanceDurSec": 1.0,
+        "glanceX": 0.75,
+        "glanceY": -0.25
+      },
+      "sidekick": {
+        "visible": true,
+        "mood": "smug",
+        "x": 780,
+        "y": 1010,
+        "scale": 0.85
+      },
+      "beatIndex": 5
+    },
+    {
+      "id": "n06_generals_toast",
+      "sceneKey": "s2_treaty",
+      "startSec": 10.45,
+      "endSec": 12.6,
+      "durationSec": 2.15,
+      "framing": "offscreen",
+      "emotion": "explaining",
+      "beat_type": "setup",
+      "camera_move": "pullOut",
+      "transition_in": "cut",
+      "sidekick_action": "none",
+      "sfx_cues": [
+        {
+          "cue": "crystal_chime",
+          "offsetSec": 0.45,
+          "volume": 0.34
+        }
+      ],
+      "impacts": [],
+      "title": null,
+      "host": {
+        "gesture": "talk",
+        "x": 205,
+        "footY": 1320,
+        "scale": 0.56,
+        "flipX": false
+      },
+      "sidekick": {
+        "visible": false,
+        "mood": "idle"
+      },
+      "beatIndex": 6
+    },
+    {
+      "id": "n07_berthier",
+      "sceneKey": "s3_cages",
+      "startSec": 12.6,
+      "endSec": 15.05,
+      "durationSec": 2.45,
+      "framing": "full",
+      "emotion": "explaining",
+      "beat_type": "setup",
+      "camera_move": "panLeft",
+      "transition_in": "whipPan",
+      "sidekick_action": "none",
+      "sfx_cues": [
+        {
+          "cue": "whip_whoosh",
+          "offsetSec": 0.0,
+          "volume": 0.34
+        }
+      ],
+      "impacts": [],
+      "title": null,
+      "host": {
+        "gesture": "talk",
+        "x": 200,
+        "footY": 1330,
+        "scale": 0.56,
+        "flipX": false,
+        "accentGesture": "point",
+        "accentAtSec": 13.5,
+        "accentDurSec": 1.0
+      },
+      "sidekick": {
+        "visible": false,
+        "mood": "idle"
+      },
+      "beatIndex": 7
+    },
+    {
+      "id": "n08_hundreds_cages",
+      "sceneKey": "s3_cages",
+      "startSec": 15.05,
+      "endSec": 17.35,
+      "durationSec": 2.3,
+      "framing": "offscreen",
+      "emotion": "explaining",
+      "beat_type": "setup",
+      "camera_move": "pushIn",
+      "transition_in": "zoomPush",
+      "sidekick_action": "none",
+      "sfx_cues": [
+        {
+          "cue": "riser",
+          "offsetSec": 0.3,
+          "volume": 0.38
+        }
+      ],
+      "impacts": [],
+      "title": null,
+      "host": {
+        "gesture": "talk",
+        "x": 205,
+        "footY": 1320,
+        "scale": 0.56,
+        "flipX": false
+      },
+      "sidekick": {
+        "visible": false,
+        "mood": "idle"
+      },
+      "beatIndex": 8
+    },
+    {
+      "id": "n09_grassy_field",
+      "sceneKey": "s3_cages",
+      "startSec": 17.35,
+      "endSec": 19.5,
+      "durationSec": 2.15,
+      "framing": "waistUp",
+      "emotion": "skeptical",
+      "beat_type": "setup",
+      "camera_move": "hold",
+      "transition_in": "cut",
+      "sidekick_action": "point",
+      "sfx_cues": [],
+      "impacts": [],
+      "title": null,
+      "host": {
+        "gesture": "talk",
+        "x": 845,
+        "footY": 1320,
+        "scale": 0.6,
+        "flipX": true
+      },
+      "sidekick": {
+        "visible": true,
+        "mood": "eyebrow",
+        "x": 140,
+        "y": 1010,
+        "scale": 0.85
+      },
+      "beatIndex": 9
+    },
+    {
+      "id": "n10_hilarious_mistake",
+      "sceneKey": "s4_twist",
+      "startSec": 19.5,
+      "endSec": 21.65,
+      "durationSec": 2.15,
+      "framing": "closeupBust",
+      "emotion": "smug",
+      "beat_type": "twist",
+      "camera_move": "pushIn",
+      "transition_in": "zoomPush",
+      "sidekick_action": "none",
+      "sfx_cues": [
+        {
+          "cue": "bass_drop",
+          "offsetSec": 0.85,
+          "volume": 0.65
+        }
+      ],
+      "impacts": [
+        20.35
+      ],
+      "title": null,
+      "host": {
+        "gesture": "talk",
+        "x": 540,
+        "footY": 1120,
+        "scale": 0.88,
+        "flipX": false
+      },
+      "sidekick": {
+        "visible": false,
+        "mood": "idle"
+      },
+      "beatIndex": 10
+    },
+    {
+      "id": "n11_wild_vs_tame",
+      "sceneKey": "s4_twist",
+      "startSec": 21.65,
+      "endSec": 24.05,
+      "durationSec": 2.4,
+      "framing": "offscreen",
+      "emotion": "skeptical",
+      "beat_type": "twist",
+      "camera_move": "panRight",
+      "transition_in": "cut",
+      "sidekick_action": "none",
+      "sfx_cues": [
+        {
+          "cue": "whip_whoosh",
+          "offsetSec": 0.0,
+          "volume": 0.32
+        }
+      ],
+      "impacts": [],
+      "title": null,
+      "host": {
+        "gesture": "talk",
+        "x": 205,
+        "footY": 1320,
+        "scale": 0.56,
+        "flipX": false
+      },
+      "sidekick": {
+        "visible": false,
+        "mood": "idle"
+      },
+      "beatIndex": 11
+    },
+    {
+      "id": "n12_local_farmers",
+      "sceneKey": "s4_twist",
+      "startSec": 24.05,
+      "endSec": 26.35,
+      "durationSec": 2.3,
+      "framing": "waistUp",
+      "emotion": "excited",
+      "beat_type": "twist",
+      "camera_move": "pullOut",
+      "transition_in": "cut",
+      "sidekick_action": "goggleReact",
+      "sfx_cues": [
+        {
+          "cue": "crystal_chime",
+          "offsetSec": 0.55,
+          "volume": 0.42
+        }
+      ],
+      "impacts": [],
+      "title": null,
+      "host": {
+        "gesture": "talk",
+        "x": 200,
+        "footY": 1320,
+        "scale": 0.6,
+        "flipX": false,
+        "accentGesture": "present",
+        "accentAtSec": 24.4,
+        "accentDurSec": 1.1
+      },
+      "sidekick": {
+        "visible": true,
+        "mood": "laugh",
+        "x": 780,
+        "y": 1010,
+        "scale": 0.85
+      },
+      "beatIndex": 12
+    },
+    {
+      "id": "n13_cages_open",
+      "sceneKey": "s5_charge",
+      "startSec": 26.35,
+      "endSec": 28.6,
+      "durationSec": 2.25,
+      "framing": "offscreen",
+      "emotion": "shock",
+      "beat_type": "payoff",
+      "camera_move": "pushIn",
+      "transition_in": "whipPan",
+      "sidekick_action": "none",
+      "sfx_cues": [
+        {
+          "cue": "whip_whoosh",
+          "offsetSec": 0.0,
+          "volume": 0.36
+        },
+        {
+          "cue": "stone_crack",
+          "offsetSec": 0.65,
+          "volume": 0.58
+        }
+      ],
+      "impacts": [
+        27.0
+      ],
+      "title": null,
+      "host": {
+        "gesture": "talk",
+        "x": 205,
+        "footY": 1320,
+        "scale": 0.56,
+        "flipX": false
+      },
+      "sidekick": {
+        "visible": false,
+        "mood": "idle"
+      },
+      "beatIndex": 13
+    },
+    {
+      "id": "n14_didnt_run",
+      "sceneKey": "s5_charge",
+      "startSec": 28.6,
+      "endSec": 30.85,
+      "durationSec": 2.25,
+      "framing": "full",
+      "emotion": "skeptical",
+      "beat_type": "payoff",
+      "camera_move": "hold",
+      "transition_in": "cut",
+      "sidekick_action": "dodge",
+      "sfx_cues": [],
+      "impacts": [],
+      "title": null,
+      "host": {
+        "gesture": "talk",
+        "x": 845,
+        "footY": 1330,
+        "scale": 0.56,
+        "flipX": true,
+        "glanceAtSec": 29.0,
+        "glanceDurSec": 1.0,
+        "glanceX": 0.75,
+        "glanceY": -0.25
+      },
+      "sidekick": {
+        "visible": true,
+        "mood": "shocked",
+        "x": 140,
+        "y": 1010,
+        "scale": 0.85
+      },
+      "beatIndex": 14
+    },
+    {
+      "id": "n15_charged_dinner",
+      "sceneKey": "s5_charge",
+      "startSec": 30.85,
+      "endSec": 33.3,
+      "durationSec": 2.45,
+      "framing": "offscreen",
+      "emotion": "shock",
+      "beat_type": "payoff",
+      "camera_move": "pushIn",
+      "transition_in": "zoomPush",
+      "sidekick_action": "none",
+      "sfx_cues": [
+        {
+          "cue": "bass_drop",
+          "offsetSec": 1.25,
+          "volume": 0.56
+        }
+      ],
+      "impacts": [
+        32.1
+      ],
+      "title": null,
+      "host": {
+        "gesture": "talk",
+        "x": 205,
+        "footY": 1320,
+        "scale": 0.56,
+        "flipX": false
+      },
+      "sidekick": {
+        "visible": false,
+        "mood": "idle"
+      },
+      "beatIndex": 15
+    },
+    {
+      "id": "n16_napoleon_laughed",
+      "sceneKey": "s6_swarm",
+      "startSec": 33.3,
+      "endSec": 35.6,
+      "durationSec": 2.3,
+      "framing": "waistUp",
+      "emotion": "smug",
+      "beat_type": "payoff",
+      "camera_move": "panLeft",
+      "transition_in": "whipPan",
+      "sidekick_action": "none",
+      "sfx_cues": [
+        {
+          "cue": "whip_whoosh",
+          "offsetSec": 0.0,
+          "volume": 0.34
+        }
+      ],
+      "impacts": [],
+      "title": null,
+      "host": {
+        "gesture": "talk",
+        "x": 200,
+        "footY": 1320,
+        "scale": 0.6,
+        "flipX": false,
+        "accentGesture": "count",
+        "accentAtSec": 33.8,
+        "accentDurSec": 1.1
+      },
+      "sidekick": {
+        "visible": false,
+        "mood": "idle"
+      },
+      "beatIndex": 16
+    },
+    {
+      "id": "n17_swarmed_boots",
+      "sceneKey": "s6_swarm",
+      "startSec": 35.6,
+      "endSec": 38.0,
+      "durationSec": 2.4,
+      "framing": "offscreen",
+      "emotion": "shock",
+      "beat_type": "payoff",
+      "camera_move": "pushIn",
+      "transition_in": "cut",
+      "sidekick_action": "dodge",
+      "sfx_cues": [
+        {
+          "cue": "stone_crack",
+          "offsetSec": 1.4,
+          "volume": 0.54
+        }
+      ],
+      "impacts": [
+        37.0
+      ],
+      "title": null,
+      "host": {
+        "gesture": "talk",
+        "x": 205,
+        "footY": 1320,
+        "scale": 0.56,
+        "flipX": false
+      },
+      "sidekick": {
+        "visible": true,
+        "mood": "shocked",
+        "x": 785,
+        "y": 1010,
+        "scale": 0.85
+      },
+      "beatIndex": 17
+    },
+    {
+      "id": "n18_climbed_coat",
+      "sceneKey": "s6_swarm",
+      "startSec": 38.0,
+      "endSec": 39.85,
+      "durationSec": 1.85,
+      "framing": "full",
+      "emotion": "worried",
+      "beat_type": "payoff",
+      "camera_move": "pullOut",
+      "transition_in": "cut",
+      "sidekick_action": "none",
+      "sfx_cues": [],
+      "impacts": [],
+      "title": null,
+      "host": {
+        "gesture": "talk",
+        "x": 845,
+        "footY": 1330,
+        "scale": 0.56,
+        "flipX": true,
+        "accentGesture": "point",
+        "accentAtSec": 38.4,
+        "accentDurSec": 1.0
+      },
+      "sidekick": {
+        "visible": false,
+        "mood": "idle"
+      },
+      "beatIndex": 18
+    },
+    {
+      "id": "n19_riding_crop",
+      "sceneKey": "s6_swarm",
+      "startSec": 39.85,
+      "endSec": 41.7,
+      "durationSec": 1.85,
+      "framing": "closeupBust",
+      "emotion": "shock",
+      "beat_type": "payoff",
+      "camera_move": "pushIn",
+      "transition_in": "zoomPush",
+      "sidekick_action": "none",
+      "sfx_cues": [
+        {
+          "cue": "whip_whoosh",
+          "offsetSec": 0.35,
+          "volume": 0.45
+        }
+      ],
+      "impacts": [
+        40.2
+      ],
+      "title": null,
+      "host": {
+        "gesture": "talk",
+        "x": 540,
+        "footY": 1120,
+        "scale": 0.88,
+        "flipX": false
+      },
+      "sidekick": {
+        "visible": false,
+        "mood": "idle"
+      },
+      "beatIndex": 19
+    },
+    {
+      "id": "n20_generals_fail",
+      "sceneKey": "s7_retreat",
+      "startSec": 41.7,
+      "endSec": 44.0,
+      "durationSec": 2.3,
+      "framing": "waistUp",
+      "emotion": "worried",
+      "beat_type": "loop",
+      "camera_move": "panRight",
+      "transition_in": "whipPan",
+      "sidekick_action": "dodge",
+      "sfx_cues": [
+        {
+          "cue": "whip_whoosh",
+          "offsetSec": 0.0,
+          "volume": 0.34
+        }
+      ],
+      "impacts": [],
+      "title": null,
+      "host": {
+        "gesture": "talk",
+        "x": 200,
+        "footY": 1320,
+        "scale": 0.6,
+        "flipX": false
+      },
+      "sidekick": {
+        "visible": true,
+        "mood": "laugh",
+        "x": 785,
+        "y": 1010,
+        "scale": 0.85
+      },
+      "beatIndex": 20
+    },
+    {
+      "id": "n21_furry_stampede",
+      "sceneKey": "s7_retreat",
+      "startSec": 44.0,
+      "endSec": 46.15,
+      "durationSec": 2.15,
+      "framing": "offscreen",
+      "emotion": "shock",
+      "beat_type": "loop",
+      "camera_move": "pushIn",
+      "transition_in": "cut",
+      "sidekick_action": "none",
+      "sfx_cues": [
+        {
+          "cue": "bass_drop",
+          "offsetSec": 0.3,
+          "volume": 0.55
+        }
+      ],
+      "impacts": [
+        44.3
+      ],
+      "title": null,
+      "host": {
+        "gesture": "talk",
+        "x": 205,
+        "footY": 1320,
+        "scale": 0.56,
+        "flipX": false
+      },
+      "sidekick": {
+        "visible": false,
+        "mood": "idle"
+      },
+      "beatIndex": 21
+    },
+    {
+      "id": "n22_carriage_retreat",
+      "sceneKey": "s7_retreat",
+      "startSec": 46.15,
+      "endSec": 48.2,
+      "durationSec": 2.05,
+      "framing": "full",
+      "emotion": "excited",
+      "beat_type": "loop",
+      "camera_move": "pullOut",
+      "transition_in": "cut",
+      "sidekick_action": "point",
+      "sfx_cues": [
+        {
+          "cue": "crystal_chime",
+          "offsetSec": 0.45,
+          "volume": 0.4
+        }
+      ],
+      "impacts": [],
+      "title": null,
+      "host": {
+        "gesture": "talk",
+        "x": 845,
+        "footY": 1330,
+        "scale": 0.56,
+        "flipX": true,
+        "accentGesture": "present",
+        "accentAtSec": 46.5,
+        "accentDurSec": 1.2
+      },
+      "sidekick": {
+        "visible": true,
+        "mood": "laugh",
+        "x": 140,
+        "y": 1010,
+        "scale": 0.85
+      },
+      "beatIndex": 22
+    },
+    {
+      "id": "n23_flinging_windows",
+      "sceneKey": "s7_retreat",
+      "startSec": 48.2,
+      "endSec": 49.05,
+      "durationSec": 0.85,
+      "framing": "waistUp",
+      "emotion": "smug",
+      "beat_type": "loop",
+      "camera_move": "pushIn",
+      "transition_in": "cut",
+      "sidekick_action": "none",
+      "sfx_cues": [],
+      "impacts": [],
+      "title": null,
+      "host": {
+        "gesture": "talk",
+        "x": 205,
+        "footY": 1320,
+        "scale": 0.6,
+        "flipX": false
+      },
+      "sidekick": {
+        "visible": false,
+        "mood": "idle"
+      },
+      "beatIndex": 23
+    },
+    {
+      "id": "n24_loop_outro",
+      "sceneKey": "s1_hook",
+      "startSec": 49.05,
+      "endSec": 49.697,
+      "durationSec": 0.647,
+      "framing": "offscreen",
+      "emotion": "neutral",
+      "beat_type": "loop",
+      "camera_move": "pushIn",
+      "transition_in": "whipPan",
+      "sidekick_action": "none",
+      "sfx_cues": [
+        {
+          "cue": "whip_whoosh",
+          "offsetSec": 0.0,
+          "volume": 0.34
+        }
+      ],
+      "impacts": [],
+      "title": null,
+      "host": {
+        "gesture": "talk",
+        "x": 205,
+        "footY": 1320,
+        "scale": 0.56,
+        "flipX": false
+      },
+      "sidekick": {
+        "visible": false,
+        "mood": "idle"
+      },
+      "beatIndex": 24
+    }
+  ]
+}

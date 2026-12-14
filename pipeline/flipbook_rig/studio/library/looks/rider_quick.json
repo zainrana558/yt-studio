@@ -1,0 +1,79 @@
+{
+  "name": "The quick rider",
+  "skeleton": "biped",
+  "notes": "tall and slim: narrow longer head, thin curled mustache and goatee, thin arched brows, big alert eyes, dark braid",
+  "build": {
+    "belly": 0.9,
+    "head_w": 0.9,
+    "head_h": 1.07,
+    "scale_vs_horse": 1.6,
+    "proportions": {
+      "thigh": 0.215,
+      "shin": 0.215,
+      "spine": 0.275,
+      "upper": 0.182,
+      "fore": 0.172,
+      "hip_w": 0.04,
+      "sh_w": 0.062,
+      "head_r": 0.124
+    }
+  },
+  "face": {
+    "style": "A",
+    "lid": 0.12,
+    "tweak": {
+      "rx": 0.175,
+      "ry": 0.205,
+      "pr": 0.066,
+      "lid": 0.12,
+      "brow_w": 0.06,
+      "brow_gap": 0.1,
+      "mw": 0.8
+    }
+  },
+  "colors": {
+    "shirt": "#2F6B6E",
+    "shirt_sh": "#173A3C",
+    "pants": "#3C3F52",
+    "pants_sh": "#22242F",
+    "boots": "#7A3E28",
+    "puttee": "#7A3E28",
+    "leather": "#7A5A3A",
+    "leather_sh": "#463220",
+    "brass": "#D2B25A",
+    "hair": "#1E1A1C",
+    "hair_sh": "#0E0C0D",
+    "steel": "#B5BBC0",
+    "steel_sh": "#6A7176",
+    "wrap": "#2E4E8C",
+    "wrap_sh": "#1A2D55",
+    "lacing": "#2E4E8C",
+    "sash": "#C99A3B",
+    "hat_col": "#B5BBC0",
+    "hat_sh": "#6A7176"
+  },
+  "parts": {
+    "helmet": "spiked_wrap",
+    "hair_back": "braid",
+    "facial_hair": [
+      "curled_mustache",
+      "goatee"
+    ],
+    "coat": "split_hem",
+    "armour": "lamellar",
+    "waist": "sash_knot",
+    "collar": "high_collar",
+    "shoulder": "cloth_wrap",
+    "bracer": "steel",
+    "legwear": {
+      "kind": "riding_boots",
+      "upturned_toe": true,
+      "width": 1.3,
+      "thigh": 0.042
+    }
+  },
+  "hands": {
+    "l": "lance_long",
+    "r": "buckler"
+  }
+}

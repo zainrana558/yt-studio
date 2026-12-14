@@ -1,4 +1,4 @@
-#!/home/azureuser/yt-studio/.venv/bin/python
+#!/usr/bin/env python3
 """Scene Density, Safe-Zone, Scale-Chart & 3fps Contact Sheet QA for SetDressTest15s."""
 
 from __future__ import annotations

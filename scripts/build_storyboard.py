@@ -1,4 +1,4 @@
-#!/home/azureuser/yt-studio/.venv/bin/python
+#!/usr/bin/env python3
 """Build & validate the production storyboard JSON (out/storyboard.json).
 
 Enforces strict shot grammar, fast Shorts pacing (1.2-2.6s per cut), and QA rules:

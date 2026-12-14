@@ -1,4 +1,4 @@
-#!/home/azureuser/yt-studio/.venv/bin/python
+#!/usr/bin/env python3
 """Phase 4 shot-grammar + caption QA gate (HARD FAIL). Shared by motion_qa.py and scene_density_qa.py."""
 from __future__ import annotations
 

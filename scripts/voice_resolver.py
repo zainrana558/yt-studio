@@ -1,4 +1,4 @@
-#!/home/azureuser/yt-studio/.venv/bin/python
+#!/usr/bin/env python3
 """Tag-indexed weighted voice resolver for YT-Studio Teacher-Student Voice Bank.
 
 Never hardcodes voice filenames. Resolves `(speaker, cast_profile, delivery)` against

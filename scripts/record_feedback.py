@@ -1,4 +1,4 @@
-#!/home/azureuser/yt-studio/.venv/bin/python
+#!/usr/bin/env python3
 """Record episode outcomes & QA flaws into .agent/memory/episode_history.jsonl,
 update .agent/memory/lessons_learned.md, and automatically promote any flaw tag
 seen 3+ times into a HARD QA GATE (.agent/memory/hard_qa_gates.json).

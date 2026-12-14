@@ -1,0 +1,14 @@
+{
+  "name": "Long thin lance with tassel",
+  "kind": "spear",
+  "attach": "hand",
+  "grip": 0.4,
+  "length": 2.25,
+  "shaft": "#8A6A44",
+  "shaft_w": 0.011,
+  "blade": "lance",
+  "blade_len": 0.2,
+  "tassel": "#2E4E8C",
+  "steel": "#B5BBC0",
+  "steel_sh": "#6A7176"
+}

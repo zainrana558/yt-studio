@@ -1,4 +1,4 @@
-#!/home/azureuser/yt-studio/.venv/bin/python
+#!/usr/bin/env python3
 """Phase 5 Teacher-Student Multi-Voice Line-by-Line Audio Engine (100% Local, $0, Zero API Keys).
 
 Engine priority per line:

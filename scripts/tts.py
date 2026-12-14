@@ -1,4 +1,4 @@
-#!/home/azureuser/yt-studio/.venv/bin/python
+#!/usr/bin/env python3
 """Local CPU TTS generator using Kokoro-82M + ffmpeg loudnorm (-16 LUFS, mono, 24 kHz).
 
 Usage:

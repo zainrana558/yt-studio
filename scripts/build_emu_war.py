@@ -28,7 +28,7 @@ def write_wav_pcm16(path: Path, samples: np.ndarray, sr: int = 24000) -> None:
         wf.setframerate(sr)
         wf.writeframes(pcm.tobytes())
 
-REPO = Path("/home/azureuser/yt-studio")
+REPO = Path(__file__).resolve().parent.parent
 EP = REPO / "episodes" / "emu-war"
 BUILD = EP / "build"
 LINES_DIR = BUILD / "vo_lines"

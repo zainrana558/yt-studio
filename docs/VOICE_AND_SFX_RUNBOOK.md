@@ -40,7 +40,7 @@ Merging LoRA into base Chatterbox weights adds **0% extra latency**:
 1. Put raw `.mp3`/`.wav` recordings into `/tmp/voice_raw/` on `manhwa-vm` (filename keywords auto-tag emotions: `calm`, `excited`, `curious`, `dramatic`, `chuckling`, `urgent`, `thoughtful`, `surprised`, `witty`, `explainer`).
 2. Run dataset prep:
    ```bash
-   /home/azureuser/yt-studio/.venv/bin/python pipeline/voice_turbo_lora/prep_voice_dataset.py
+   .venv/bin/python pipeline/voice_turbo_lora/prep_voice_dataset.py
    # Produces /tmp/voice_dataset.zip (clean 32kHz WAV chunks + dataset.list + emotion_refs.json)
    ```
 3. Upload `/tmp/voice_dataset.zip` and `pipeline/voice_turbo_lora/train_turbo_lora_colab.py` to a Colab L4 GPU and run:
