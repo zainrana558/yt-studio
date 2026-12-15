@@ -1,0 +1,29 @@
+{
+ "duration": 1.0,
+ "loop": true,
+ "proc": {
+  "type": "walk",
+  "hold": "port_arms"
+ },
+ "root": {
+  "speed": 0.5
+ },
+ "events": [
+  {
+   "t": 0.0,
+   "type": "plant",
+   "foot": "l"
+  },
+  {
+   "t": 0.5,
+   "type": "plant",
+   "foot": "r"
+  }
+ ],
+ "tags": [
+  "locomotion",
+  "cycle",
+  "weapon"
+ ],
+ "skeleton": "biped"
+}

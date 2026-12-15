@@ -1,0 +1,54 @@
+{
+ "skeleton": "beast",
+ "name": "Tiger",
+ "size": 1.05,
+ "body": {
+  "len": 0.8,
+  "chest_r": 0.23,
+  "hip_r": 0.19,
+  "height": 0.86,
+  "hip_height": 0.84,
+  "belly": 0.0
+ },
+ "legs": {
+  "fore": [
+   0.26,
+   0.25,
+   0.1
+  ],
+  "hind": [
+   0.27,
+   0.25,
+   0.16
+  ],
+  "w": 0.095,
+  "foot": "paw"
+ },
+ "neck": {
+  "len": 0.2,
+  "angle": 25,
+  "w": 0.17
+ },
+ "head": {
+  "r": 0.16,
+  "snout_len": 0.09,
+  "snout_r": 0.08,
+  "snout_drop": 0.03,
+  "ears": "round",
+  "ear_size": 0.7,
+  "lid": 0.4
+ },
+ "tail": {
+  "type": "thin",
+  "len": 0.65,
+  "lift": 0.25,
+  "w": 0.045
+ },
+ "coat": {
+  "base": "#D9853A",
+  "shade": "#8E4E1E",
+  "belly": "#F2E6D2",
+  "pattern": "stripes",
+  "pattern_col": "#2A1E18"
+ }
+}

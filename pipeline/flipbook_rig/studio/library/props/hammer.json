@@ -1,0 +1,42 @@
+{
+ "name": "Hammer",
+ "kind": "shape",
+ "category": "tool",
+ "hold": 90,
+ "colors": {},
+ "attach": {
+  "grip": [
+   0,
+   0
+  ],
+  "grip2": [
+   -0.048,
+   0
+  ],
+  "tip": [
+   0.30000000000000004,
+   0
+  ],
+  "mount": "belt"
+ },
+ "parts": [
+  {
+   "type": "haft",
+   "x0": -0.06,
+   "x1": 0.2,
+   "w": 0.016,
+   "color": "wood"
+  },
+  {
+   "type": "rect",
+   "x": 0.21,
+   "y": -0.01,
+   "w": 0.04,
+   "h": 0.09,
+   "r": 0.004,
+   "color": "iron"
+  }
+ ],
+ "size": 0.26,
+ "skeleton": "item"
+}

@@ -1,0 +1,515 @@
+{
+  "format": {
+    "w": 1920,
+    "h": 1080,
+    "fps": 24,
+    "frames": 240
+  },
+  "timewarp": [
+    {
+      "f": [
+        126,
+        129
+      ],
+      "rate": 0.0
+    },
+    {
+      "f": [
+        129,
+        134
+      ],
+      "rate": 0.45
+    },
+    {
+      "f": [
+        160,
+        163
+      ],
+      "rate": 0.4
+    },
+    {
+      "f": [
+        163,
+        166
+      ],
+      "rate": 0.0
+    },
+    {
+      "f": [
+        166,
+        173
+      ],
+      "rate": 0.4
+    }
+  ],
+  "lanes": [
+    {
+      "scale": 1.0,
+      "lift": 0.0
+    }
+  ],
+  "cast": {
+    "brawler": {
+      "character": "crimson_brawler",
+      "lane": 0,
+      "seed": 2
+    },
+    "striker": {
+      "character": "cobalt_striker",
+      "lane": 0,
+      "seed": 7
+    }
+  },
+  "tracks": {
+    "brawler": [
+      {
+        "t": [
+          0.0,
+          1.8333
+        ],
+        "do": "fight_stance",
+        "x": [
+          -1.1,
+          -0.78
+        ],
+        "ease": "inout",
+        "facing": 1
+      },
+      {
+        "t": [
+          1.8333,
+          3.9167
+        ],
+        "do": "jab_cross",
+        "x": [
+          -0.78,
+          -0.46
+        ],
+        "ease": "inout",
+        "facing": 1
+      },
+      {
+        "t": [
+          3.9167,
+          5.8438
+        ],
+        "do": "body_hit",
+        "x": [
+          -0.46,
+          -0.62
+        ],
+        "ease": "out",
+        "facing": 1
+      },
+      {
+        "t": [
+          5.8438,
+          7.3021
+        ],
+        "do": "stagger_ko",
+        "x": [
+          -0.62,
+          -1.18
+        ],
+        "ease": "out",
+        "facing": 1
+      },
+      {
+        "t": [
+          7.3021,
+          9.3854
+        ],
+        "do": "ko_dazed",
+        "x": -1.18,
+        "facing": 1
+      }
+    ],
+    "striker": [
+      {
+        "t": [
+          0.0,
+          1.8333
+        ],
+        "do": "fight_stance",
+        "x": [
+          1.1,
+          0.78
+        ],
+        "ease": "inout",
+        "facing": -1
+      },
+      {
+        "t": [
+          1.8333,
+          3.9167
+        ],
+        "do": "fight_stance",
+        "x": [
+          0.78,
+          0.64
+        ],
+        "ease": "inout",
+        "facing": -1
+      },
+      {
+        "t": [
+          3.9167,
+          5.8438
+        ],
+        "do": "slip_parry",
+        "x": [
+          0.64,
+          0.34
+        ],
+        "ease": "inout",
+        "facing": -1
+      },
+      {
+        "t": [
+          5.8438,
+          7.3021
+        ],
+        "do": "uppercut_ko",
+        "x": [
+          0.34,
+          0.06
+        ],
+        "ease": "inout",
+        "facing": -1
+      },
+      {
+        "t": [
+          7.3021,
+          9.3854
+        ],
+        "do": "victory",
+        "x": [
+          0.06,
+          0.36
+        ],
+        "ease": "out",
+        "facing": -1
+      }
+    ],
+    "brawler.face": [
+      {
+        "t": [
+          0.0,
+          1.8333
+        ],
+        "brow": -0.8,
+        "eyes_open": 0.85,
+        "viseme": "E",
+        "pupil_x": 0.45,
+        "pupil_y": 0.0
+      },
+      {
+        "t": [
+          1.8333,
+          3.9167
+        ],
+        "brow": -1.0,
+        "eyes_open": 0.95,
+        "viseme": "A",
+        "pupil_x": 0.55,
+        "pupil_y": 0.0
+      },
+      {
+        "t": [
+          3.9167,
+          5.0833
+        ],
+        "brow": -0.9,
+        "eyes_open": 0.9,
+        "viseme": "E",
+        "pupil_x": 0.5,
+        "pupil_y": 0.0
+      },
+      {
+        "t": [
+          5.0833,
+          5.8438
+        ],
+        "brow": 1.0,
+        "eyes_open": 1.35,
+        "viseme": "O",
+        "pupil_x": 0.4,
+        "pupil_y": 0.1
+      },
+      {
+        "t": [
+          5.8438,
+          6.4271
+        ],
+        "brow": 0.6,
+        "eyes_open": 0.45,
+        "viseme": "E",
+        "pupil_x": 0.3,
+        "pupil_y": 0.2
+      },
+      {
+        "t": [
+          6.4271,
+          7.3021
+        ],
+        "brow": 1.0,
+        "eyes_open": 1.45,
+        "viseme": "O",
+        "pupil_x": 0.15,
+        "pupil_y": -0.3
+      },
+      {
+        "t": [
+          7.3021,
+          9.3854
+        ],
+        "brow": 0.5,
+        "eyes_open": 0.55,
+        "viseme": "small",
+        "pupil_x": -0.1,
+        "pupil_y": 0.35
+      }
+    ],
+    "striker.face": [
+      {
+        "t": [
+          0.0,
+          1.8333
+        ],
+        "brow": -0.45,
+        "eyes_open": 0.7,
+        "viseme": "rest",
+        "pupil_x": -0.45,
+        "pupil_y": 0.0
+      },
+      {
+        "t": [
+          1.8333,
+          3.9167
+        ],
+        "brow": -0.5,
+        "eyes_open": 0.65,
+        "viseme": "E",
+        "pupil_x": -0.5,
+        "pupil_y": -0.05
+      },
+      {
+        "t": [
+          3.9167,
+          4.9167
+        ],
+        "brow": -0.4,
+        "eyes_open": 0.75,
+        "viseme": "rest",
+        "pupil_x": -0.55,
+        "pupil_y": 0.0
+      },
+      {
+        "t": [
+          4.9167,
+          5.8438
+        ],
+        "brow": -0.95,
+        "eyes_open": 0.88,
+        "viseme": "A",
+        "pupil_x": -0.55,
+        "pupil_y": 0.05
+      },
+      {
+        "t": [
+          5.8438,
+          6.7188
+        ],
+        "brow": -1.0,
+        "eyes_open": 0.95,
+        "viseme": "A",
+        "pupil_x": -0.5,
+        "pupil_y": -0.15
+      },
+      {
+        "t": [
+          6.7188,
+          7.3021
+        ],
+        "brow": -0.5,
+        "eyes_open": 0.72,
+        "viseme": "E",
+        "pupil_x": -0.45,
+        "pupil_y": 0.0
+      },
+      {
+        "t": [
+          7.3021,
+          9.3854
+        ],
+        "brow": -0.45,
+        "eyes_open": 0.68,
+        "viseme": "E",
+        "pupil_x": -0.4,
+        "pupil_y": 0.15
+      }
+    ]
+  },
+  "shots": [
+    {
+      "name": "01 standoff: rivals circle",
+      "f": [
+        0,
+        44
+      ],
+      "board": 20,
+      "cam": [
+        {
+          "f": 0,
+          "x": 0.0,
+          "y": 0.72,
+          "zoom": 360
+        },
+        {
+          "f": 43,
+          "x": 0.0,
+          "y": 0.74,
+          "zoom": 415
+        }
+      ]
+    },
+    {
+      "name": "02 brawler: jab-cross lunge",
+      "f": [
+        44,
+        94
+      ],
+      "board": 76,
+      "cam": [
+        {
+          "f": 44,
+          "x": -0.25,
+          "y": 0.86,
+          "zoom": 540
+        },
+        {
+          "f": 93,
+          "x": -0.1,
+          "y": 0.88,
+          "zoom": 610
+        }
+      ]
+    },
+    {
+      "name": "03 striker: slip, parry & rib hook",
+      "f": [
+        94,
+        146
+      ],
+      "board": 127,
+      "cam": [
+        {
+          "f": 94,
+          "x": 0.05,
+          "y": 0.76,
+          "zoom": 450
+        },
+        {
+          "f": 145,
+          "x": -0.08,
+          "y": 0.78,
+          "zoom": 520
+        }
+      ]
+    },
+    {
+      "name": "04 uppercut KO + hit-stop!",
+      "f": [
+        146,
+        190
+      ],
+      "board": 164,
+      "cam": [
+        {
+          "f": 146,
+          "x": -0.12,
+          "y": 0.84,
+          "zoom": 580
+        },
+        {
+          "f": 189,
+          "x": -0.28,
+          "y": 0.9,
+          "zoom": 650
+        }
+      ]
+    },
+    {
+      "name": "05 payoff: never blink first",
+      "f": [
+        190,
+        240
+      ],
+      "board": 216,
+      "cam": [
+        {
+          "f": 190,
+          "x": -0.25,
+          "y": 0.7,
+          "zoom": 430
+        },
+        {
+          "f": 239,
+          "x": -0.22,
+          "y": 0.72,
+          "zoom": 370
+        }
+      ]
+    }
+  ],
+  "fx": [
+    {
+      "t": 4.6667,
+      "do": "spark",
+      "at": "striker.l_fist",
+      "size": 0.85,
+      "shake": 0.4
+    },
+    {
+      "t": 5.25,
+      "do": "impact",
+      "at": "striker.r_fist",
+      "size": 1.15,
+      "shake": 1.0
+    },
+    {
+      "t": 5.25,
+      "do": "dust_burst",
+      "at": [
+        -0.45,
+        0.05
+      ],
+      "n": 10,
+      "size": 0.75
+    },
+    {
+      "t": 6.4771,
+      "do": "impact",
+      "at": "striker.r_fist",
+      "size": 1.55,
+      "shake": 1.6
+    },
+    {
+      "t": 6.4771,
+      "do": "spark",
+      "at": "brawler.head",
+      "size": 1.3
+    },
+    {
+      "t": 7.1354,
+      "do": "dust_burst",
+      "at": [
+        -1.15,
+        0.04
+      ],
+      "n": 14,
+      "size": 0.95,
+      "shake": 0.5
+    }
+  ]
+}

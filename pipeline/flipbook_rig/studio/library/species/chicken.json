@@ -1,0 +1,36 @@
+{
+ "skeleton": "bird",
+ "name": "Chicken (hen)",
+ "size": 0.2,
+ "body": {
+  "len": 0.5,
+  "r": 0.27
+ },
+ "head": {
+  "r": 0.12,
+  "beak": 0.08,
+  "beak_w": 0.05,
+  "comb": "small",
+  "wattle": true
+ },
+ "legs": {
+  "len": 0.3,
+  "w": 0.035
+ },
+ "tail": {
+  "type": "up",
+  "len": 0.25
+ },
+ "wing": {
+  "len": 0.5,
+  "w": 0.3,
+  "flightless": true
+ },
+ "coat": {
+  "base": "#B8743E",
+  "shade": "#7A4A22",
+  "beak": "#E0B24A",
+  "legs": "#E0B24A",
+  "comb": "#C8322A"
+ }
+}

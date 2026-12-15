@@ -1,0 +1,50 @@
+{
+ "duration": 1.0,
+ "loop": true,
+ "keys": [
+  {
+   "t": 0,
+   "pose": "dance_a",
+   "ease": "inout"
+  },
+  {
+   "t": 0.5,
+   "pose": "dance_b",
+   "ease": "inout"
+  },
+  {
+   "t": 1.0,
+   "pose": "dance_a",
+   "ease": "inout"
+  }
+ ],
+ "root": {
+  "y": [
+   [
+    0,
+    0.0
+   ],
+   [
+    0.25,
+    0.04
+   ],
+   [
+    0.5,
+    0.0
+   ],
+   [
+    0.75,
+    0.04
+   ],
+   [
+    1.0,
+    0.0
+   ]
+  ]
+ },
+ "tags": [
+  "gesture",
+  "cycle"
+ ],
+ "skeleton": "biped"
+}

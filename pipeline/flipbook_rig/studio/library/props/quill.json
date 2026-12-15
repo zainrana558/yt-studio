@@ -1,0 +1,63 @@
+{
+ "name": "Quill pen",
+ "kind": "shape",
+ "category": "prop/paper",
+ "hold": 60,
+ "attach": {
+  "grip": [
+   0,
+   0
+  ],
+  "tip": [
+   -0.03,
+   0
+  ],
+  "mount": "belt"
+ },
+ "parts": [
+  {
+   "type": "line",
+   "pts": [
+    [
+     -0.03,
+     0.0
+    ],
+    [
+     0.04,
+     0.0
+    ]
+   ],
+   "w": 0.004,
+   "color": "dark"
+  },
+  {
+   "type": "poly",
+   "smooth": true,
+   "pts": [
+    [
+     0.02,
+     0.0
+    ],
+    [
+     0.08,
+     -0.018
+    ],
+    [
+     0.16,
+     -0.012
+    ],
+    [
+     0.17,
+     0.0
+    ],
+    [
+     0.08,
+     0.008
+    ]
+   ],
+   "color": "white"
+  }
+ ],
+ "size": 0.18,
+ "skeleton": "item"
+}

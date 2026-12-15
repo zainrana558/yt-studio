@@ -92,7 +92,9 @@ class Scene:
         if self.kind[aid] == "animal":
             return M.quad_state(self.tracks[aid], s)["x"]
         mount = self.d["cast"][aid].get("mount")
-        return M.quad_state(self.tracks[mount], s)["x"] if mount else 0.0
+        if mount:
+            return M.quad_state(self.tracks[mount], s)["x"]
+        return M.foot_x(self.tracks.get(aid, []), s)
 
     def camera(self, f):
         sh = self.shot(f)
@@ -147,10 +149,15 @@ class Scene:
         cam = self.camera(f)
         self.anchors = {}
         lane_of = {}
+        lanes_used = set()
         for aid, k in self.kind.items():
             if k == "animal":
-                lane_of[aid] = self.d["cast"][aid].get("lane", 0)
-        for lane in sorted(set(lane_of.values()), reverse=True):
+                ln = self.d["cast"][aid].get("lane", 0)
+                lane_of[aid] = ln
+                lanes_used.add(ln)
+            elif not self.d["cast"][aid].get("mount"):
+                lanes_used.add(self.d["cast"][aid].get("lane", 0))
+        for lane in sorted(lanes_used, reverse=True):
             # dust behind the animals of this lane
             for aid in lane_of:
                 if lane_of[aid] == lane:
@@ -162,8 +169,10 @@ class Scene:
                 if lane_of[aid] == lane:
                     self.draw_animal(c, cs, cam, aid, s, t, lane)
             for rid, cdef in self.d["cast"].items():
-                if self.kind[rid] == "character" and lane_of.get(cdef.get("mount")) == lane:
+                if self.kind[rid] == "character" and cdef.get("mount") and lane_of.get(cdef.get("mount")) == lane:
                     self.draw_character(c, cs, cam, rid, s, t, lane)
+                elif self.kind[rid] == "character" and not cdef.get("mount") and cdef.get("lane", 0) == lane:
+                    self.draw_standing_character(c, cs, cam, rid, s, t, lane)
         self.draw_fx(c, cam, f, s)
         return col, shd, cam
 
@@ -209,6 +218,36 @@ class Scene:
             if sg["t"][0] <= s:
                 last = sg
         return last
+
+    def draw_standing_character(self, c, cs, cam, rid, s, t, lane):
+        r = self.cast[rid]
+        fs = M.foot_state(self.tracks.get(rid, []), s)
+        fc = M.face(self.tracks.get(rid + ".face", []), s)
+        (X, Y), z = self.to_screen(cam, fs["x"], 0.0, lane)
+        r.scale = z * r.look.get("scale_vs_horse", 1.6)
+        fx = fs["facing"]
+        sgn = 1 if fx >= 0 else -1
+        r.speed = abs(fs["vx"])
+        r.facing_dir = sgn
+        r.look["hide_leg"] = None
+        ch = fs["ch"]
+        pose = {k: ch[k] for k in ("lean", "head_pitch", "bob", "l_hip_sw", "r_hip_sw", "l_knee", "r_knee", "l_hip_ab", "r_hip_ab") if k in ch}
+        for k in ("brow", "eyes_open", "pupil_x", "pupil_y"):
+            pose[k] = fc[k]
+        yaw = 1.12 * fx
+        S, _, _ = r.solve(pose, yaw)
+        ik = {}
+        for side, key in (("r", "r_hand"), ("l", "l_hand")):
+            if key in ch:
+                shp = (X + S[f"{side}_sh"][0] * r.scale, Y - S[f"{side}_sh"][1] * r.scale)
+                hx, hy = ch[key]
+                ik[side] = (shp[0] + fx * hx * r.scale, shp[1] - hy * r.scale)
+        pts = r.draw(c, X, Y, t, pose, yaw, viseme=fc["viseme"], ik=ik, ground=False)
+        self.shadow(cs, X, Y + 0.01 * z, 0.34 * r.scale, 0.055 * r.scale, 0.44)
+        a = {"head": pts.get("head"), "hip": pts.get("hip"),
+             "r_fist": r.grip_pt.get("r", pts.get("r_wrist")),
+             "l_fist": r.grip_pt.get("l", pts.get("l_wrist"))}
+        self.anchors[rid] = a
 
     def draw_character(self, c, cs, cam, rid, s, t, lane):
         r = self.cast[rid]

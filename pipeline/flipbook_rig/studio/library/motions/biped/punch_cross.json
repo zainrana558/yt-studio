@@ -1,0 +1,59 @@
+{
+ "duration": 0.7,
+ "base": "guard",
+ "keys": [
+  {
+   "t": 0,
+   "pose": "guard",
+   "ease": "inout"
+  },
+  {
+   "t": 0.16,
+   "pose": "cross_wind",
+   "ease": "inout"
+  },
+  {
+   "t": 0.26,
+   "pose": "cross_out",
+   "ease": "in"
+  },
+  {
+   "t": 0.32,
+   "pose": "cross_out",
+   "ease": "inout"
+  },
+  {
+   "t": 0.7,
+   "pose": "guard",
+   "ease": "inout"
+  }
+ ],
+ "events": [
+  {
+   "t": 0.26,
+   "type": "impact",
+   "part": "l_wrist"
+  }
+ ],
+ "root": {
+  "x": [
+   [
+    0,
+    0
+   ],
+   [
+    0.26,
+    0.06
+   ],
+   [
+    0.7,
+    0.02
+   ]
+  ]
+ },
+ "tags": [
+  "fight",
+  "attack"
+ ],
+ "skeleton": "biped"
+}

@@ -1,0 +1,44 @@
+{
+ "name": "Naginata",
+ "kind": "shape",
+ "category": "weapon/pole",
+ "hold": 90,
+ "colors": {
+  "wood": "#3A2A2A"
+ },
+ "attach": {
+  "grip": [
+   0,
+   0
+  ],
+  "grip2": [
+   -0.25,
+   0
+  ],
+  "tip": [
+   0.9,
+   0
+  ],
+  "mount": "back"
+ },
+ "parts": [
+  {
+   "type": "haft",
+   "x0": -0.4,
+   "x1": 0.8,
+   "w": 0.018,
+   "color": "wood"
+  },
+  {
+   "type": "blade",
+   "x0": 0.8,
+   "x1": 1.05,
+   "w": 0.04,
+   "curve": 0.4,
+   "edge": "one",
+   "color": "steel"
+  }
+ ],
+ "size": 1.2000000000000002,
+ "skeleton": "item"
+}

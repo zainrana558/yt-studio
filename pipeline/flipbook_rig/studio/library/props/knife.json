@@ -1,0 +1,83 @@
+{
+ "name": "Knife (work or kitchen)",
+ "kind": "shape",
+ "category": "tool",
+ "hold": 90,
+ "colors": {},
+ "attach": {
+  "grip": [
+   0,
+   0
+  ],
+  "grip2": [
+   -0.048,
+   0
+  ],
+  "tip": [
+   0.135,
+   0
+  ],
+  "mount": "belt"
+ },
+ "parts": [
+  {
+   "type": "blade",
+   "x0": 0.025,
+   "x1": 0.135,
+   "w": 0.024,
+   "tip": "clip",
+   "curve": 0.0,
+   "edge": "one",
+   "fuller": false,
+   "color": "steel"
+  },
+  {
+   "type": "haft",
+   "x0": -0.06,
+   "x1": 0.012,
+   "w": 0.022,
+   "color": "leather",
+   "hilt": true
+  },
+  {
+   "type": "bands",
+   "x0": -0.06,
+   "x1": 0.0,
+   "n": 4,
+   "w": 0.022,
+   "color": "leather",
+   "hilt": true
+  }
+ ],
+ "sheath": [
+  {
+   "type": "blade",
+   "x0": 0.02,
+   "x1": 0.14,
+   "w": 0.031200000000000002,
+   "tip": "round",
+   "curve": 0.0,
+   "color": "leather"
+  },
+  {
+   "type": "rect",
+   "x": 0.04,
+   "y": 0,
+   "w": 0.03,
+   "h": 0.03432,
+   "r": 0.004,
+   "color": "brass"
+  },
+  {
+   "type": "rect",
+   "x": 0.12000000000000001,
+   "y": 0.0,
+   "w": 0.03,
+   "h": 0.02808,
+   "r": 0.006,
+   "color": "brass"
+  }
+ ],
+ "size": 0.16999999999999998,
+ "skeleton": "item"
+}

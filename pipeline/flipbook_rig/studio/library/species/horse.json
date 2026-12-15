@@ -1,32 +1,32 @@
 {
-  "name": "Horse",
-  "skeleton": "quadruped",
-  "proportions": {
-    "body_len": 0.84,
-    "hip": [
-      -0.38,
-      0.8
-    ],
-    "shoulder": [
-      0.37,
-      0.72
-    ],
-    "neck_len": 0.64,
-    "neck_angle": 44.0,
-    "head_len": 0.6,
-    "head_angle": 104.0,
-    "fore_leg": [
-      0.2,
-      0.25,
-      0.2
-    ],
-    "hind_leg": [
-      0.28,
-      0.32,
-      0.23
-    ],
-    "pastern": 0.08,
-    "saddle_h": 0.985
-  },
-  "notes": "units are withers height = 1.0. A pony, mule or donkey is this with a shorter neck and legs; a camel or dog needs these numbers plus new body or head parts."
+ "name": "Horse",
+ "skeleton": "horse",
+ "proportions": {
+  "body_len": 0.84,
+  "hip": [
+   -0.38,
+   0.8
+  ],
+  "shoulder": [
+   0.37,
+   0.72
+  ],
+  "neck_len": 0.64,
+  "neck_angle": 44.0,
+  "head_len": 0.6,
+  "head_angle": 104.0,
+  "fore_leg": [
+   0.2,
+   0.25,
+   0.2
+  ],
+  "hind_leg": [
+   0.28,
+   0.32,
+   0.23
+  ],
+  "pastern": 0.08,
+  "saddle_h": 0.985
+ },
+ "notes": "units are withers height = 1.0. A pony, mule or donkey is this with a shorter neck and legs; a camel or dog needs these numbers plus new body or head parts."
 }

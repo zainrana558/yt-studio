@@ -1,0 +1,31 @@
+{
+ "duration": 1.0,
+ "keys": [
+  {
+   "t": 0,
+   "action": "stand",
+   "extra": {}
+  },
+  {
+   "t": 0.2,
+   "action": "stand",
+   "extra": {
+    "beak_open": 1.0,
+    "head_pitch": -0.3
+   }
+  },
+  {
+   "t": 0.5,
+   "action": "stand",
+   "extra": {
+    "beak_open": 0.0
+   }
+  },
+  {
+   "t": 1.0,
+   "action": "stand",
+   "extra": {}
+  }
+ ],
+ "skeleton": "bird"
+}

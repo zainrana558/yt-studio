@@ -1,0 +1,12 @@
+{
+ "duration": 2.0,
+ "loop": true,
+ "shake": 0.004,
+ "state": {
+  "smoke": 1.0
+ },
+ "tags": [
+  "idle"
+ ],
+ "skeleton": "vehicle"
+}

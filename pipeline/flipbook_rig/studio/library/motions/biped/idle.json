@@ -1,0 +1,26 @@
+{
+ "duration": 3.0,
+ "loop": true,
+ "keys": [
+  {
+   "t": 0,
+   "pose": "stand",
+   "ease": "inout"
+  },
+  {
+   "t": 1.5,
+   "pose": "breathe",
+   "ease": "inout"
+  },
+  {
+   "t": 3.0,
+   "pose": "stand",
+   "ease": "inout"
+  }
+ ],
+ "tags": [
+  "idle",
+  "cycle"
+ ],
+ "skeleton": "biped"
+}

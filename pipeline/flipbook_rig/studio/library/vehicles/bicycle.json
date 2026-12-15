@@ -1,0 +1,247 @@
+{
+ "name": "Bicycle (1890s to today)",
+ "category": "vehicle/cycle",
+ "era": [
+  "victorian",
+  "ww1",
+  "ww2",
+  "modern"
+ ],
+ "size": [
+  1.4,
+  0.8
+ ],
+ "colors": {
+  "frame": "#2E5E8E",
+  "dark": "#2E2C28",
+  "metal": "#A9ADB0",
+  "seat": "#4A3A2E"
+ },
+ "body_pivot": [
+  0.0,
+  -0.25
+ ],
+ "attach": {
+  "seats": {
+   "rider": {
+    "at": [
+     -0.12,
+     -0.49
+    ],
+    "pose": "pedal"
+   }
+  }
+ },
+ "clips": [
+  "cycle",
+  "coast"
+ ],
+ "parts": [
+  {
+   "type": "wheel",
+   "x": -0.42,
+   "y": -0.21,
+   "r": 0.21,
+   "on": "ground_back",
+   "spokes": 12,
+   "tire": "dark",
+   "rim": "metal",
+   "rim_k": 0.9,
+   "hub": 0.025
+  },
+  {
+   "type": "wheel",
+   "x": 0.44,
+   "y": -0.21,
+   "r": 0.21,
+   "on": "ground_back",
+   "spokes": 12,
+   "tire": "dark",
+   "rim": "metal",
+   "rim_k": 0.9,
+   "hub": 0.025
+  },
+  {
+   "type": "line",
+   "pts": [
+    [
+     0.0,
+     -0.26
+    ],
+    [
+     -0.42,
+     -0.21
+    ]
+   ],
+   "w": 0.02,
+   "color": "frame"
+  },
+  {
+   "type": "line",
+   "pts": [
+    [
+     -0.11,
+     -0.45
+    ],
+    [
+     -0.42,
+     -0.21
+    ]
+   ],
+   "w": 0.018,
+   "color": "frame"
+  },
+  {
+   "type": "line",
+   "pts": [
+    [
+     0.0,
+     -0.26
+    ],
+    [
+     -0.13,
+     -0.48
+    ]
+   ],
+   "w": 0.024,
+   "color": "frame"
+  },
+  {
+   "type": "line",
+   "pts": [
+    [
+     -0.11,
+     -0.45
+    ],
+    [
+     0.3,
+     -0.5
+    ]
+   ],
+   "w": 0.024,
+   "color": "frame"
+  },
+  {
+   "type": "line",
+   "pts": [
+    [
+     0.0,
+     -0.26
+    ],
+    [
+     0.32,
+     -0.47
+    ]
+   ],
+   "w": 0.026,
+   "color": "frame"
+  },
+  {
+   "type": "line",
+   "pts": [
+    [
+     0.31,
+     -0.52
+    ],
+    [
+     0.44,
+     -0.21
+    ]
+   ],
+   "w": 0.02,
+   "color": "metal"
+  },
+  {
+   "type": "line",
+   "pts": [
+    [
+     0.3,
+     -0.5
+    ],
+    [
+     0.27,
+     -0.7
+    ]
+   ],
+   "w": 0.018,
+   "color": "metal"
+  },
+  {
+   "type": "line",
+   "pts": [
+    [
+     0.21,
+     -0.72
+    ],
+    [
+     0.3,
+     -0.7
+    ]
+   ],
+   "w": 0.02,
+   "color": "dark"
+  },
+  {
+   "type": "circle",
+   "x": 0.0,
+   "y": -0.26,
+   "r": 0.055,
+   "color": "metal",
+   "ink": 0.6
+  },
+  {
+   "type": "ellipse",
+   "x": -0.14,
+   "y": -0.495,
+   "rx": 0.075,
+   "ry": 0.022,
+   "color": "seat"
+  },
+  {
+   "type": "group",
+   "pivot": [
+    0.0,
+    -0.26
+   ],
+   "rot": "crank",
+   "on": "front",
+   "parts": [
+    {
+     "type": "line",
+     "pts": [
+      [
+       0.0,
+       -0.31
+      ],
+      [
+       0.0,
+       -0.21
+      ]
+     ],
+     "w": 0.016,
+     "color": "dark"
+    },
+    {
+     "type": "rect",
+     "x": 0.0,
+     "y": -0.31,
+     "w": 0.05,
+     "h": 0.014,
+     "r": 0.0,
+     "color": "dark"
+    },
+    {
+     "type": "rect",
+     "x": 0.0,
+     "y": -0.21,
+     "w": 0.05,
+     "h": 0.014,
+     "r": 0.0,
+     "color": "dark"
+    }
+   ]
+  }
+ ],
+ "skeleton": "vehicle",
+ "kind": "vehicle"
+}

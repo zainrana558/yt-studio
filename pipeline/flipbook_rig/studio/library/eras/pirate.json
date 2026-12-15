@@ -1,0 +1,211 @@
+{
+ "name": "Age of sail",
+ "skin": [
+  "light",
+  "medium",
+  "tan",
+  "brown",
+  "dark"
+ ],
+ "hair_tone": [
+  "dark",
+  "brown",
+  "red",
+  "grey"
+ ],
+ "palette": {
+  "cloth": [
+   "#8E2B26",
+   "#3E4A6E",
+   "#2A2424",
+   "#5B6E8C",
+   "#7A5A2E"
+  ],
+  "light": [
+   "#E6DCC6",
+   "#D8CFB8"
+  ],
+  "dark": [
+   "#2A2424",
+   "#3A3630",
+   "#4B3A2C"
+  ],
+  "metal": [
+   "#B5BBC0"
+  ],
+  "trim": [
+   "#C9A54E"
+  ],
+  "leather": [
+   "#6E4A2E",
+   "#3E3029"
+  ]
+ },
+ "roles": {
+  "captain": {
+   "bodies": [
+    "average",
+    "slim",
+    "heavy",
+    "stocky",
+    "tall",
+    "muscular"
+   ],
+   "parts": {
+    "helmet": "tricorne",
+    "hair": {
+     "pick": [
+      "long",
+      "swept",
+      "curly"
+     ]
+    },
+    "hair_back": {
+     "pick": [
+      "ponytail"
+     ],
+     "chance": 0.5
+    },
+    "facial_hair": {
+     "pick": [
+      "goatee",
+      "curled_mustache",
+      "full_beard",
+      "chinstrap"
+     ]
+    },
+    "coat": {
+     "kind": "buttons",
+     "n": 6,
+     "lapels": true
+    },
+    "waist": {
+     "pick": [
+      "sash_knot",
+      "belt_buckle"
+     ]
+    },
+    "armour": {
+     "pick": [
+      "cross_belt"
+     ],
+     "chance": 0.5
+    },
+    "legwear": "tall_boots",
+    "bracer": "cuff"
+   },
+   "colors": {
+    "shirt": "cloth",
+    "trim": "trim",
+    "sash": "cloth",
+    "pants": "dark",
+    "hat_col": "dark",
+    "boots": "leather"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "sabre",
+      "pistol",
+      "telescope"
+     ]
+    }
+   },
+   "worn": {
+    "hip_l": {
+     "pick": [
+      "sabre",
+      "pistol"
+     ],
+     "chance": 0.6
+    }
+   },
+   "skirt_len": 0.26
+  },
+  "sailor": {
+   "bodies": [
+    "average",
+    "slim",
+    "heavy",
+    "stocky",
+    "tall",
+    "muscular",
+    "woman",
+    "woman_tall"
+   ],
+   "parts": {
+    "helmet": {
+     "pick": [
+      "bandana",
+      "beanie",
+      "tricorne"
+     ],
+     "chance": 0.7
+    },
+    "hair": {
+     "pick": [
+      "crop",
+      "short",
+      "swept",
+      "curly",
+      "fringe",
+      "balding",
+      "spiky"
+     ]
+    },
+    "facial_hair": {
+     "pick": [
+      "full_beard",
+      "short_beard",
+      "stubble",
+      "goatee",
+      "chinstrap",
+      "long_beard",
+      "bushy_mustache",
+      "curled_mustache"
+     ],
+     "chance": 0.65
+    },
+    "coat": {
+     "pick": [
+      "stripes",
+      "vest",
+      "plain"
+     ]
+    },
+    "waist": {
+     "pick": [
+      "sash_knot",
+      "rope_belt"
+     ]
+    },
+    "legwear": {
+     "pick": [
+      "trousers",
+      "bare"
+     ]
+    }
+   },
+   "colors": {
+    "shirt": "light",
+    "pants": "dark",
+    "sash": "cloth",
+    "hat_col": "cloth",
+    "trim": "cloth"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "knife",
+      "sabre",
+      "bottle",
+      "bucket",
+      "map",
+      "pistol"
+     ]
+    }
+   },
+   "skirt_len": 0.1
+  }
+ }
+}

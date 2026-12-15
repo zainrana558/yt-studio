@@ -1,0 +1,306 @@
+{
+  "meta": {
+    "slug": "hand_fight_10s",
+    "aspect": "16:9",
+    "w": 1920,
+    "h": 1080,
+    "fps": 24,
+    "rhythm": "reel_fast",
+    "script": "script.json",
+    "timing": "timing.json",
+    "backend": "blender",
+    "profile": "camera_profile.json"
+  },
+  "cast": {
+    "brawler": {
+      "kind": "biped",
+      "role": "rival",
+      "want": "land one knockout swing",
+      "look": "crimson_brawler"
+    },
+    "striker": {
+      "kind": "biped",
+      "role": "lead",
+      "want": "slip and counter cleanly",
+      "look": "cobalt_striker"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "location": "Lantern-lit Night Camp",
+      "era": "timeless",
+      "time_of_day": "night",
+      "weather": "light wind, rising embers",
+      "beats": [
+        "b01",
+        "b02",
+        "b03",
+        "b04",
+        "b05"
+      ],
+      "axis": {
+        "a": "brawler",
+        "b": "striker",
+        "note": "brawler screen left, striker screen right, camera stays on side A"
+      },
+      "blocking": "brawler starts at x=-1.15, closes to x=-0.55 during exchange, staggered back to x=-1.25; striker starts at x=1.15, slips at x=0.55, steps into uppercut at x=0.35."
+    }
+  ],
+  "shots": [
+    {
+      "id": "sh01",
+      "scene": "s01",
+      "beat": "b01",
+      "lines": [
+        "l01"
+      ],
+      "t": [
+        0.0,
+        1.8
+      ],
+      "subjects": [
+        "brawler",
+        "striker"
+      ],
+      "screen": {
+        "brawler": "left",
+        "striker": "right"
+      },
+      "action": "Both fighters bounce in combat stances, circling inward beneath warm lanterns.",
+      "acting": {
+        "brawler": {
+          "emotion": "angry",
+          "look_at": "striker",
+          "body": "heavy bouncy guard"
+        },
+        "striker": {
+          "emotion": "calm",
+          "look_at": "brawler",
+          "body": "poised loose guard"
+        }
+      },
+      "camera": {
+        "size": "WS",
+        "angle": "low",
+        "side": "A",
+        "lens_mm": 34,
+        "fstop": 2.4,
+        "move": {
+          "type": "push_in",
+          "amount": 0.12
+        },
+        "frame": {
+          "look": "right"
+        }
+      },
+      "cut_in": "cut",
+      "cut_reason": "reveal",
+      "sound": "Tense drum bed + night wind.",
+      "cross_line": false,
+      "cross_reason": ""
+    },
+    {
+      "id": "sh02",
+      "scene": "s01",
+      "beat": "b02",
+      "lines": [
+        "l02"
+      ],
+      "t": [
+        1.8,
+        3.9
+      ],
+      "subjects": [
+        "brawler"
+      ],
+      "screen": {
+        "brawler": "left"
+      },
+      "action": "Brawler chambers deep and snaps a fast jab-cross right.",
+      "acting": {
+        "brawler": {
+          "emotion": "rage",
+          "look_at": "striker",
+          "body": "coil anticipation then jab-cross lunge"
+        }
+      },
+      "camera": {
+        "size": "MCU",
+        "angle": "eye",
+        "side": "A",
+        "lens_mm": 52,
+        "fstop": 2.0,
+        "move": {
+          "type": "push_in",
+          "amount": 0.14
+        },
+        "frame": {
+          "look": "right"
+        }
+      },
+      "cut_in": "cut",
+      "cut_reason": "on_action",
+      "sound": "Sharp cloth snap + double punch whoosh at 2.55s and 3.10s.",
+      "cross_line": false,
+      "cross_reason": ""
+    },
+    {
+      "id": "sh03",
+      "scene": "s01",
+      "beat": "b03",
+      "lines": [
+        "l03"
+      ],
+      "t": [
+        3.9,
+        6.1
+      ],
+      "subjects": [
+        "brawler",
+        "striker"
+      ],
+      "screen": {
+        "brawler": "left",
+        "striker": "right"
+      },
+      "action": "Striker slips under the cross, parries with a spark, and buries a counter body hook.",
+      "acting": {
+        "brawler": {
+          "emotion": "angry -> shock",
+          "look_at": "striker",
+          "body": "overextended then doubled over"
+        },
+        "striker": {
+          "emotion": "smug -> determined",
+          "look_at": "brawler",
+          "body": "slip parry and rib hook"
+        }
+      },
+      "camera": {
+        "size": "MFS",
+        "angle": "low",
+        "side": "A",
+        "lens_mm": 32,
+        "fstop": 2.2,
+        "move": {
+          "type": "truck",
+          "amount": 0.15
+        },
+        "frame": {
+          "look": "left"
+        }
+      },
+      "cut_in": "match_cut",
+      "cut_reason": "on_action",
+      "sound": "Parry slap at 4.65s + heavy body thud at 5.25s.",
+      "cross_line": false,
+      "cross_reason": ""
+    },
+    {
+      "id": "sh04",
+      "scene": "s01",
+      "beat": "b04",
+      "lines": [
+        "l04"
+      ],
+      "t": [
+        6.1,
+        7.9
+      ],
+      "subjects": [
+        "striker",
+        "brawler"
+      ],
+      "screen": {
+        "brawler": "left",
+        "striker": "right"
+      },
+      "action": "Striker coils low and blasts a rising uppercut; 2-frame hit-stop sends Brawler reeling.",
+      "acting": {
+        "striker": {
+          "emotion": "determined",
+          "look_at": "brawler",
+          "body": "deep crouch then rising uppercut"
+        },
+        "brawler": {
+          "emotion": "shock",
+          "look_at": "striker",
+          "body": "jaw snapped back, hat flying"
+        }
+      },
+      "camera": {
+        "size": "CU",
+        "angle": "dutch",
+        "side": "A",
+        "lens_mm": 58,
+        "fstop": 1.8,
+        "roll_deg": 6.0,
+        "move": {
+          "type": "push_in",
+          "amount": 0.12
+        },
+        "frame": {
+          "look": "left"
+        }
+      },
+      "cut_in": "smash_cut",
+      "cut_reason": "on_action",
+      "sound": "0.25s music silence drop -> massive KO uppercut crack at 6.80s!",
+      "cross_line": false,
+      "cross_reason": ""
+    },
+    {
+      "id": "sh05",
+      "scene": "s01",
+      "beat": "b05",
+      "lines": [
+        "l05"
+      ],
+      "t": [
+        7.9,
+        10.0
+      ],
+      "subjects": [
+        "brawler",
+        "striker"
+      ],
+      "screen": {
+        "brawler": "left",
+        "striker": "right"
+      },
+      "action": "Brawler sits dazed in the dirt with spinning stars; Striker stands tall with a calm smirk.",
+      "acting": {
+        "brawler": {
+          "emotion": "exhausted",
+          "look_at": "down",
+          "body": "dazed slump on ground"
+        },
+        "striker": {
+          "emotion": "smug",
+          "look_at": "brawler",
+          "body": "relaxed victory stance"
+        }
+      },
+      "camera": {
+        "size": "WS",
+        "angle": "low",
+        "side": "A",
+        "lens_mm": 35,
+        "fstop": 2.4,
+        "move": {
+          "type": "pull_out",
+          "amount": 0.14
+        },
+        "frame": {
+          "look": "right"
+        }
+      },
+      "cut_in": "cut",
+      "cut_reason": "reaction",
+      "sound": "Dirt thump at 8.15s + BGM swell + dry narrator punchline.",
+      "cross_line": false,
+      "cross_reason": ""
+    }
+  ]
+}

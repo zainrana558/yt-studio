@@ -276,3 +276,193 @@ def propped_pose(t):
 
 SEAT = {"lean": 0.06, "l_hip_sw": 1.05, "r_hip_sw": 1.05, "l_hip_ab": 0.32, "r_hip_ab": 0.32,
         "l_knee": 1.55, "r_knee": 1.55, "l_sh_sw": 0.35, "r_sh_sw": 0.35, "l_el": 0.9, "r_el": 0.9}
+
+# =============================================================== biped (on-foot combat & acting)
+FOOT_BASE = dict(
+    lean=0.08, head_pitch=0.0, bob=0.0,
+    l_hip_sw=-0.22, r_hip_sw=0.22, l_knee=0.28, r_knee=0.26,
+    l_hip_ab=0.08, r_hip_ab=0.08,
+    r_hand=(0.24, 0.04), l_hand=(0.16, 0.00),
+)
+
+
+def foot_x(track, s):
+    if not track:
+        return 0.0
+    _, sg = seg_at(track, s)
+    a, b = sg["t"]
+    x = sg.get("x", 0.0)
+    if isinstance(x, (int, float)):
+        return float(x)
+    u = (s - a) / max(1e-6, b - a)
+    return lerp(x[0], x[1], ease(u, sg.get("ease", "inout")))
+
+
+def foot_state(track, s):
+    """world x, facing, velocity, and pose channels for a standing biped at story time s"""
+    if not track:
+        return dict(x=0.0, vx=0.0, facing=1.0, ch=dict(FOOT_BASE))
+    i, sg = seg_at(track, s)
+    x = foot_x(track, s)
+    a, b = sg["t"]
+    dt = 1 / 48
+    vx = (foot_x(track, min(b, s + dt)) - foot_x(track, max(a, s - dt))) / (min(b, s + dt) - max(a, s - dt) + 1e-9)
+    facing = float(sg.get("facing", 1.0))
+    u = clamp((s - a) / max(1e-6, b - a))
+    cur = dict(FOOT_BASE)
+    cur.update(ON_FOOT[sg.get("do", "fight_stance")](u, sg, s))
+    if i > 0 and s - a < BLEND:
+        prev_sg = track[i - 1]
+        prev = dict(FOOT_BASE)
+        prev.update(ON_FOOT[prev_sg.get("do", "fight_stance")](1.0, prev_sg, prev_sg["t"][1]))
+        cur = _mix(prev, cur, ss((s - a) / BLEND))
+    return dict(x=x, vx=vx, facing=facing, ch=cur)
+
+
+def foot_stance(u, p, s):
+    b = math.sin(s * 9.5)
+    return dict(
+        lean=0.12 + 0.04 * math.cos(s * 4.8),
+        bob=-0.025 + 0.014 * b,
+        l_hip_sw=-0.26 - 0.05 * b, r_hip_sw=0.28 + 0.05 * b,
+        l_knee=0.35 + 0.08 * b, r_knee=0.32 + 0.08 * b,
+        r_hand=(0.24 + 0.02 * b, 0.06 + 0.025 * b),
+        l_hand=(0.17 - 0.015 * b, 0.02 - 0.02 * b),
+    )
+
+
+def foot_jab_cross(u, p, s):
+    # Anticipation -> snappy lead jab -> deep coil -> heavy rear cross -> recover
+    if u < 0.22:
+        k = _env(u, 0.0, 0.22)
+        return dict(lean=lerp(0.12, -0.14, k), bob=-0.04 * k,
+                    l_hip_sw=-0.30, r_hip_sw=0.32, l_knee=0.45, r_knee=0.42,
+                    r_hand=(lerp(0.22, -0.06, k), lerp(0.05, -0.02, k)),
+                    l_hand=(0.20, 0.06))
+    if u < 0.42:
+        k = _env(u, 0.22, 0.34) * (1 - 0.4 * _env(u, 0.36, 0.42))
+        return dict(lean=lerp(-0.10, 0.28, k), bob=-0.03,
+                    l_hip_sw=-0.42 * k - 0.20, r_hip_sw=0.42 * k + 0.20, l_knee=0.36, r_knee=0.32,
+                    l_hand=(lerp(0.20, 0.56, k), lerp(0.06, 0.08, k)),
+                    r_hand=(0.06, 0.02))
+    if u < 0.56:
+        k = _env(u, 0.42, 0.56)
+        return dict(lean=lerp(0.22, -0.20, k), bob=-0.05 * k,
+                    l_hip_sw=-0.28, r_hip_sw=0.36, l_knee=0.48, r_knee=0.50,
+                    r_hand=(lerp(0.06, -0.14, k), lerp(0.02, -0.04, k)),
+                    l_hand=(0.18, 0.05))
+    k = _env(u, 0.56, 0.70)
+    r = _env(u, 0.80, 1.0)
+    ext = k * (1 - r)
+    return dict(lean=lerp(-0.20, 0.38, k) * (1 - r) + 0.12 * r, bob=-0.03,
+                l_hip_sw=-0.48 * ext - 0.22, r_hip_sw=0.48 * ext + 0.22, l_knee=0.42, r_knee=0.30,
+                r_hand=(lerp(-0.14, 0.62, k) * (1 - r) + 0.24 * r, lerp(-0.04, 0.06, k) * (1 - r) + 0.05 * r),
+                l_hand=(0.14, 0.04), head_pitch=0.10 * ext)
+
+
+def foot_slip_parry(u, p, s):
+    # Duck/slip under incoming punch -> parry deflect -> crouch coil -> explosive rib hook!
+    if u < 0.28:
+        k = _env(u, 0.0, 0.22)
+        return dict(lean=lerp(0.10, -0.26, k), head_pitch=0.15 * k, bob=-0.07 * k,
+                    l_hip_sw=-0.34, r_hip_sw=0.34, l_knee=0.62 * k + 0.28, r_knee=0.58 * k + 0.28,
+                    r_hand=(0.24, 0.14 * k + 0.06), l_hand=(0.20, 0.08))
+    if u < 0.50:
+        k = _env(u, 0.28, 0.42)
+        return dict(lean=lerp(-0.26, 0.12, k), bob=-0.04,
+                    l_hip_sw=-0.32, r_hip_sw=0.34, l_knee=0.48, r_knee=0.44,
+                    l_hand=(lerp(0.20, 0.46, k), lerp(0.08, 0.24, k)),
+                    r_hand=(-0.06, -0.06))
+    if u < 0.62:
+        k = _env(u, 0.50, 0.62)
+        return dict(lean=lerp(0.12, -0.16, k), bob=-0.06 * k - 0.03,
+                    l_hip_sw=-0.36, r_hip_sw=0.38, l_knee=0.60, r_knee=0.56,
+                    r_hand=(lerp(-0.06, -0.12, k), lerp(-0.06, -0.14, k)),
+                    l_hand=(0.20, 0.08))
+    k = _env(u, 0.62, 0.76)
+    r = _env(u, 0.86, 1.0)
+    ext = k * (1 - r)
+    return dict(lean=lerp(-0.16, 0.36, k) * (1 - r) + 0.12 * r, bob=-0.02,
+                l_hip_sw=-0.46 * ext - 0.22, r_hip_sw=0.46 * ext + 0.22, l_knee=0.38, r_knee=0.32,
+                r_hand=(lerp(-0.12, 0.60, k) * (1 - r) + 0.24 * r, lerp(-0.14, -0.02, k) * (1 - r) + 0.05 * r),
+                l_hand=(0.16, 0.10))
+
+
+def foot_body_hit(u, p, s):
+    # Overextended -> caught in ribs, doubles over in shock
+    if u < 0.52:
+        return dict(lean=0.32, bob=-0.02, l_hip_sw=-0.40, r_hip_sw=0.40, l_knee=0.36, r_knee=0.30,
+                    r_hand=(0.50, 0.04), l_hand=(0.16, 0.04))
+    k = _env(u, 0.52, 0.68)
+    return dict(lean=lerp(0.32, -0.22, k), head_pitch=0.35 * k, bob=-0.08 * k,
+                l_hip_sw=-0.26, r_hip_sw=0.28, l_knee=0.58 * k + 0.32, r_knee=0.52 * k + 0.30,
+                r_hand=(lerp(0.50, 0.06, k), lerp(0.04, -0.18, k)),
+                l_hand=(lerp(0.16, 0.08, k), lerp(0.04, -0.16, k)))
+
+
+def foot_uppercut_ko(u, p, s):
+    # Deep low crouch coil -> explosive skyward uppercut arc -> hit-stop hold -> heroic settle
+    if u < 0.30:
+        k = _env(u, 0.0, 0.30)
+        return dict(lean=lerp(0.08, -0.20, k), head_pitch=0.10 * k, bob=-0.10 * k,
+                    l_hip_sw=-0.40, r_hip_sw=0.42, l_knee=0.72 * k + 0.30, r_knee=0.68 * k + 0.30,
+                    r_hand=(lerp(0.20, -0.08, k), lerp(0.04, -0.24, k)),
+                    l_hand=(0.18, 0.06))
+    k = _env(u, 0.30, 0.46)
+    r = _env(u, 0.72, 1.0)
+    ext = k * (1 - r)
+    return dict(lean=lerp(-0.20, 0.28, k) * (1 - r) + 0.08 * r,
+                head_pitch=lerp(0.10, -0.22, k) * (1 - r),
+                bob=lerp(-0.10, 0.0, k) * (1 - r),
+                l_hip_sw=-0.46 * ext - 0.22, r_hip_sw=0.46 * ext + 0.22,
+                l_knee=lerp(0.95, 0.16, k) * (1 - r) + 0.28 * r,
+                r_knee=lerp(0.90, 0.14, k) * (1 - r) + 0.26 * r,
+                r_hand=(lerp(-0.08, 0.48, k) * (1 - r) + 0.22 * r, lerp(-0.24, 0.42, k) * (1 - r) + 0.04 * r),
+                l_hand=(0.10, -0.06))
+
+
+def foot_stagger_ko(u, p, s):
+    # Winded -> jaw snapped back -> knees buckle into a bent-knee fall (never a plank!)
+    if u < 0.36:
+        return dict(lean=-0.16, head_pitch=0.25, bob=-0.06,
+                    l_hip_sw=-0.24, r_hip_sw=0.24, l_knee=0.52, r_knee=0.48,
+                    r_hand=(0.06, -0.16), l_hand=(0.08, -0.14))
+    if u < 0.62:
+        k = _env(u, 0.36, 0.48)
+        return dict(lean=lerp(-0.16, -0.52, k), head_pitch=lerp(0.25, -0.45, k), bob=-0.01 * k,
+                    l_hip_sw=-0.38 * k - 0.20, r_hip_sw=0.45 * k + 0.20, l_knee=0.35, r_knee=0.55,
+                    r_hand=(-0.18 * k, 0.30 * k), l_hand=(0.24 * k, 0.28 * k))
+    k = _env(u, 0.62, 1.0)
+    return dict(lean=lerp(-0.52, -0.28, k), head_pitch=lerp(-0.45, 0.28, k), bob=lerp(0.04, -0.24, k),
+                l_hip_sw=lerp(-0.58, 0.55, k), r_hip_sw=lerp(0.65, 0.35, k),
+                l_knee=lerp(0.35, 1.35, k), r_knee=lerp(0.55, 1.15, k),
+                r_hand=(lerp(-0.18, -0.20, k), lerp(0.30, -0.28, k)),
+                l_hand=(lerp(0.24, 0.22, k), lerp(0.28, -0.26, k)))
+
+
+def foot_ko_dazed(u, p, s):
+    wob = math.sin(s * 4.5)
+    return dict(lean=-0.24 + 0.08 * wob, head_pitch=0.30 + 0.06 * math.cos(s * 4.5), bob=-0.25,
+                l_hip_sw=0.58, r_hip_sw=0.36, l_knee=1.40, r_knee=1.20,
+                r_hand=(-0.22, -0.28), l_hand=(0.24, -0.26))
+
+
+def foot_victory(u, p, s):
+    k = _env(u, 0.0, 0.5)
+    return dict(lean=lerp(0.10, -0.04, k), head_pitch=-0.06 * k, bob=0.01 * math.sin(s * 3.5),
+                l_hip_sw=-0.18, r_hip_sw=0.20, l_knee=0.18, r_knee=0.16,
+                r_hand=(lerp(0.24, 0.14, k), lerp(0.05, -0.20, k)),
+                l_hand=(lerp(0.18, -0.10, k), lerp(0.02, -0.18, k)))
+
+
+ON_FOOT = dict(
+    fight_stance=foot_stance,
+    jab_cross=foot_jab_cross,
+    slip_parry=foot_slip_parry,
+    body_hit=foot_body_hit,
+    uppercut_ko=foot_uppercut_ko,
+    stagger_ko=foot_stagger_ko,
+    ko_dazed=foot_ko_dazed,
+    victory=foot_victory,
+)
+

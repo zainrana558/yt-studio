@@ -1,0 +1,27 @@
+{
+ "duration": 2.0,
+ "channels": {
+  "elevation": [
+   [
+    0,
+    0
+   ],
+   [
+    0.8,
+    14
+   ],
+   [
+    1.4,
+    14
+   ],
+   [
+    2.0,
+    4
+   ]
+  ]
+ },
+ "tags": [
+  "fight"
+ ],
+ "skeleton": "vehicle"
+}

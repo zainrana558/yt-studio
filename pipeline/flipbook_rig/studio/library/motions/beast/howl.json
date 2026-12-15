@@ -1,0 +1,36 @@
+{
+ "duration": 2.0,
+ "keys": [
+  {
+   "t": 0,
+   "gait": "stand",
+   "extra": {}
+  },
+  {
+   "t": 0.5,
+   "gait": "stand",
+   "extra": {
+    "sit": 0.6,
+    "head_pitch": -0.9,
+    "jaw": 0.8
+   }
+  },
+  {
+   "t": 1.5,
+   "gait": "stand",
+   "extra": {
+    "sit": 0.6,
+    "head_pitch": -1.0,
+    "jaw": 1.0
+   }
+  },
+  {
+   "t": 2.0,
+   "gait": "stand",
+   "extra": {
+    "sit": 0.6
+   }
+  }
+ ],
+ "skeleton": "beast"
+}

@@ -1,0 +1,29 @@
+{
+ "duration": 1.4,
+ "keys": [
+  {
+   "t": 0,
+   "pose": "stand",
+   "ease": "inout"
+  },
+  {
+   "t": 0.3,
+   "pose": "salute",
+   "ease": "out"
+  },
+  {
+   "t": 1.1,
+   "pose": "salute",
+   "ease": "inout"
+  },
+  {
+   "t": 1.4,
+   "pose": "stand",
+   "ease": "inout"
+  }
+ ],
+ "tags": [
+  "gesture"
+ ],
+ "skeleton": "biped"
+}

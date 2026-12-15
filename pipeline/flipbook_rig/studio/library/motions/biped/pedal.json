@@ -1,0 +1,28 @@
+{
+ "duration": 0.8,
+ "loop": true,
+ "lock_feet": false,
+ "keys": [
+  {
+   "t": 0,
+   "pose": "pedal_a",
+   "ease": "inout"
+  },
+  {
+   "t": 0.4,
+   "pose": "pedal_b",
+   "ease": "inout"
+  },
+  {
+   "t": 0.8,
+   "pose": "pedal_a",
+   "ease": "inout"
+  }
+ ],
+ "tags": [
+  "vehicle",
+  "cycle"
+ ],
+ "note": "a bicycle rider: put the hips on the seat (vehicle seat pose pedal)",
+ "skeleton": "biped"
+}

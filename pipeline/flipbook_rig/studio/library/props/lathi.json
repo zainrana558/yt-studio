@@ -1,0 +1,43 @@
+{
+ "name": "Lathi (long bamboo staff)",
+ "kind": "shape",
+ "category": "weapon/staff",
+ "hold": 90,
+ "colors": {
+  "wood": "#B89A5E"
+ },
+ "attach": {
+  "grip": [
+   0,
+   0
+  ],
+  "grip2": [
+   -0.25,
+   0
+  ],
+  "tip": [
+   1.0,
+   0
+  ],
+  "mount": "back"
+ },
+ "parts": [
+  {
+   "type": "haft",
+   "x0": -0.45,
+   "x1": 0.9,
+   "w": 0.018,
+   "color": "wood"
+  },
+  {
+   "type": "bands",
+   "x0": 0.1,
+   "x1": 0.85,
+   "n": 5,
+   "w": 0.02,
+   "color": "wood"
+  }
+ ],
+ "size": 1.35,
+ "skeleton": "item"
+}

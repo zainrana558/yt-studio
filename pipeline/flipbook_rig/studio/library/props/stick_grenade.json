@@ -1,0 +1,40 @@
+{
+ "name": "Stick grenade (WW1, WW2)",
+ "kind": "shape",
+ "category": "weapon/thrown",
+ "hold": 90,
+ "attach": {
+  "grip": [
+   0,
+   0
+  ],
+  "tip": [
+   0.22,
+   0
+  ],
+  "mount": "belt"
+ },
+ "parts": [
+  {
+   "type": "haft",
+   "x0": -0.05,
+   "x1": 0.14,
+   "w": 0.018,
+   "color": "wood"
+  },
+  {
+   "type": "rect",
+   "x": 0.18,
+   "y": 0.0,
+   "w": 0.08,
+   "h": 0.05,
+   "r": 0.008,
+   "color": "olive"
+  }
+ ],
+ "colors": {
+  "olive": "#5E6448"
+ },
+ "size": 0.26,
+ "skeleton": "item"
+}

@@ -1,0 +1,36 @@
+{
+ "duration": 1.2,
+ "loop": true,
+ "keys": [
+  {
+   "t": 0,
+   "pose": "pull",
+   "ease": "inout"
+  },
+  {
+   "t": 0.6,
+   "pose": {
+    "use": "pull",
+    "lean": -17.2,
+    "l_knee": 22.9
+   },
+   "ease": "inout"
+  },
+  {
+   "t": 1.2,
+   "pose": "pull",
+   "ease": "inout"
+  }
+ ],
+ "root": {
+  "speed": -0.18
+ },
+ "gait": {
+  "type": "pull"
+ },
+ "tags": [
+  "work",
+  "cycle"
+ ],
+ "skeleton": "biped"
+}

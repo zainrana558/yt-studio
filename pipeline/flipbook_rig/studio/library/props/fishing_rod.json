@@ -1,0 +1,56 @@
+{
+ "name": "Fishing rod",
+ "kind": "shape",
+ "category": "tool",
+ "hold": 90,
+ "colors": {},
+ "attach": {
+  "grip": [
+   0,
+   0
+  ],
+  "grip2": [
+   -0.12,
+   0
+  ],
+  "tip": [
+   1.1,
+   0
+  ],
+  "mount": "back"
+ },
+ "parts": [
+  {
+   "type": "haft",
+   "x0": -0.15,
+   "x1": 1.0,
+   "w": 0.01,
+   "color": "wood"
+  },
+  {
+   "type": "line",
+   "pts": [
+    [
+     1.0,
+     0.0
+    ],
+    [
+     0.98,
+     0.3
+    ]
+   ],
+   "w": 0.002,
+   "color": "dark",
+   "ink": 0
+  },
+  {
+   "type": "circle",
+   "x": 0.06,
+   "y": 0.025,
+   "r": 0.02,
+   "color": "iron"
+  }
+ ],
+ "size": 1.15,
+ "skeleton": "item"
+}

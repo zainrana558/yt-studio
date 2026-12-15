@@ -1,0 +1,49 @@
+{
+ "duration": 1.5,
+ "keys": [
+  {
+   "t": 0,
+   "pose": "flat",
+   "ease": "inout"
+  },
+  {
+   "t": 0.5,
+   "pose": {
+    "use": "sit_ground",
+    "eyes_open": 1.0
+   },
+   "ease": "inout"
+  },
+  {
+   "t": 1.0,
+   "pose": "kneel",
+   "ease": "inout"
+  },
+  {
+   "t": 1.5,
+   "pose": "stand",
+   "ease": "inout"
+  }
+ ],
+ "root": {
+  "rot": [
+   [
+    0,
+    -88
+   ],
+   [
+    0.5,
+    0
+   ],
+   [
+    1.5,
+    0
+   ]
+  ]
+ },
+ "tags": [
+  "body"
+ ],
+ "note": "from lying on the back (the end of fall_back or knockdown)",
+ "skeleton": "biped"
+}

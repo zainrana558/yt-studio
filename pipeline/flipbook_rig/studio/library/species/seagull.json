@@ -1,0 +1,35 @@
+{
+ "skeleton": "bird",
+ "name": "Seagull",
+ "size": 0.18,
+ "body": {
+  "len": 0.55,
+  "r": 0.21
+ },
+ "head": {
+  "r": 0.12,
+  "beak": 0.13,
+  "beak_w": 0.05,
+  "beak_curve": 0.25
+ },
+ "legs": {
+  "len": 0.2,
+  "w": 0.025,
+  "webbed": true
+ },
+ "tail": {
+  "type": "fan",
+  "len": 0.16
+ },
+ "wing": {
+  "len": 0.8,
+  "w": 0.28
+ },
+ "coat": {
+  "base": "#F2F0EA",
+  "shade": "#A8AAB0",
+  "beak": "#E8C23A",
+  "legs": "#E0A060",
+  "wing": "#9AA0AA"
+ }
+}

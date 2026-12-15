@@ -1,0 +1,16 @@
+{
+  "subjects": {
+    "brawler": {
+      "height_u": 1.82,
+      "ground_u": 0.0,
+      "x_u": -0.75,
+      "landmarks": "landmarks_big_head"
+    },
+    "striker": {
+      "height_u": 1.78,
+      "ground_u": 0.0,
+      "x_u": 0.75,
+      "landmarks": "landmarks_big_head"
+    }
+  }
+}

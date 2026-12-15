@@ -1,0 +1,57 @@
+{
+ "skeleton": "beast",
+ "name": "Zebra",
+ "size": 0.95,
+ "body": {
+  "len": 0.66,
+  "chest_r": 0.22,
+  "hip_r": 0.21,
+  "height": 0.85,
+  "hip_height": 0.85,
+  "belly": 0.03
+ },
+ "legs": {
+  "fore": [
+   0.27,
+   0.28,
+   0.12
+  ],
+  "hind": [
+   0.28,
+   0.27,
+   0.18
+  ],
+  "w": 0.065,
+  "foot": "hoof"
+ },
+ "neck": {
+  "len": 0.32,
+  "angle": 45,
+  "w": 0.14,
+  "mane_neck": 0.7
+ },
+ "head": {
+  "r": 0.12,
+  "snout_len": 0.22,
+  "snout_r": 0.07,
+  "snout_drop": 0.05,
+  "ears": "pointy",
+  "ear_size": 1.1,
+  "angle": -35,
+  "mane_neck": 0.7
+ },
+ "tail": {
+  "type": "tuft",
+  "len": 0.45,
+  "lift": -0.05,
+  "w": 0.03
+ },
+ "coat": {
+  "base": "#F2EEE6",
+  "shade": "#A8A29A",
+  "pattern": "stripes",
+  "pattern_col": "#1E1C1C",
+  "mane": "#1E1C1C",
+  "nose": "#2A2626"
+ }
+}

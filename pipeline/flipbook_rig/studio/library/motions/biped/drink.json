@@ -1,0 +1,32 @@
+{
+ "duration": 2.0,
+ "keys": [
+  {
+   "t": 0,
+   "pose": "stand",
+   "ease": "inout"
+  },
+  {
+   "t": 0.5,
+   "pose": "drink",
+   "ease": "inout"
+  },
+  {
+   "t": 1.4,
+   "pose": {
+    "use": "drink",
+    "head_pitch": -34.4
+   },
+   "ease": "inout"
+  },
+  {
+   "t": 2.0,
+   "pose": "stand",
+   "ease": "inout"
+  }
+ ],
+ "tags": [
+  "gesture"
+ ],
+ "skeleton": "biped"
+}

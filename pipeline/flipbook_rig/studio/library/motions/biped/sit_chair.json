@@ -1,0 +1,31 @@
+{
+ "duration": 1.2,
+ "keys": [
+  {
+   "t": 0,
+   "pose": "stand",
+   "ease": "inout"
+  },
+  {
+   "t": 0.5,
+   "pose": "sit_lower",
+   "ease": "inout"
+  },
+  {
+   "t": 1.2,
+   "pose": "sit_chair",
+   "ease": "out"
+  }
+ ],
+ "hold_end": true,
+ "lock_feet": false,
+ "set": {
+  "item": "chair",
+  "under": "hip"
+ },
+ "tags": [
+  "body"
+ ],
+ "note": "seat height about 0.27 body heights; 'set' names the chair drawn under the hips (a stool, crate or barrel works too)",
+ "skeleton": "biped"
+}

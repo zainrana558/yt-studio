@@ -1,0 +1,199 @@
+{
+ "name": "Ancient Persia (Achaemenid)",
+ "skin": [
+  "medium",
+  "tan",
+  "light"
+ ],
+ "hair_tone": [
+  "dark"
+ ],
+ "palette": {
+  "purple": [
+   "#5A2E6E",
+   "#4E2A5E"
+  ],
+  "saffron": [
+   "#D8A040",
+   "#C98E3A"
+  ],
+  "white": [
+   "#EFE9DC"
+  ],
+  "blue": [
+   "#2E4A8E",
+   "#3A5A9E"
+  ],
+  "gold": [
+   "#D2A93E",
+   "#E0B84A"
+  ],
+  "leather": [
+   "#7A5D42"
+  ],
+  "bronze": [
+   "#B9853F",
+   "#C08A3E"
+  ]
+ },
+ "roles": {
+  "immortal": {
+   "bodies": [
+    "muscular",
+    "average",
+    "tall"
+   ],
+   "parts": {
+    "helmet": {
+     "pick": [
+      "headscarf",
+      "turban"
+     ]
+    },
+    "hair": "short",
+    "facial_hair": {
+     "pick": [
+      "full_beard",
+      "long_beard"
+     ]
+    },
+    "armour": {
+     "pick": [
+      "scale_vest"
+     ],
+     "chance": 0.6
+    },
+    "coat": {
+     "kind": "robe_trim"
+    },
+    "waist": "sash_knot",
+    "legwear": "trousers",
+    "back": {
+     "pick": [
+      "quiver"
+     ],
+     "chance": 0.4
+    }
+   },
+   "colors": {
+    "shirt": "saffron",
+    "trim": "blue",
+    "sash": "blue",
+    "pants": "purple",
+    "hat_col": "white",
+    "wrap": "white",
+    "steel": "bronze",
+    "leather": "leather"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "spear_leaf",
+      "bow_recurve"
+     ],
+     "w": [
+      3,
+      1
+     ]
+    },
+    "l": {
+     "pick": [
+      "dhal"
+     ],
+     "chance": 0.5
+    }
+   },
+   "worn": {
+    "hip_l": "akinakes"
+   },
+   "skirt_len": 0.3
+  },
+  "king": {
+   "bodies": [
+    "average",
+    "tall",
+    "heavy"
+   ],
+   "parts": {
+    "helmet": {
+     "kind": "tall_crown"
+    },
+    "hair": "long",
+    "facial_hair": "long_beard",
+    "coat": {
+     "kind": "robe_trim",
+     "wrap": true
+    },
+    "collar": "high_collar",
+    "waist": "sash_knot",
+    "legwear": "sandals",
+    "back": "cape"
+   },
+   "colors": {
+    "shirt": "purple",
+    "trim": "gold",
+    "sash": "gold",
+    "pants": "purple",
+    "cloak": "purple",
+    "brass": "gold"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "staff",
+      "scroll"
+     ]
+    }
+   },
+   "skirt_len": 0.5
+  },
+  "archer": {
+   "bodies": [
+    "average",
+    "slim",
+    "heavy",
+    "stocky",
+    "tall",
+    "muscular"
+   ],
+   "parts": {
+    "helmet": {
+     "pick": [
+      "turban",
+      "headscarf"
+     ]
+    },
+    "hair": "short",
+    "facial_hair": {
+     "pick": [
+      "full_beard",
+      "short_beard"
+     ]
+    },
+    "coat": "plain",
+    "waist": "belt_buckle",
+    "legwear": "trousers",
+    "back": "quiver"
+   },
+   "colors": {
+    "shirt": "blue",
+    "pants": "saffron",
+    "hat_col": "white",
+    "wrap": "white",
+    "leather": "leather"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "bow_recurve",
+      "sling"
+     ]
+    }
+   },
+   "worn": {
+    "hip_l": "akinakes"
+   },
+   "skirt_len": 0.16
+  }
+ }
+}

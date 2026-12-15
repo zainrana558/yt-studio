@@ -1,0 +1,547 @@
+{
+ "name": "Modern day",
+ "skin": [
+  "light",
+  "medium",
+  "tan",
+  "brown",
+  "dark"
+ ],
+ "hair_tone": [
+  "dark",
+  "brown",
+  "fair",
+  "red",
+  "grey"
+ ],
+ "palette": {
+  "cloth": [
+   "#3E4A6E",
+   "#8E2B26",
+   "#3E6A42",
+   "#C99A3B",
+   "#5B6E8C",
+   "#2A2424",
+   "#D8CFB8"
+  ],
+  "denim": [
+   "#3E4A6E",
+   "#4A5A7E",
+   "#2E3A5A"
+  ],
+  "camo": [
+   "#5E6340",
+   "#686446",
+   "#545A3C"
+  ],
+  "gear": [
+   "#4E4C3A",
+   "#5A5440",
+   "#3E4236"
+  ],
+  "navy": [
+   "#26324A",
+   "#2E3A5A"
+  ],
+  "light": [
+   "#EFE6D2",
+   "#E6DCC6"
+  ],
+  "dark": [
+   "#2A2424"
+  ],
+  "white": [
+   "#F2EFE8",
+   "#E8EEF0"
+  ],
+  "scrubs": [
+   "#4E8A9E",
+   "#5A7AA8",
+   "#4E8A6A"
+  ],
+  "hivis": [
+   "#E8C82E",
+   "#E0782A"
+  ],
+  "hard": [
+   "#E8B82E",
+   "#F2EFE8",
+   "#E0782A"
+  ],
+  "fire": [
+   "#2A2A2C",
+   "#3A3632"
+  ],
+  "firehat": [
+   "#B3322B",
+   "#E8B82E",
+   "#2A2A2C"
+  ]
+ },
+ "roles": {
+  "civilian": {
+   "bodies": [
+    "average",
+    "slim",
+    "heavy",
+    "stocky",
+    "tall",
+    "muscular",
+    "woman",
+    "woman_tall",
+    "elder",
+    "youth",
+    "child"
+   ],
+   "parts": {
+    "helmet": {
+     "pick": [
+      "beanie",
+      "flat_cap"
+     ],
+     "chance": 0.25
+    },
+    "hair": {
+     "pick": [
+      "crop",
+      "short",
+      "swept",
+      "curly",
+      "afro",
+      "bob",
+      "long",
+      "spiky",
+      "fringe",
+      "balding"
+     ]
+    },
+    "hair_back": {
+     "pick": [
+      "ponytail",
+      "bun"
+     ],
+     "chance": 0.2
+    },
+    "facial_hair": {
+     "pick": [
+      "stubble",
+      "short_beard",
+      "goatee"
+     ],
+     "chance": 0.35
+    },
+    "coat": {
+     "pick": [
+      "plain",
+      "stripes",
+      {
+       "kind": "buttons",
+       "n": 4
+      },
+      "vest"
+     ]
+    },
+    "legwear": "trousers",
+    "collar": {
+     "pick": [
+      "high_collar"
+     ],
+     "chance": 0.15
+    }
+   },
+   "colors": {
+    "shirt": "cloth",
+    "pants": "denim",
+    "hat_col": "cloth"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "book",
+      "cup",
+      "bottle",
+      "bucket",
+      "broom",
+      "map",
+      "phone",
+      "camera"
+     ],
+     "chance": 0.45
+    }
+   },
+   "skirt_len": 0.06
+  },
+  "soldier": {
+   "bodies": [
+    "average",
+    "slim",
+    "heavy",
+    "stocky",
+    "tall",
+    "muscular",
+    "woman",
+    "woman_tall"
+   ],
+   "parts": {
+    "helmet": {
+     "pick": [
+      {
+       "kind": "combat_helmet"
+      },
+      "beret",
+      "beanie"
+     ],
+     "w": [
+      4,
+      1,
+      1
+     ]
+    },
+    "hair": "crop",
+    "hair_back": {
+     "pick": [
+      "bun"
+     ],
+     "chance": 0.15
+    },
+    "facial_hair": {
+     "pick": [
+      "stubble"
+     ],
+     "chance": 0.3
+    },
+    "armour": "plate_carrier",
+    "coat": "plain",
+    "waist": "belt_buckle",
+    "legwear": "tall_boots",
+    "back": {
+     "pick": [
+      "pack"
+     ],
+     "chance": 0.6
+    }
+   },
+   "colors": {
+    "shirt": "camo",
+    "pants": "camo",
+    "hat_col": "camo",
+    "steel": "gear",
+    "boots": "dark"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "assault_rifle",
+      "smg",
+      "machine_gun",
+      "rocket_launcher",
+      "radio"
+     ],
+     "w": [
+      5,
+      2,
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   "worn": {
+    "hip_l": {
+     "pick": [
+      "grenade",
+      "flashlight"
+     ],
+     "chance": 0.5
+    }
+   },
+   "skirt_len": 0.06,
+   "hair_tone": [
+    "dark",
+    "brown",
+    "fair"
+   ]
+  },
+  "police": {
+   "bodies": [
+    "average",
+    "slim",
+    "heavy",
+    "stocky",
+    "tall",
+    "muscular",
+    "woman",
+    "woman_tall"
+   ],
+   "parts": {
+    "helmet": {
+     "pick": [
+      {
+       "kind": "peaked_cap"
+      }
+     ],
+     "chance": 0.7
+    },
+    "hair": {
+     "pick": [
+      "crop",
+      "short",
+      "bob"
+     ]
+    },
+    "hair_back": {
+     "pick": [
+      "bun"
+     ],
+     "chance": 0.2
+    },
+    "coat": {
+     "kind": "buttons",
+     "n": 5
+    },
+    "waist": "belt_buckle",
+    "legwear": "trousers"
+   },
+   "colors": {
+    "shirt": "navy",
+    "pants": "navy",
+    "hat_col": "navy",
+    "boots": "dark"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "flashlight",
+      "radio",
+      "pistol"
+     ],
+     "chance": 0.6
+    }
+   },
+   "skirt_len": 0.06
+  },
+  "doctor": {
+   "bodies": [
+    "average",
+    "slim",
+    "heavy",
+    "stocky",
+    "tall",
+    "muscular",
+    "woman",
+    "woman_tall",
+    "elder"
+   ],
+   "parts": {
+    "hair": {
+     "pick": [
+      "short",
+      "swept",
+      "bob",
+      "crop",
+      "balding",
+      "curly"
+     ]
+    },
+    "hair_back": {
+     "pick": [
+      "bun",
+      "ponytail"
+     ],
+     "chance": 0.3
+    },
+    "facial_hair": {
+     "pick": [
+      "short_beard",
+      "stubble"
+     ],
+     "chance": 0.25
+    },
+    "coat": {
+     "kind": "buttons",
+     "n": 4
+    },
+    "collar": "high_collar",
+    "legwear": "trousers"
+   },
+   "colors": {
+    "shirt": "white",
+    "pants": "scrubs"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "clipboard",
+      "briefcase",
+      "phone"
+     ],
+     "chance": 0.6
+    }
+   },
+   "skirt_len": 0.24
+  },
+  "firefighter": {
+   "bodies": [
+    "average",
+    "slim",
+    "heavy",
+    "stocky",
+    "tall",
+    "muscular",
+    "woman",
+    "woman_tall"
+   ],
+   "parts": {
+    "helmet": {
+     "kind": "fire_helmet"
+    },
+    "hair": "crop",
+    "coat": "stripes",
+    "waist": "belt_buckle",
+    "legwear": "tall_boots",
+    "back": {
+     "pick": [
+      "pack"
+     ],
+     "chance": 0.3
+    }
+   },
+   "colors": {
+    "shirt": "fire",
+    "pants": "fire",
+    "hat_col": "firehat",
+    "boots": "dark",
+    "cloth2": "hivis"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "fire_extinguisher",
+      "axe_wood",
+      "flashlight",
+      "megaphone"
+     ]
+    }
+   },
+   "skirt_len": 0.12
+  },
+  "builder": {
+   "bodies": [
+    "average",
+    "slim",
+    "heavy",
+    "stocky",
+    "tall",
+    "muscular",
+    "woman",
+    "woman_tall"
+   ],
+   "parts": {
+    "helmet": {
+     "kind": "hard_hat"
+    },
+    "hair": {
+     "pick": [
+      "crop",
+      "short"
+     ]
+    },
+    "facial_hair": {
+     "pick": [
+      "stubble",
+      "short_beard",
+      "bushy_mustache"
+     ],
+     "chance": 0.4
+    },
+    "coat": "vest",
+    "waist": "belt_buckle",
+    "legwear": "tall_boots"
+   },
+   "colors": {
+    "shirt": "cloth",
+    "pants": "denim",
+    "hat_col": "hard",
+    "boots": "dark",
+    "cloth2": "hivis"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "hammer",
+      "shovel",
+      "pickaxe",
+      "bucket",
+      "clipboard"
+     ]
+    }
+   },
+   "skirt_len": 0.06
+  },
+  "reporter": {
+   "bodies": [
+    "average",
+    "slim",
+    "heavy",
+    "stocky",
+    "tall",
+    "muscular",
+    "woman",
+    "woman_tall"
+   ],
+   "parts": {
+    "helmet": {
+     "pick": [
+      "flat_cap"
+     ],
+     "chance": 0.2
+    },
+    "hair": {
+     "pick": [
+      "short",
+      "swept",
+      "bob",
+      "long",
+      "curly"
+     ]
+    },
+    "hair_back": {
+     "pick": [
+      "ponytail"
+     ],
+     "chance": 0.2
+    },
+    "coat": {
+     "pick": [
+      "vest",
+      "plain"
+     ]
+    },
+    "legwear": "trousers"
+   },
+   "colors": {
+    "shirt": "cloth",
+    "pants": "denim",
+    "hat_col": "cloth"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "camera",
+      "phone",
+      "book"
+     ]
+    }
+   },
+   "worn": {
+    "hip_l": {
+     "pick": [
+      "satchel"
+     ],
+     "chance": 0.4
+    }
+   },
+   "skirt_len": 0.06
+  }
+ }
+}

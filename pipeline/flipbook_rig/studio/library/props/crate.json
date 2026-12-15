@@ -1,0 +1,59 @@
+{
+ "name": "Wooden crate (supplies, cargo)",
+ "kind": "shape",
+ "category": "set/container",
+ "hold": 0,
+ "set": true,
+ "attach": {
+  "grip": [
+   0,
+   0
+  ]
+ },
+ "parts": [
+  {
+   "type": "rect",
+   "x": 0.0,
+   "y": -0.15,
+   "w": 0.34,
+   "h": 0.3,
+   "r": 0.01,
+   "color": "wood"
+  },
+  {
+   "type": "line",
+   "pts": [
+    [
+     -0.14,
+     -0.04
+    ],
+    [
+     0.14,
+     -0.26
+    ]
+   ],
+   "w": 0.03,
+   "color": "wood_dark"
+  },
+  {
+   "type": "rect",
+   "x": 0.0,
+   "y": -0.28,
+   "w": 0.34,
+   "h": 0.04,
+   "color": "wood_dark",
+   "ink": 0.6
+  },
+  {
+   "type": "rect",
+   "x": 0.0,
+   "y": -0.02,
+   "w": 0.34,
+   "h": 0.04,
+   "color": "wood_dark",
+   "ink": 0.6
+  }
+ ],
+ "size": 0.35,
+ "skeleton": "item"
+}

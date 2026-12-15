@@ -1,0 +1,65 @@
+{
+ "duration": 0.8,
+ "keys": [
+  {
+   "t": 0,
+   "pose": {
+    "use": "weapon_ready",
+    "r_grip": 29.8
+   },
+   "ease": "inout"
+  },
+  {
+   "t": 0.25,
+   "pose": "thrust_back",
+   "ease": "inout"
+  },
+  {
+   "t": 0.36,
+   "pose": "thrust_out",
+   "ease": "in"
+  },
+  {
+   "t": 0.5,
+   "pose": "thrust_out",
+   "ease": "inout"
+  },
+  {
+   "t": 0.8,
+   "pose": {
+    "use": "weapon_ready",
+    "r_grip": 29.8
+   },
+   "ease": "inout"
+  }
+ ],
+ "events": [
+  {
+   "t": 0.36,
+   "type": "impact",
+   "part": "r_wrist"
+  }
+ ],
+ "root": {
+  "x": [
+   [
+    0,
+    0
+   ],
+   [
+    0.36,
+    0.14
+   ],
+   [
+    0.8,
+    0.1
+   ]
+  ]
+ },
+ "tags": [
+  "fight",
+  "attack",
+  "weapon"
+ ],
+ "skeleton": "biped"
+}

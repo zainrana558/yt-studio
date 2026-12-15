@@ -1,0 +1,101 @@
+{
+ "name": "Akinakes (Persian short sword)",
+ "kind": "shape",
+ "category": "weapon/blade",
+ "hold": 90,
+ "colors": {},
+ "attach": {
+  "grip": [
+   0,
+   0
+  ],
+  "grip2": [
+   -0.05600000000000001,
+   0
+  ],
+  "tip": [
+   0.265,
+   0
+  ],
+  "mount": "hip"
+ },
+ "parts": [
+  {
+   "type": "blade",
+   "x0": 0.025,
+   "x1": 0.265,
+   "w": 0.04,
+   "tip": "point",
+   "curve": 0.0,
+   "edge": "both",
+   "fuller": true,
+   "color": "steel"
+  },
+  {
+   "type": "haft",
+   "x0": -0.07,
+   "x1": 0.012,
+   "w": 0.022,
+   "color": "leather",
+   "hilt": true
+  },
+  {
+   "type": "bands",
+   "x0": -0.07,
+   "x1": 0.0,
+   "n": 4,
+   "w": 0.022,
+   "color": "leather",
+   "hilt": true
+  },
+  {
+   "type": "rect",
+   "x": 0.02,
+   "y": 0,
+   "w": 0.016,
+   "h": 0.075,
+   "r": 0.006,
+   "color": "brass",
+   "hilt": true
+  },
+  {
+   "type": "circle",
+   "x": -0.082,
+   "y": 0,
+   "r": 0.02,
+   "color": "brass",
+   "hilt": true
+  }
+ ],
+ "sheath": [
+  {
+   "type": "blade",
+   "x0": 0.02,
+   "x1": 0.27,
+   "w": 0.052000000000000005,
+   "tip": "round",
+   "curve": 0.0,
+   "color": "leather"
+  },
+  {
+   "type": "rect",
+   "x": 0.04,
+   "y": 0,
+   "w": 0.03,
+   "h": 0.05720000000000001,
+   "r": 0.004,
+   "color": "brass"
+  },
+  {
+   "type": "rect",
+   "x": 0.25,
+   "y": 0.0,
+   "w": 0.03,
+   "h": 0.04680000000000001,
+   "r": 0.006,
+   "color": "brass"
+  }
+ ],
+ "size": 0.31,
+ "skeleton": "item"
+}

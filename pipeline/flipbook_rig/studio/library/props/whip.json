@@ -1,0 +1,55 @@
+{
+ "name": "Whip (drover, lion tamer)",
+ "kind": "shape",
+ "category": "tool",
+ "hold": 90,
+ "attach": {
+  "grip": [
+   0,
+   0
+  ],
+  "tip": [
+   0.5,
+   0.1
+  ],
+  "mount": "belt"
+ },
+ "parts": [
+  {
+   "type": "haft",
+   "x0": -0.06,
+   "x1": 0.1,
+   "w": 0.018,
+   "color": "leather"
+  },
+  {
+   "type": "line",
+   "pts": [
+    [
+     0.1,
+     0.0
+    ],
+    [
+     0.25,
+     0.04
+    ],
+    [
+     0.38,
+     0.12
+    ],
+    [
+     0.48,
+     0.1
+    ],
+    [
+     0.55,
+     0.05
+    ]
+   ],
+   "w": 0.007,
+   "color": "leather"
+  }
+ ],
+ "size": 0.55,
+ "skeleton": "item"
+}

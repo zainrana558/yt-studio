@@ -244,6 +244,19 @@ class Character:
         hoff = head_r * pr.get("head_lift", 0.92)
         head_c = (neck[0], neck[1] + 0.02 + math.sin(hl) * hoff, neck[2] + math.cos(hl) * hoff)
         J["head"] = head_c
+        # chest twist (yaw of the shoulders against the hips) and side bend (roll), about the hip.
+        # Upper-body joints turn together, so a punch can rotate the chest into it.
+        tw, tl = P.get("twist", 0.0), P.get("tilt", 0.0)
+        if tw or tl:
+            ct, st_ = math.cos(tw), math.sin(tw)
+            cl, sl = math.cos(tl), math.sin(tl)
+            for k in list(J):
+                if k == "neck" or k == "head" or k.endswith(("_sh", "_elbow", "_wrist")):
+                    lat, fwd, up = J[k]
+                    lat, fwd = lat * ct - fwd * st_, lat * st_ + fwd * ct      # turn about the vertical
+                    up0 = up - hip_h
+                    lat, up0 = lat * cl - up0 * sl, lat * sl + up0 * cl       # roll about the forward axis
+                    J[k] = (lat, fwd, up0 + hip_h)
         S = {}
         for k, v in J.items():
             x, y, d = self.project(v, yaw)

@@ -1,0 +1,64 @@
+{
+ "name": "Pickaxe",
+ "kind": "shape",
+ "category": "tool",
+ "hold": 90,
+ "colors": {},
+ "attach": {
+  "grip": [
+   0,
+   0
+  ],
+  "grip2": [
+   -0.08000000000000002,
+   0
+  ],
+  "tip": [
+   0.6,
+   0
+  ],
+  "mount": "back"
+ },
+ "parts": [
+  {
+   "type": "haft",
+   "x0": -0.1,
+   "x1": 0.5,
+   "w": 0.018,
+   "color": "wood"
+  },
+  {
+   "type": "poly",
+   "smooth": true,
+   "pts": [
+    [
+     0.5,
+     -0.2
+    ],
+    [
+     0.54,
+     -0.05
+    ],
+    [
+     0.56,
+     0.05
+    ],
+    [
+     0.5,
+     0.2
+    ],
+    [
+     0.49,
+     0.03
+    ],
+    [
+     0.49,
+     -0.03
+    ]
+   ],
+   "color": "iron"
+  }
+ ],
+ "size": 0.6,
+ "skeleton": "item"
+}

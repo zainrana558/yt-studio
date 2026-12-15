@@ -1,0 +1,29 @@
+{
+ "duration": 2.0,
+ "loop": true,
+ "bob": [
+  0.04,
+  2.0,
+  1.5
+ ],
+ "root": {
+  "y": [
+   [
+    0,
+    1.0
+   ],
+   [
+    2.0,
+    1.0
+   ]
+  ]
+ },
+ "state": {
+  "prop": 20
+ },
+ "tags": [
+  "idle",
+  "air"
+ ],
+ "skeleton": "vehicle"
+}

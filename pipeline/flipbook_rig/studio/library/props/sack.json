@@ -1,0 +1,55 @@
+{
+ "name": "Sack",
+ "kind": "shape",
+ "category": "prop/container",
+ "hold": 90,
+ "attach": {
+  "grip": [
+   0,
+   0
+  ],
+  "mount": "back"
+ },
+ "parts": [
+  {
+   "type": "poly",
+   "smooth": true,
+   "pts": [
+    [
+     0.0,
+     -0.02
+    ],
+    [
+     0.08,
+     -0.1
+    ],
+    [
+     0.24,
+     -0.09
+    ],
+    [
+     0.28,
+     0.0
+    ],
+    [
+     0.24,
+     0.09
+    ],
+    [
+     0.08,
+     0.1
+    ],
+    [
+     0.0,
+     0.02
+    ]
+   ],
+   "color": "rope"
+  }
+ ],
+ "colors": {
+  "rope": "#B89C6E"
+ },
+ "size": 0.28,
+ "skeleton": "item"
+}

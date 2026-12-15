@@ -1,0 +1,41 @@
+{
+ "name": "Simple spear",
+ "kind": "shape",
+ "category": "weapon/pole",
+ "hold": 90,
+ "colors": {},
+ "attach": {
+  "grip": [
+   0,
+   0
+  ],
+  "grip2": [
+   -0.25,
+   0
+  ],
+  "tip": [
+   0.95,
+   0
+  ],
+  "mount": "back"
+ },
+ "parts": [
+  {
+   "type": "haft",
+   "x0": -0.4,
+   "x1": 0.85,
+   "w": 0.018,
+   "color": "wood"
+  },
+  {
+   "type": "blade",
+   "x0": 0.82,
+   "x1": 0.98,
+   "w": 0.04,
+   "tip": "point",
+   "color": "steel"
+  }
+ ],
+ "size": 1.25,
+ "skeleton": "item"
+}

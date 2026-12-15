@@ -1,0 +1,34 @@
+{
+ "skeleton": "bird",
+ "name": "Crow",
+ "size": 0.16,
+ "body": {
+  "len": 0.5,
+  "r": 0.2
+ },
+ "head": {
+  "r": 0.13,
+  "beak": 0.17,
+  "beak_w": 0.06,
+  "beak_curve": 0.1
+ },
+ "legs": {
+  "len": 0.28,
+  "w": 0.025
+ },
+ "tail": {
+  "type": "fan",
+  "len": 0.35
+ },
+ "wing": {
+  "len": 0.75,
+  "w": 0.3
+ },
+ "coat": {
+  "base": "#2E2C32",
+  "shade": "#16151A",
+  "beak": "#2A2828",
+  "legs": "#2A2828",
+  "belly": "#3A3840"
+ }
+}

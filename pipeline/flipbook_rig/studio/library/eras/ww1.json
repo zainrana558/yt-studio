@@ -1,0 +1,232 @@
+{
+ "name": "First World War",
+ "skin": [
+  "light",
+  "medium",
+  "tan",
+  "brown"
+ ],
+ "hair_tone": [
+  "dark",
+  "brown",
+  "fair"
+ ],
+ "palette": {
+  "khaki": [
+   "#9C9273",
+   "#8A8264",
+   "#A59C7C"
+  ],
+  "field_grey": [
+   "#7A7E6E",
+   "#6E7262"
+  ],
+  "horizon": [
+   "#7E8EA2",
+   "#8C9AAC"
+  ],
+  "dark": [
+   "#5E5C45",
+   "#4B3A2C"
+  ],
+  "web": [
+   "#5D5C47",
+   "#77705A"
+  ],
+  "steel": [
+   "#5E5D45",
+   "#6A6E62"
+  ],
+  "leather": [
+   "#7A5D42"
+  ]
+ },
+ "roles": {
+  "tommy": {
+   "bodies": [
+    "average",
+    "slim",
+    "heavy",
+    "stocky",
+    "tall",
+    "muscular"
+   ],
+   "parts": {
+    "helmet": {
+     "pick": [
+      {
+       "kind": "pot_helm"
+      },
+      "flat_cap",
+      "kepi"
+     ],
+     "w": [
+      4,
+      1,
+      1
+     ]
+    },
+    "hair": "crop",
+    "facial_hair": {
+     "pick": [
+      "bushy_mustache",
+      "stubble"
+     ],
+     "chance": 0.4
+    },
+    "coat": {
+     "kind": "buttons",
+     "n": 4
+    },
+    "armour": "cross_belt",
+    "waist": "belt_buckle",
+    "legwear": "puttees",
+    "back": {
+     "pick": [
+      "pack"
+     ],
+     "chance": 0.7
+    }
+   },
+   "colors": {
+    "shirt": "khaki",
+    "pants": "khaki",
+    "puttee": "web",
+    "hat_col": "steel",
+    "leather": "leather"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "rifle_bayonet",
+      "rifle",
+      "shovel",
+      "pistol"
+     ],
+     "w": [
+      4,
+      3,
+      1,
+      1
+     ]
+    }
+   },
+   "worn": {
+    "hip_l": {
+     "pick": [
+      "canteen"
+     ],
+     "chance": 0.5
+    }
+   },
+   "skirt_len": 0.1
+  },
+  "german": {
+   "bodies": [
+    "average",
+    "slim",
+    "heavy",
+    "stocky",
+    "tall",
+    "muscular"
+   ],
+   "parts": {
+    "helmet": {
+     "pick": [
+      {
+       "kind": "pot_helm"
+      },
+      "kepi"
+     ],
+     "w": [
+      3,
+      1
+     ]
+    },
+    "hair": "crop",
+    "facial_hair": {
+     "pick": [
+      "bushy_mustache",
+      "curled_mustache"
+     ],
+     "chance": 0.4
+    },
+    "coat": {
+     "kind": "buttons",
+     "n": 6
+    },
+    "armour": "cross_belt",
+    "waist": "belt_buckle",
+    "legwear": "tall_boots",
+    "back": {
+     "pick": [
+      "pack"
+     ],
+     "chance": 0.6
+    }
+   },
+   "colors": {
+    "shirt": "field_grey",
+    "pants": "field_grey",
+    "hat_col": "steel",
+    "boots": "dark",
+    "leather": "leather"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "rifle_bayonet",
+      "rifle"
+     ]
+    }
+   },
+   "skirt_len": 0.12
+  },
+  "poilu": {
+   "bodies": [
+    "average",
+    "slim",
+    "heavy",
+    "stocky",
+    "tall",
+    "muscular"
+   ],
+   "parts": {
+    "helmet": {
+     "kind": "pot_helm"
+    },
+    "hair": "crop",
+    "facial_hair": {
+     "pick": [
+      "bushy_mustache",
+      "full_beard",
+      "stubble"
+     ]
+    },
+    "coat": {
+     "kind": "buttons",
+     "n": 6
+    },
+    "armour": "cross_belt",
+    "legwear": "puttees",
+    "back": {
+     "pick": [
+      "pack"
+     ],
+     "chance": 0.6
+    }
+   },
+   "colors": {
+    "shirt": "horizon",
+    "pants": "horizon",
+    "puttee": "horizon",
+    "hat_col": "horizon",
+    "leather": "leather"
+   },
+   "hands": {
+    "r": "rifle_bayonet"
+   },
+   "skirt_len": 0.22
+  }
+ }
+}

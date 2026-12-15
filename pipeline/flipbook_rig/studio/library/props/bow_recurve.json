@@ -1,0 +1,41 @@
+{
+ "name": "Composite recurve bow (steppe, Mughal)",
+ "kind": "shape",
+ "category": "weapon/ranged",
+ "hold": 0,
+ "attach": {
+  "grip": [
+   0,
+   0
+  ],
+  "tip": [
+   0.3,
+   0
+  ],
+  "mount": "hip"
+ },
+ "parts": [
+  {
+   "type": "bow",
+   "len": 0.55,
+   "depth": 0.09,
+   "w": 0.016,
+   "color": "wood",
+   "pull": 0.26
+  },
+  {
+   "type": "rect",
+   "x": 0.0,
+   "y": 0,
+   "w": 0.02,
+   "h": 0.06,
+   "r": 0.005,
+   "color": "leather"
+  }
+ ],
+ "colors": {
+  "wood": "#6B3A26"
+ },
+ "size": 0.55,
+ "skeleton": "item"
+}

@@ -1,0 +1,203 @@
+{
+ "name": "Aztec empire (1400s to 1500s)",
+ "skin": [
+  "tan",
+  "brown",
+  "medium"
+ ],
+ "hair_tone": [
+  "dark"
+ ],
+ "palette": {
+  "cotton": [
+   "#EFE6D2",
+   "#E6DCC6"
+  ],
+  "red": [
+   "#A8302A",
+   "#B84030"
+  ],
+  "teal": [
+   "#2E8A82",
+   "#3A7A8E"
+  ],
+  "gold": [
+   "#D2A93E",
+   "#C99A3B"
+  ],
+  "jaguar": [
+   "#D8AA5C",
+   "#C99A4E"
+  ],
+  "dark": [
+   "#2A2424"
+  ],
+  "leather": [
+   "#7A5D42",
+   "#8A6A48"
+  ]
+ },
+ "roles": {
+  "eagle_warrior": {
+   "bodies": [
+    "muscular",
+    "average",
+    "tall"
+   ],
+   "parts": {
+    "helmet": {
+     "kind": "feather_crown"
+    },
+    "hair": "short",
+    "armour": {
+     "pick": [
+      "lamellar"
+     ],
+     "chance": 0.3
+    },
+    "coat": {
+     "kind": "quilted"
+    },
+    "waist": "sash_knot",
+    "legwear": "sandals",
+    "bracer": "cuff",
+    "shoulder": {
+     "pick": [
+      "cloth_wrap"
+     ],
+     "chance": 0.4
+    }
+   },
+   "colors": {
+    "shirt": "cotton",
+    "pants": "cotton",
+    "sash": "red",
+    "trim": "teal",
+    "leather": "leather",
+    "steel": "gold"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "macuahuitl",
+      "atlatl_dart",
+      "spear_leaf"
+     ],
+     "w": [
+      3,
+      1,
+      1
+     ]
+    },
+    "l": {
+     "pick": [
+      "buckler",
+      "dhal"
+     ]
+    }
+   },
+   "skirt_len": 0.16,
+   "note": "quilted cotton armour (ichcahuipilli), obsidian club"
+  },
+  "priest": {
+   "bodies": [
+    "average",
+    "heavy",
+    "elder"
+   ],
+   "parts": {
+    "helmet": {
+     "pick": [
+      {
+       "kind": "feather_crown"
+      }
+     ],
+     "chance": 0.5
+    },
+    "hair": {
+     "pick": [
+      "long",
+      "topknot"
+     ]
+    },
+    "coat": {
+     "kind": "robe_trim",
+     "wrap": true
+    },
+    "waist": "sash_knot",
+    "legwear": "sandals"
+   },
+   "colors": {
+    "shirt": "dark",
+    "trim": "red",
+    "sash": "gold",
+    "pants": "dark"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "staff",
+      "oil_lamp",
+      "scroll",
+      "hand_drum"
+     ]
+    }
+   },
+   "skirt_len": 0.4
+  },
+  "farmer": {
+   "bodies": [
+    "average",
+    "slim",
+    "heavy",
+    "stocky",
+    "tall",
+    "muscular",
+    "woman",
+    "woman_tall",
+    "child",
+    "elder"
+   ],
+   "parts": {
+    "hair": {
+     "pick": [
+      "short",
+      "crop",
+      "long",
+      "bob"
+     ]
+    },
+    "coat": {
+     "pick": [
+      "plain",
+      "sash_diag"
+     ]
+    },
+    "waist": "rope_belt",
+    "legwear": {
+     "pick": [
+      "sandals",
+      "bare"
+     ]
+    }
+   },
+   "colors": {
+    "shirt": "cotton",
+    "pants": "cotton",
+    "sash": "teal"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "basket",
+      "gourd",
+      "pickaxe",
+      "sack",
+      "bowl"
+     ]
+    }
+   },
+   "skirt_len": 0.2
+  }
+ }
+}

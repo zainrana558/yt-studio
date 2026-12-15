@@ -1,0 +1,44 @@
+{
+ "duration": 3.0,
+ "loop": true,
+ "keys": [
+  {
+   "t": 0,
+   "gait": "stand",
+   "extra": {
+    "graze": 0.0
+   }
+  },
+  {
+   "t": 0.8,
+   "gait": "stand",
+   "extra": {
+    "graze": 1.0
+   }
+  },
+  {
+   "t": 1.4,
+   "gait": "stand",
+   "extra": {
+    "graze": 0.9,
+    "jaw": 0.6
+   }
+  },
+  {
+   "t": 2.2,
+   "gait": "stand",
+   "extra": {
+    "graze": 1.0,
+    "jaw": 0.0
+   }
+  },
+  {
+   "t": 3.0,
+   "gait": "stand",
+   "extra": {
+    "graze": 0.0
+   }
+  }
+ ],
+ "skeleton": "beast"
+}

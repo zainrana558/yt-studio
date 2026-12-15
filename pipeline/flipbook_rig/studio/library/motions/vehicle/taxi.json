@@ -1,0 +1,28 @@
+{
+ "duration": 1.0,
+ "loop": true,
+ "shake": 0.006,
+ "root": {
+  "speed": 0.7
+ },
+ "state": {
+  "prop": 9
+ },
+ "channels": {
+  "pitch": [
+   [
+    0,
+    14
+   ],
+   [
+    1.0,
+    14
+   ]
+  ]
+ },
+ "tags": [
+  "move"
+ ],
+ "note": "on the ground a tail-dragger sits nose up on its short tail skid",
+ "skeleton": "vehicle"
+}

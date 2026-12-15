@@ -1,0 +1,20 @@
+{
+ "duration": 0.5,
+ "keys": [
+  {
+   "t": 0,
+   "pose": "stand",
+   "ease": "inout"
+  },
+  {
+   "t": 0.5,
+   "pose": "crouch",
+   "ease": "out"
+  }
+ ],
+ "hold_end": true,
+ "tags": [
+  "body"
+ ],
+ "skeleton": "biped"
+}

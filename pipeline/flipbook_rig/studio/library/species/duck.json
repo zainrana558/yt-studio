@@ -1,0 +1,37 @@
+{
+ "skeleton": "bird",
+ "name": "Duck (mallard)",
+ "size": 0.16,
+ "body": {
+  "len": 0.55,
+  "r": 0.22
+ },
+ "head": {
+  "r": 0.12,
+  "beak": 0.13,
+  "beak_w": 0.06,
+  "flat_beak": true
+ },
+ "legs": {
+  "len": 0.16,
+  "w": 0.03,
+  "webbed": true
+ },
+ "tail": {
+  "type": "up",
+  "len": 0.16
+ },
+ "wing": {
+  "len": 0.65,
+  "w": 0.3,
+  "bars": "#3A5AA8"
+ },
+ "coat": {
+  "base": "#9A8268",
+  "shade": "#5E4E3E",
+  "beak": "#E0B83A",
+  "legs": "#E0882A",
+  "head": "#2E6A42",
+  "neck": "#F2EEE4"
+ }
+}

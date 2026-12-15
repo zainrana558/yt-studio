@@ -1,0 +1,59 @@
+{
+ "name": "Guandao (Chinese glaive)",
+ "kind": "shape",
+ "category": "weapon/pole",
+ "hold": 90,
+ "colors": {},
+ "attach": {
+  "grip": [
+   0,
+   0
+  ],
+  "grip2": [
+   -0.16000000000000003,
+   0
+  ],
+  "tip": [
+   1.0,
+   0
+  ],
+  "mount": "back"
+ },
+ "parts": [
+  {
+   "type": "haft",
+   "x0": -0.2,
+   "x1": 0.9,
+   "w": 0.018,
+   "color": "wood"
+  },
+  {
+   "type": "blade",
+   "x0": 0.78,
+   "x1": 1.08,
+   "w": 0.075,
+   "curve": 0.6,
+   "edge": "one",
+   "tip": "point",
+   "color": "steel"
+  },
+  {
+   "type": "rect",
+   "x": 0.78,
+   "y": 0.0,
+   "w": 0.03,
+   "h": 0.06,
+   "r": 0.008,
+   "color": "brass"
+  },
+  {
+   "type": "cloth",
+   "x0": 0.74,
+   "x1": 0.78,
+   "h": 0.07,
+   "color": "red"
+  }
+ ],
+ "size": 1.1,
+ "skeleton": "item"
+}

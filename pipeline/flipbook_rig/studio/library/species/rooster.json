@@ -1,0 +1,38 @@
+{
+ "skeleton": "bird",
+ "name": "Rooster",
+ "size": 0.24,
+ "body": {
+  "len": 0.5,
+  "r": 0.26
+ },
+ "head": {
+  "r": 0.12,
+  "beak": 0.09,
+  "beak_w": 0.05,
+  "comb": "big",
+  "wattle": true
+ },
+ "legs": {
+  "len": 0.36,
+  "w": 0.035
+ },
+ "tail": {
+  "type": "sickle",
+  "len": 0.5
+ },
+ "wing": {
+  "len": 0.5,
+  "w": 0.3,
+  "flightless": true
+ },
+ "coat": {
+  "base": "#9A3A22",
+  "shade": "#5A1E12",
+  "beak": "#E0B24A",
+  "legs": "#E0B24A",
+  "comb": "#D8302A",
+  "tail": "#1E3A2E",
+  "neck": "#D89A3A"
+ }
+}

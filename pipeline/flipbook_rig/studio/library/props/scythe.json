@@ -1,0 +1,60 @@
+{
+ "name": "Scythe",
+ "kind": "shape",
+ "category": "tool",
+ "hold": 90,
+ "colors": {},
+ "attach": {
+  "grip": [
+   0,
+   0
+  ],
+  "grip2": [
+   -0.08000000000000002,
+   0
+  ],
+  "tip": [
+   1.05,
+   0
+  ],
+  "mount": "back"
+ },
+ "parts": [
+  {
+   "type": "haft",
+   "x0": -0.1,
+   "x1": 0.95,
+   "w": 0.018,
+   "color": "wood"
+  },
+  {
+   "type": "poly",
+   "smooth": true,
+   "pts": [
+    [
+     0.92,
+     -0.01
+    ],
+    [
+     0.96,
+     0.0
+    ],
+    [
+     0.86,
+     0.2
+    ],
+    [
+     0.66,
+     0.36
+    ],
+    [
+     0.82,
+     0.18
+    ]
+   ],
+   "color": "steel"
+  }
+ ],
+ "size": 1.05,
+ "skeleton": "item"
+}

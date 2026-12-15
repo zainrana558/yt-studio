@@ -1,0 +1,28 @@
+{
+ "duration": 1.3,
+ "loop": true,
+ "proc": {
+  "type": "limp",
+  "intensity": 0.8
+ },
+ "root": {
+  "speed": 0.3
+ },
+ "events": [
+  {
+   "t": 0.0,
+   "type": "plant",
+   "foot": "l"
+  },
+  {
+   "t": 0.65,
+   "type": "plant",
+   "foot": "r"
+  }
+ ],
+ "tags": [
+  "locomotion",
+  "cycle"
+ ],
+ "skeleton": "biped"
+}

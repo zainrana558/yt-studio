@@ -1,0 +1,74 @@
+{
+ "wps": 3.0,
+ "total_s": 10.397,
+ "lines": [
+  {
+   "id": "l01",
+   "beat": "b01",
+   "speaker": "narrator",
+   "t0": 0.0,
+   "t1": 2.5,
+   "words": 6
+  },
+  {
+   "id": "l02",
+   "beat": "b02",
+   "speaker": "narrator",
+   "t0": 2.65,
+   "t1": 4.77,
+   "words": 6
+  },
+  {
+   "id": "l03",
+   "beat": "b03",
+   "speaker": "narrator",
+   "t0": 4.92,
+   "t1": 7.16,
+   "words": 6
+  },
+  {
+   "id": "l04",
+   "beat": "b04",
+   "speaker": "narrator",
+   "t0": 7.31,
+   "t1": 8.31,
+   "words": 3
+  },
+  {
+   "id": "l05",
+   "beat": "b05",
+   "speaker": "narrator",
+   "t0": 8.46,
+   "t1": 10.247,
+   "words": 5
+  }
+ ],
+ "beats": [
+  {
+   "id": "b01",
+   "t0": 0.0,
+   "t1": 2.65
+  },
+  {
+   "id": "b02",
+   "t0": 2.65,
+   "t1": 4.92
+  },
+  {
+   "id": "b03",
+   "t0": 4.92,
+   "t1": 7.31
+  },
+  {
+   "id": "b04",
+   "t0": 7.31,
+   "t1": 8.46
+  },
+  {
+   "id": "b05",
+   "t0": 8.46,
+   "t1": 10.397
+  }
+ ],
+ "source": "estimated from words per second"
+}

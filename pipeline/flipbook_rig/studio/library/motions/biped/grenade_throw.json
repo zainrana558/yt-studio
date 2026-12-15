@@ -1,0 +1,82 @@
+{
+ "duration": 1.4,
+ "keys": [
+  {
+   "t": 0,
+   "pose": "stand",
+   "ease": "inout"
+  },
+  {
+   "t": 0.3,
+   "pose": "grenade_pull",
+   "ease": "inout"
+  },
+  {
+   "t": 0.45,
+   "pose": "grenade_pull",
+   "ease": "inout"
+  },
+  {
+   "t": 0.8,
+   "pose": "grenade_wind",
+   "ease": "inout"
+  },
+  {
+   "t": 0.95,
+   "pose": "grenade_release",
+   "ease": "in"
+  },
+  {
+   "t": 1.1,
+   "pose": {
+    "use": "grenade_release",
+    "r_sh_sw": 57.3,
+    "r_el": 28.6
+   },
+   "ease": "out"
+  },
+  {
+   "t": 1.4,
+   "pose": "stand",
+   "ease": "inout"
+  }
+ ],
+ "events": [
+  {
+   "t": 0.4,
+   "type": "click",
+   "part": "l_wrist"
+  },
+  {
+   "t": 0.93,
+   "type": "release",
+   "part": "r_wrist",
+   "thrown": true
+  }
+ ],
+ "root": {
+  "x": [
+   [
+    0,
+    0
+   ],
+   [
+    0.8,
+    -0.03
+   ],
+   [
+    1.0,
+    0.06
+   ],
+   [
+    1.4,
+    0.06
+   ]
+  ]
+ },
+ "tags": [
+  "fight",
+  "ranged"
+ ],
+ "skeleton": "biped"
+}

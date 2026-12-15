@@ -1,0 +1,60 @@
+{
+ "name": "Wooden club",
+ "kind": "shape",
+ "category": "weapon/blunt",
+ "hold": 90,
+ "colors": {},
+ "attach": {
+  "grip": [
+   0,
+   0
+  ],
+  "grip2": [
+   -0.048,
+   0
+  ],
+  "tip": [
+   0.45999999999999996,
+   0
+  ],
+  "mount": "hip"
+ },
+ "parts": [
+  {
+   "type": "haft",
+   "x0": -0.06,
+   "x1": 0.36,
+   "w": 0.022,
+   "color": "wood"
+  },
+  {
+   "type": "poly",
+   "smooth": true,
+   "pts": [
+    [
+     0.15,
+     -0.016
+    ],
+    [
+     0.38,
+     -0.03
+    ],
+    [
+     0.44,
+     0
+    ],
+    [
+     0.38,
+     0.032
+    ],
+    [
+     0.15,
+     0.016
+    ]
+   ],
+   "color": "wood"
+  }
+ ],
+ "size": 0.42,
+ "skeleton": "item"
+}

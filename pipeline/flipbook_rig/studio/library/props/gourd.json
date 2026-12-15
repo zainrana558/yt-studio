@@ -1,0 +1,58 @@
+{
+ "name": "Water gourd",
+ "kind": "shape",
+ "category": "prop/food",
+ "hold": 90,
+ "attach": {
+  "grip": [
+   0,
+   0
+  ],
+  "mount": "hip"
+ },
+ "parts": [
+  {
+   "type": "line",
+   "pts": [
+    [
+     0,
+     0
+    ],
+    [
+     0.04,
+     0
+    ]
+   ],
+   "w": 0.006,
+   "color": "rope"
+  },
+  {
+   "type": "circle",
+   "x": 0.065,
+   "y": 0.0,
+   "r": 0.03,
+   "color": "gourd"
+  },
+  {
+   "type": "circle",
+   "x": 0.14,
+   "y": 0.0,
+   "r": 0.055,
+   "color": "gourd"
+  },
+  {
+   "type": "rect",
+   "x": 0.03,
+   "y": 0.0,
+   "w": 0.016,
+   "h": 0.016,
+   "r": 0.004,
+   "color": "wood"
+  }
+ ],
+ "colors": {
+  "gourd": "#C9A15A"
+ },
+ "size": 0.2,
+ "skeleton": "item"
+}

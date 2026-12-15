@@ -1,0 +1,64 @@
+{
+ "name": "Dane axe (long Viking axe)",
+ "kind": "shape",
+ "category": "weapon/axe",
+ "hold": 90,
+ "colors": {},
+ "attach": {
+  "grip": [
+   0,
+   0
+  ],
+  "grip2": [
+   -0.2,
+   0
+  ],
+  "tip": [
+   0.95,
+   0
+  ],
+  "mount": "back"
+ },
+ "parts": [
+  {
+   "type": "haft",
+   "x0": -0.25,
+   "x1": 0.85,
+   "w": 0.018,
+   "color": "wood"
+  },
+  {
+   "type": "poly",
+   "smooth": true,
+   "pts": [
+    [
+     0.78,
+     -0.012
+    ],
+    [
+     0.86,
+     -0.012
+    ],
+    [
+     0.92,
+     -0.08
+    ],
+    [
+     0.88,
+     0.11
+    ],
+    [
+     0.82,
+     0.13
+    ],
+    [
+     0.8,
+     0.05
+    ]
+   ],
+   "color": "steel"
+  }
+ ],
+ "size": 1.1,
+ "skeleton": "item"
+}

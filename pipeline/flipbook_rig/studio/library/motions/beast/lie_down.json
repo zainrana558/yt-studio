@@ -1,0 +1,25 @@
+{
+ "duration": 1.4,
+ "keys": [
+  {
+   "t": 0,
+   "gait": "stand",
+   "extra": {}
+  },
+  {
+   "t": 0.7,
+   "gait": "stand",
+   "extra": {
+    "sit": 0.8
+   }
+  },
+  {
+   "t": 1.4,
+   "gait": "stand",
+   "extra": {
+    "lie": 1.0
+   }
+  }
+ ],
+ "skeleton": "beast"
+}

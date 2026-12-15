@@ -1,0 +1,50 @@
+{
+ "name": "Satchel / shoulder bag",
+ "kind": "shape",
+ "category": "prop/container",
+ "hold": 90,
+ "attach": {
+  "grip": [
+   0,
+   0
+  ],
+  "mount": "hip"
+ },
+ "parts": [
+  {
+   "type": "line",
+   "pts": [
+    [
+     0,
+     0
+    ],
+    [
+     0.05,
+     0
+    ]
+   ],
+   "w": 0.008,
+   "color": "leather"
+  },
+  {
+   "type": "rect",
+   "x": 0.12,
+   "y": 0.0,
+   "w": 0.14,
+   "h": 0.12,
+   "r": 0.016,
+   "color": "canvas"
+  },
+  {
+   "type": "rect",
+   "x": 0.08,
+   "y": 0.0,
+   "w": 0.05,
+   "h": 0.12,
+   "r": 0.012,
+   "color": "leather"
+  }
+ ],
+ "size": 0.2,
+ "skeleton": "item"
+}

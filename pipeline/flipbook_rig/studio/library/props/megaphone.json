@@ -1,0 +1,57 @@
+{
+ "name": "Megaphone / loud hailer",
+ "kind": "shape",
+ "category": "prop/tool",
+ "hold": 0,
+ "attach": {
+  "grip": [
+   0,
+   0
+  ],
+  "mount": "belt"
+ },
+ "parts": [
+  {
+   "type": "poly",
+   "pts": [
+    [
+     0.0,
+     -0.02
+    ],
+    [
+     0.2,
+     -0.07
+    ],
+    [
+     0.2,
+     0.07
+    ],
+    [
+     0.0,
+     0.02
+    ]
+   ],
+   "color": "white"
+  },
+  {
+   "type": "rect",
+   "x": 0.205,
+   "y": 0.0,
+   "w": 0.015,
+   "h": 0.15,
+   "r": 0.006,
+   "color": "red"
+  },
+  {
+   "type": "rect",
+   "x": 0.02,
+   "y": 0.035,
+   "w": 0.024,
+   "h": 0.06,
+   "r": 0.006,
+   "color": "dark"
+  }
+ ],
+ "size": 0.22,
+ "skeleton": "item"
+}

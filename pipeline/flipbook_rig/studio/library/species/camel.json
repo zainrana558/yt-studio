@@ -1,0 +1,56 @@
+{
+ "skeleton": "beast",
+ "name": "Camel (dromedary)",
+ "size": 1.15,
+ "body": {
+  "len": 0.66,
+  "chest_r": 0.2,
+  "hip_r": 0.17,
+  "height": 0.95,
+  "hip_height": 0.92,
+  "belly": 0.02,
+  "hump": 0.2,
+  "hump_pos": 0.45
+ },
+ "legs": {
+  "fore": [
+   0.35,
+   0.36,
+   0.12
+  ],
+  "hind": [
+   0.36,
+   0.35,
+   0.18
+  ],
+  "w": 0.065,
+  "foot": "pad"
+ },
+ "neck": {
+  "len": 0.5,
+  "angle": 25,
+  "w": 0.09,
+  "s_curve": true
+ },
+ "head": {
+  "r": 0.1,
+  "snout_len": 0.16,
+  "snout_r": 0.055,
+  "snout_drop": 0.02,
+  "ears": "small",
+  "ear_size": 0.7,
+  "angle": -5,
+  "lid": 0.55
+ },
+ "tail": {
+  "type": "tuft",
+  "len": 0.35,
+  "lift": -0.1,
+  "w": 0.03
+ },
+ "coat": {
+  "base": "#C9A26A",
+  "shade": "#8A6A3C",
+  "mane": "#9C7A48"
+ }
+}

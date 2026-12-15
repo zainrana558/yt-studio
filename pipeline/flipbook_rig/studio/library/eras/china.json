@@ -1,0 +1,282 @@
+{
+ "name": "Imperial China (Han to Ming)",
+ "skin": [
+  "light",
+  "medium",
+  "tan"
+ ],
+ "hair_tone": [
+  "dark"
+ ],
+ "palette": {
+  "red": [
+   "#A8302A",
+   "#8E2B26"
+  ],
+  "black": [
+   "#2A2424",
+   "#3A3432"
+  ],
+  "blue": [
+   "#2E4A7E",
+   "#3E5A8E"
+  ],
+  "silk": [
+   "#D8B45A",
+   "#E6CC8A"
+  ],
+  "hemp": [
+   "#B8A888",
+   "#A89878",
+   "#C8B898"
+  ],
+  "steel": [
+   "#8A8E92",
+   "#7C8186"
+  ],
+  "jade": [
+   "#4E8A6A",
+   "#3E7A5A"
+  ],
+  "leather": [
+   "#6B4A2E"
+  ]
+ },
+ "roles": {
+  "soldier": {
+   "bodies": [
+    "average",
+    "slim",
+    "heavy",
+    "stocky",
+    "tall",
+    "muscular"
+   ],
+   "parts": {
+    "helmet": {
+     "pick": [
+      "headscarf",
+      {
+       "kind": "spangenhelm"
+      }
+     ],
+     "w": [
+      2,
+      1
+     ]
+    },
+    "hair": {
+     "pick": [
+      "topknot",
+      "short"
+     ]
+    },
+    "facial_hair": {
+     "pick": [
+      "goatee",
+      "curled_mustache"
+     ],
+     "chance": 0.4
+    },
+    "armour": "lamellar",
+    "coat": "plain",
+    "waist": "sash_knot",
+    "legwear": {
+     "pick": [
+      "tall_boots",
+      "riding_boots"
+     ]
+    },
+    "bracer": "leather"
+   },
+   "colors": {
+    "shirt": "red",
+    "pants": "black",
+    "sash": "black",
+    "hat_col": "red",
+    "wrap": "red",
+    "steel": "steel",
+    "leather": "leather"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "dao",
+      "guandao",
+      "spear_simple",
+      "crossbow"
+     ],
+     "w": [
+      3,
+      2,
+      2,
+      1
+     ]
+    }
+   },
+   "skirt_len": 0.2
+  },
+  "general": {
+   "bodies": [
+    "muscular",
+    "heavy",
+    "tall"
+   ],
+   "parts": {
+    "helmet": {
+     "kind": "spangenhelm"
+    },
+    "hair": "topknot",
+    "facial_hair": {
+     "pick": [
+      "long_beard",
+      "full_beard"
+     ]
+    },
+    "armour": "lamellar",
+    "coat": {
+     "kind": "robe_trim"
+    },
+    "shoulder": "plate_pauldron",
+    "waist": "belt_buckle",
+    "legwear": "tall_boots",
+    "back": {
+     "pick": [
+      "cape"
+     ],
+     "chance": 0.6
+    }
+   },
+   "colors": {
+    "shirt": "red",
+    "trim": "silk",
+    "pants": "black",
+    "steel": "silk",
+    "cloak": "red",
+    "leather": "leather"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "guandao",
+      "dao",
+      "flag"
+     ]
+    }
+   },
+   "skirt_len": 0.3
+  },
+  "scholar": {
+   "bodies": [
+    "slim",
+    "average",
+    "elder"
+   ],
+   "parts": {
+    "helmet": {
+     "kind": "futou"
+    },
+    "hair": "topknot",
+    "facial_hair": {
+     "pick": [
+      "long_beard",
+      "goatee",
+      "curled_mustache"
+     ]
+    },
+    "coat": {
+     "kind": "robe_trim",
+     "wrap": true
+    },
+    "waist": "sash_knot",
+    "legwear": "trousers"
+   },
+   "colors": {
+    "shirt": "blue",
+    "trim": "black",
+    "sash": "silk",
+    "pants": "blue",
+    "hat_col": "black"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "scroll",
+      "hand_fan",
+      "book",
+      "quill"
+     ]
+    }
+   },
+   "skirt_len": 0.45
+  },
+  "peasant": {
+   "bodies": [
+    "average",
+    "slim",
+    "heavy",
+    "stocky",
+    "tall",
+    "muscular",
+    "woman",
+    "woman_tall",
+    "child",
+    "elder"
+   ],
+   "parts": {
+    "helmet": {
+     "pick": [
+      "coolie_hat"
+     ],
+     "chance": 0.6
+    },
+    "hair": {
+     "pick": [
+      "topknot",
+      "short",
+      "long"
+     ]
+    },
+    "hair_back": {
+     "pick": [
+      "bun",
+      "braid"
+     ],
+     "chance": 0.3
+    },
+    "coat": {
+     "pick": [
+      "plain",
+      "sash_diag"
+     ]
+    },
+    "waist": "rope_belt",
+    "legwear": {
+     "pick": [
+      "trousers",
+      "bare"
+     ]
+    }
+   },
+   "colors": {
+    "shirt": "hemp",
+    "pants": "hemp",
+    "hat_col": "hemp",
+    "sash": "jade"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "sickle",
+      "basket",
+      "bucket",
+      "teapot",
+      "fishing_rod",
+      "hand_fan"
+     ]
+    }
+   },
+   "skirt_len": 0.1
+  }
+ }
+}

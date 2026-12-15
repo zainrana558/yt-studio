@@ -1,0 +1,27 @@
+{
+ "duration": 1.0,
+ "loop": true,
+ "proc": {
+  "type": "walk"
+ },
+ "root": {
+  "speed": 0.53
+ },
+ "events": [
+  {
+   "t": 0.0,
+   "type": "plant",
+   "foot": "l"
+  },
+  {
+   "t": 0.5,
+   "type": "plant",
+   "foot": "r"
+  }
+ ],
+ "tags": [
+  "locomotion",
+  "cycle"
+ ],
+ "skeleton": "biped"
+}

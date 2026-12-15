@@ -1,0 +1,54 @@
+{
+ "duration": 1.2,
+ "keys": [
+  {
+   "t": 0,
+   "pose": "stand",
+   "ease": "inout"
+  },
+  {
+   "t": 0.25,
+   "pose": "cheer",
+   "ease": "out"
+  },
+  {
+   "t": 0.55,
+   "pose": {
+    "use": "cheer",
+    "bob": 0.02,
+    "r_el": 5.7
+   },
+   "ease": "inout"
+  },
+  {
+   "t": 0.85,
+   "pose": "cheer",
+   "ease": "inout"
+  },
+  {
+   "t": 1.2,
+   "pose": "stand",
+   "ease": "inout"
+  }
+ ],
+ "root": {
+  "y": [
+   [
+    0,
+    0
+   ],
+   [
+    0.4,
+    0.06
+   ],
+   [
+    0.6,
+    0.0
+   ]
+  ]
+ },
+ "tags": [
+  "gesture"
+ ],
+ "skeleton": "biped"
+}

@@ -1,0 +1,41 @@
+{
+ "duration": 1.0,
+ "loop": true,
+ "keys": [
+  {
+   "t": 0,
+   "pose": "hammer_up",
+   "ease": "inout"
+  },
+  {
+   "t": 0.42,
+   "pose": "hammer_down",
+   "ease": "in"
+  },
+  {
+   "t": 0.55,
+   "pose": {
+    "use": "hammer_down",
+    "r_sh_sw": 48.7
+   },
+   "ease": "inout"
+  },
+  {
+   "t": 1.0,
+   "pose": "hammer_up",
+   "ease": "inout"
+  }
+ ],
+ "events": [
+  {
+   "t": 0.42,
+   "type": "impact",
+   "part": "r_wrist"
+  }
+ ],
+ "tags": [
+  "work",
+  "cycle"
+ ],
+ "skeleton": "biped"
+}

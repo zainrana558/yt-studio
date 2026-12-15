@@ -1,0 +1,49 @@
+{
+ "duration": 1.2,
+ "loop": true,
+ "keys": [
+  {
+   "t": 0,
+   "pose": "laugh_a",
+   "ease": "inout"
+  },
+  {
+   "t": 0.15,
+   "pose": "laugh_b",
+   "ease": "inout"
+  },
+  {
+   "t": 0.3,
+   "pose": "laugh_a",
+   "ease": "inout"
+  },
+  {
+   "t": 0.45,
+   "pose": "laugh_b",
+   "ease": "inout"
+  },
+  {
+   "t": 0.6,
+   "pose": "laugh_a",
+   "ease": "inout"
+  },
+  {
+   "t": 0.9,
+   "pose": {
+    "use": "laugh_a",
+    "lean": -5.7
+   },
+   "ease": "inout"
+  },
+  {
+   "t": 1.2,
+   "pose": "laugh_a",
+   "ease": "inout"
+  }
+ ],
+ "tags": [
+  "gesture",
+  "cycle"
+ ],
+ "skeleton": "biped"
+}

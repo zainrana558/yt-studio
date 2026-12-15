@@ -1,0 +1,37 @@
+{
+ "duration": 1.2,
+ "loop": true,
+ "mask": "upper",
+ "keys": [
+  {
+   "t": 0,
+   "pose": "beckon_a",
+   "ease": "inout"
+  },
+  {
+   "t": 0.3,
+   "pose": "beckon_b",
+   "ease": "inout"
+  },
+  {
+   "t": 0.6,
+   "pose": "beckon_a",
+   "ease": "inout"
+  },
+  {
+   "t": 0.9,
+   "pose": "beckon_b",
+   "ease": "inout"
+  },
+  {
+   "t": 1.2,
+   "pose": "beckon_a",
+   "ease": "inout"
+  }
+ ],
+ "tags": [
+  "gesture",
+  "cycle"
+ ],
+ "skeleton": "biped"
+}

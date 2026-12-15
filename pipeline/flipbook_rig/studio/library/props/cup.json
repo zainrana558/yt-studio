@@ -1,0 +1,26 @@
+{
+ "name": "Cup / tankard",
+ "kind": "shape",
+ "category": "prop/food",
+ "hold": 0,
+ "attach": {
+  "grip": [
+   0,
+   0
+  ],
+  "mount": "belt"
+ },
+ "parts": [
+  {
+   "type": "rect",
+   "x": 0.03,
+   "y": -0.03,
+   "w": 0.06,
+   "h": 0.08,
+   "r": 0.008,
+   "color": "wood"
+  }
+ ],
+ "size": 0.1,
+ "skeleton": "item"
+}

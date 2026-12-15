@@ -9,7 +9,10 @@ import math
 import cairo
 
 import parts as PT
+import headgear  # noqa: F401  (registers hair, beards and hats into parts.REGISTRY)
+import clothing  # noqa: F401  (registers era clothing, legwear and back items)
 import props as PR
+import rig_ww1 as W
 import rig_stick as RS
 from rig2d import clamp, hexrgb
 
@@ -31,9 +34,10 @@ class Biped(RS.StickWW1Character):
     def __init__(self, name, look, scale=430.0, seed=0):
         lk = dict(look)
         lk["kit"] = True                 # tells the base rig to hand the torso to _kit_torso
-        lk["hat"] = "kit" if lk.get("parts", {}).get("helmet") else lk.get("hat", "none")
+        lk["hat"] = "kit"               # hair and headwear always come from parts (headgear.py)
         super().__init__(name, lk, scale=scale, seed=seed)
         self.props = {}                  # side -> Prop
+        self.worn = {}                   # attach point (back, hip_l, hip_r) -> Prop worn there
         self.speed = 0.0                 # world speed, for hair, plume, scarf and pennant drag
         self.facing_dir = 1
         self.grip_pt = {}
@@ -57,6 +61,29 @@ class Biped(RS.StickWW1Character):
 
     def _parts(self, slot):
         return [_spec(v) for v in _as_list(self.look.get("parts", {}).get(slot))]
+
+    # ---------------------------------------------------------------- skin tone and the back slot
+    def _draw_body(self, ctx, x, y, t, S, P, head_r, yaw, viseme, fog, ik):
+        """the rig modules read W.SKIN / W.SKIN_SH as globals; swap them for this character's tone"""
+        ctx.new_path()          # never let a stray current point from earlier drawing join this character
+        self._P = P             # the hand props read the r_grip / l_grip channels from it
+        old = W.SKIN, W.SKIN_SH
+        if self.look.get("skin_tone"):
+            W.SKIN = hexrgb(self.look["skin_tone"])
+            W.SKIN_SH = hexrgb(self.look.get("skin_tone_sh") or "#8F877C")
+        try:
+            return super()._draw_body(ctx, x, y, t, S, P, head_r, yaw, viseme, fog, ik)
+        finally:
+            W.SKIN, W.SKIN_SH = old
+
+    def _kit_back(self, ctx, pts, sc, lw, t, yaw):
+        """things worn on the back (cape, quiver, pack): drawn behind the torso and arms"""
+        bk = PT.Frame(pts=pts, sc=sc, lw=lw, lw_in=lw * 0.6, t=t, yaw=yaw,
+                      facing=1 if math.sin(yaw) >= 0 else -1, side=abs(math.sin(yaw)))
+        for name, opt in self._parts("back"):
+            PT.get("back", name)(self, ctx, bk, opt)
+        for side, pr in self.worn.items():
+            pr.draw_worn(self, ctx, bk, side)
 
     # ---------------------------------------------------------------- limbs
     def _stick_leg(self, ctx, hp, kn, an, to, sc, lw):
@@ -131,6 +158,8 @@ class Biped(RS.StickWW1Character):
     def _kit_hat(self, ctx, sph, r, syaw, cyaw, P, pitch, t, lw, lw_in, brim_cx):
         hd = self._hd(sph, r, syaw, cyaw, t, lw, lw_in, brim_cx)
         spec = (0.0, -0.6 * r)
+        for name, opt in self._parts("hair"):
+            PT.get("hair", name)(self, ctx, hd, opt)
         for name, opt in self._parts("helmet"):
             out = PT.get("helmet", name)(self, ctx, hd, opt)
             if out:
@@ -146,4 +175,14 @@ class Biped(RS.StickWW1Character):
         self.grip_pt[side] = fist
         if pr is None:
             return
+        P = getattr(self, "_P", {})
+        g, aim = P.get(f"{side}_grip"), P.get(f"{side}_aim")
+        if g is None:
+            pr.state.pop("hold", None)          # the item's own "hold" angle
+        else:
+            pr.state["hold"] = math.degrees(g)  # a motion turns the item in the fist (blade vs forearm)
+        if pr.kind == "shape":
+            # aim: the item points this way whatever the forearm does (0 = forward, + = up); rifles, thrown spears
+            f = 1 if math.sin(yaw) >= 0 else -1
+            pr.state["ang"] = None if aim is None else (-aim if f > 0 else math.pi + aim)
         pr.draw(self, ctx, fist if pr.kind == "spear" else wr, el, sc, t, lw)

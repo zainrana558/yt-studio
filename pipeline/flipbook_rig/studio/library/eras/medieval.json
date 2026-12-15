@@ -1,0 +1,471 @@
+{
+ "name": "Medieval Europe",
+ "skin": [
+  "light",
+  "medium"
+ ],
+ "hair_tone": [
+  "dark",
+  "brown",
+  "fair",
+  "red"
+ ],
+ "palette": {
+  "cloth": [
+   "#5B6E8C",
+   "#8E2B26",
+   "#3E6A42",
+   "#7A5A2E",
+   "#6E4A6E"
+  ],
+  "light": [
+   "#D8CFB8",
+   "#C8BC9C"
+  ],
+  "dark": [
+   "#4B3A2C",
+   "#3A3630",
+   "#5E5C45"
+  ],
+  "metal": [
+   "#9AA0A4",
+   "#B5BBC0"
+  ],
+  "leather": [
+   "#6E4A2E",
+   "#7A5D42"
+  ],
+  "trim": [
+   "#C9A54E",
+   "#E6DCC6"
+  ]
+ },
+ "roles": {
+  "knight": {
+   "bodies": [
+    "average",
+    "muscular",
+    "tall",
+    "heavy"
+   ],
+   "parts": {
+    "helmet": {
+     "pick": [
+      {
+       "kind": "spangenhelm",
+       "nasal": true
+      },
+      "pot_helm",
+      {
+       "kind": "spangenhelm",
+       "plume": true
+      }
+     ]
+    },
+    "hair": {
+     "pick": [
+      "crop",
+      "short",
+      "swept",
+      "curly",
+      "fringe",
+      "balding",
+      "spiky"
+     ]
+    },
+    "facial_hair": {
+     "pick": [
+      "full_beard",
+      "short_beard",
+      "stubble",
+      "goatee",
+      "chinstrap",
+      "long_beard",
+      "bushy_mustache",
+      "curled_mustache"
+     ],
+     "chance": 0.65
+    },
+    "hair_back": {
+     "pick": [
+      "mail_aventail"
+     ],
+     "chance": 0.5
+    },
+    "armour": "mail",
+    "coat": {
+     "pick": [
+      {
+       "kind": "tabard",
+       "emblem": "cross"
+      },
+      {
+       "kind": "tabard",
+       "emblem": "band"
+      },
+      {
+       "kind": "tabard",
+       "emblem": "disc"
+      }
+     ]
+    },
+    "waist": "belt_buckle",
+    "legwear": {
+     "pick": [
+      "tall_boots",
+      "greaves"
+     ]
+    },
+    "bracer": "steel",
+    "shoulder": {
+     "pick": [
+      "plate_pauldron"
+     ],
+     "chance": 0.5
+    },
+    "back": {
+     "pick": [
+      "cape"
+     ],
+     "chance": 0.3
+    }
+   },
+   "colors": {
+    "shirt": "cloth",
+    "trim": "trim",
+    "pants": "dark",
+    "steel": "metal",
+    "hat_col": "metal",
+    "cloak": "cloth",
+    "boots": "dark"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "sword_arming",
+      "sword_long",
+      "mace",
+      "axe_battle",
+      "war_hammer"
+     ]
+    },
+    "l": {
+     "pick": [
+      "shield_heater",
+      "shield_kite"
+     ],
+     "chance": 0.75
+    }
+   },
+   "worn": {
+    "hip_l": {
+     "pick": [
+      "dagger"
+     ],
+     "chance": 0.4
+    }
+   },
+   "skirt_len": 0.14
+  },
+  "archer": {
+   "bodies": [
+    "average",
+    "slim",
+    "heavy",
+    "stocky",
+    "tall",
+    "muscular"
+   ],
+   "parts": {
+    "helmet": {
+     "pick": [
+      "hood",
+      "pot_helm",
+      "flat_cap"
+     ],
+     "chance": 0.7
+    },
+    "hair": {
+     "pick": [
+      "crop",
+      "short",
+      "swept",
+      "curly",
+      "fringe",
+      "balding",
+      "spiky"
+     ]
+    },
+    "facial_hair": {
+     "pick": [
+      "full_beard",
+      "short_beard",
+      "stubble",
+      "goatee",
+      "chinstrap",
+      "long_beard",
+      "bushy_mustache",
+      "curled_mustache"
+     ],
+     "chance": 0.65
+    },
+    "coat": {
+     "pick": [
+      "plain",
+      "vest"
+     ]
+    },
+    "armour": {
+     "pick": [
+      "cross_belt"
+     ],
+     "chance": 0.5
+    },
+    "waist": "belt_buckle",
+    "legwear": "tall_boots",
+    "bracer": "leather",
+    "back": {
+     "kind": "quiver"
+    }
+   },
+   "colors": {
+    "shirt": "cloth",
+    "pants": "dark",
+    "hat_col": "cloth",
+    "leather": "leather"
+   },
+   "hands": {
+    "l": "bow_long"
+   },
+   "worn": {
+    "hip_r": {
+     "pick": [
+      "knife"
+     ],
+     "chance": 0.5
+    }
+   },
+   "skirt_len": 0.12
+  },
+  "peasant": {
+   "bodies": [
+    "average",
+    "slim",
+    "heavy",
+    "stocky",
+    "tall",
+    "muscular",
+    "woman",
+    "woman_tall",
+    "elder",
+    "child"
+   ],
+   "parts": {
+    "helmet": {
+     "pick": [
+      "straw_hat",
+      "hood",
+      "headscarf"
+     ],
+     "chance": 0.45
+    },
+    "hair": {
+     "pick": [
+      "crop",
+      "short",
+      "swept",
+      "curly",
+      "fringe",
+      "balding",
+      "spiky"
+     ]
+    },
+    "facial_hair": {
+     "pick": [
+      "full_beard",
+      "short_beard",
+      "stubble",
+      "goatee",
+      "chinstrap",
+      "long_beard",
+      "bushy_mustache",
+      "curled_mustache"
+     ],
+     "chance": 0.65
+    },
+    "coat": {
+     "pick": [
+      "plain",
+      "apron",
+      "vest"
+     ]
+    },
+    "waist": {
+     "pick": [
+      "rope_belt",
+      "sash_knot"
+     ]
+    },
+    "legwear": {
+     "pick": [
+      "trousers",
+      "puttees",
+      "bare"
+     ]
+    },
+    "bracer": {
+     "pick": [
+      "bare_forearm"
+     ],
+     "chance": 0.5
+    }
+   },
+   "colors": {
+    "shirt": "light",
+    "pants": "dark",
+    "hat_col": "light",
+    "apron": "light",
+    "leather": "leather"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "pitchfork",
+      "sickle",
+      "scythe",
+      "basket",
+      "bucket",
+      "shovel",
+      "broom",
+      "hammer"
+     ]
+    }
+   },
+   "skirt_len": 0.16
+  },
+  "lady": {
+   "bodies": [
+    "woman",
+    "woman_tall"
+   ],
+   "parts": {
+    "hair": {
+     "pick": [
+      "long",
+      "bob",
+      "curly",
+      "swept"
+     ]
+    },
+    "hair_back": {
+     "pick": [
+      "bun",
+      "braid",
+      "ponytail",
+      "long_back"
+     ]
+    },
+    "helmet": {
+     "pick": [
+      "crown",
+      "headscarf"
+     ],
+     "chance": 0.35
+    },
+    "coat": {
+     "pick": [
+      {
+       "kind": "robe_trim"
+      },
+      "plain",
+      {
+       "kind": "buttons",
+       "n": 5
+      }
+     ]
+    },
+    "waist": "sash_knot",
+    "legwear": "trousers",
+    "shoulder": {
+     "pick": [
+      "puff"
+     ],
+     "chance": 0.5
+    },
+    "back": {
+     "pick": [
+      "cape"
+     ],
+     "chance": 0.3
+    }
+   },
+   "colors": {
+    "shirt": "cloth",
+    "trim": "trim",
+    "sash": "trim",
+    "pants": "cloth",
+    "cloak": "cloth",
+    "hat_col": "light"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "book",
+      "cup",
+      "lantern"
+     ],
+     "chance": 0.5
+    }
+   },
+   "skirt_len": 0.42
+  },
+  "monk": {
+   "bodies": [
+    "average",
+    "heavy",
+    "elder",
+    "slim"
+   ],
+   "parts": {
+    "hair": {
+     "pick": [
+      "balding",
+      "shaved",
+      "crop"
+     ]
+    },
+    "facial_hair": {
+     "pick": [
+      "long_beard",
+      "short_beard"
+     ],
+     "chance": 0.4
+    },
+    "helmet": {
+     "pick": [
+      "hood"
+     ],
+     "chance": 0.4
+    },
+    "coat": "plain",
+    "waist": "rope_belt",
+    "legwear": "sandals"
+   },
+   "colors": {
+    "shirt": "dark",
+    "pants": "dark",
+    "hat_col": "dark"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "book",
+      "lantern",
+      "staff"
+     ]
+    }
+   },
+   "skirt_len": 0.45
+  }
+ }
+}

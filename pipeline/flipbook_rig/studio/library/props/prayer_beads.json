@@ -1,0 +1,62 @@
+{
+ "name": "Prayer beads (tasbih, rosary)",
+ "kind": "shape",
+ "category": "prop/everyday",
+ "hold": 90,
+ "attach": {
+  "grip": [
+   0,
+   0
+  ],
+  "mount": "belt"
+ },
+ "parts": [
+  {
+   "type": "line",
+   "pts": [
+    [
+     0,
+     0
+    ],
+    [
+     0.04,
+     -0.02
+    ],
+    [
+     0.08,
+     0.0
+    ],
+    [
+     0.04,
+     0.02
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "w": 0.008,
+   "color": "beads"
+  },
+  {
+   "type": "line",
+   "pts": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     -0.04,
+     0.0
+    ]
+   ],
+   "w": 0.004,
+   "color": "red"
+  }
+ ],
+ "colors": {
+  "beads": "#6E3A26"
+ },
+ "size": 0.1,
+ "skeleton": "item"
+}

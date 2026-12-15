@@ -1,0 +1,34 @@
+{
+ "skeleton": "bird",
+ "name": "Goose",
+ "size": 0.3,
+ "body": {
+  "len": 0.6,
+  "r": 0.25
+ },
+ "head": {
+  "r": 0.1,
+  "beak": 0.12,
+  "beak_w": 0.06,
+  "flat_beak": true
+ },
+ "legs": {
+  "len": 0.2,
+  "w": 0.035,
+  "webbed": true
+ },
+ "tail": {
+  "type": "up",
+  "len": 0.15
+ },
+ "wing": {
+  "len": 0.8,
+  "w": 0.32
+ },
+ "coat": {
+  "base": "#F2EEE6",
+  "shade": "#B4AEA4",
+  "beak": "#E8902A",
+  "legs": "#E8902A"
+ }
+}

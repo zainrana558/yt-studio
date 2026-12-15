@@ -1,0 +1,57 @@
+{
+ "skeleton": "beast",
+ "name": "Bear",
+ "size": 0.95,
+ "body": {
+  "len": 0.62,
+  "chest_r": 0.29,
+  "hip_r": 0.27,
+  "height": 0.78,
+  "hip_height": 0.8,
+  "belly": 0.03,
+  "hump": 0.07,
+  "hump_pos": 0.9
+ },
+ "legs": {
+  "fore": [
+   0.22,
+   0.22,
+   0.08
+  ],
+  "hind": [
+   0.24,
+   0.22,
+   0.1
+  ],
+  "w": 0.12,
+  "foot": "paw",
+  "taper": 0.9,
+  "hind_hock": 0.3
+ },
+ "neck": {
+  "len": 0.14,
+  "angle": 10,
+  "w": 0.2
+ },
+ "head": {
+  "r": 0.15,
+  "snout_len": 0.1,
+  "snout_r": 0.07,
+  "snout_drop": 0.03,
+  "ears": "round",
+  "ear_size": 0.8,
+  "angle": -15,
+  "lid": 0.35
+ },
+ "tail": {
+  "type": "stub",
+  "len": 0.06,
+  "lift": 0.3,
+  "w": 0.06
+ },
+ "coat": {
+  "base": "#5E4230",
+  "shade": "#33231A",
+  "nose": "#1E1816"
+ }
+}

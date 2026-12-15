@@ -1,0 +1,80 @@
+{
+ "name": "Halberd",
+ "kind": "shape",
+ "category": "weapon/pole",
+ "hold": 90,
+ "colors": {},
+ "attach": {
+  "grip": [
+   0,
+   0
+  ],
+  "grip2": [
+   -0.25,
+   0
+  ],
+  "tip": [
+   1.05,
+   0
+  ],
+  "mount": "back"
+ },
+ "parts": [
+  {
+   "type": "haft",
+   "x0": -0.4,
+   "x1": 0.95,
+   "w": 0.018,
+   "color": "wood"
+  },
+  {
+   "type": "blade",
+   "x0": 0.95,
+   "x1": 1.1,
+   "w": 0.024,
+   "color": "steel"
+  },
+  {
+   "type": "poly",
+   "pts": [
+    [
+     0.86,
+     0.0
+    ],
+    [
+     0.95,
+     0.0
+    ],
+    [
+     0.96,
+     0.1
+    ],
+    [
+     0.88,
+     0.11
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "type": "poly",
+   "pts": [
+    [
+     0.89,
+     0.0
+    ],
+    [
+     0.93,
+     0.0
+    ],
+    [
+     0.92,
+     -0.06
+    ]
+   ],
+   "color": "steel"
+  }
+ ],
+ "size": 1.35,
+ "skeleton": "item"
+}

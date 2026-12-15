@@ -1,0 +1,14 @@
+{
+ "duration": 1.0,
+ "loop": true,
+ "root": {
+  "speed": 1.4
+ },
+ "state": {
+  "crank": 0
+ },
+ "tags": [
+  "move"
+ ],
+ "skeleton": "vehicle"
+}

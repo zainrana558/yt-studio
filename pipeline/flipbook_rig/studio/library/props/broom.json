@@ -1,0 +1,68 @@
+{
+ "name": "Broom",
+ "kind": "shape",
+ "category": "tool",
+ "hold": 90,
+ "colors": {},
+ "attach": {
+  "grip": [
+   0,
+   0
+  ],
+  "grip2": [
+   -0.11200000000000002,
+   0
+  ],
+  "tip": [
+   0.6,
+   0
+  ],
+  "mount": "back"
+ },
+ "parts": [
+  {
+   "type": "haft",
+   "x0": -0.14,
+   "x1": 0.5,
+   "w": 0.018,
+   "color": "wood"
+  },
+  {
+   "type": "poly",
+   "smooth": true,
+   "pts": [
+    [
+     0.48,
+     -0.02
+    ],
+    [
+     0.66,
+     -0.065
+    ],
+    [
+     0.7,
+     0.0
+    ],
+    [
+     0.66,
+     0.065
+    ],
+    [
+     0.48,
+     0.02
+    ]
+   ],
+   "color": "straw"
+  },
+  {
+   "type": "bands",
+   "x0": 0.48,
+   "x1": 0.53,
+   "n": 2,
+   "w": 0.04,
+   "color": "rope"
+  }
+ ],
+ "size": 0.64,
+ "skeleton": "item"
+}

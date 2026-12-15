@@ -1,0 +1,52 @@
+{
+ "skeleton": "beast",
+ "name": "Wolf",
+ "size": 0.65,
+ "body": {
+  "len": 0.62,
+  "chest_r": 0.2,
+  "hip_r": 0.15,
+  "height": 0.7,
+  "hip_height": 0.68,
+  "belly": -0.03
+ },
+ "legs": {
+  "fore": [
+   0.27,
+   0.27,
+   0.11
+  ],
+  "hind": [
+   0.28,
+   0.27,
+   0.16
+  ],
+  "w": 0.07,
+  "foot": "paw"
+ },
+ "neck": {
+  "len": 0.25,
+  "angle": 35,
+  "w": 0.14
+ },
+ "head": {
+  "r": 0.13,
+  "snout_len": 0.17,
+  "snout_r": 0.055,
+  "snout_drop": 0.03,
+  "ears": "pointy",
+  "ear_size": 1.0,
+  "lid": 0.45
+ },
+ "tail": {
+  "type": "bushy",
+  "len": 0.4,
+  "lift": 0.15,
+  "w": 0.06
+ },
+ "coat": {
+  "base": "#8A8580",
+  "shade": "#4E4A46",
+  "belly": "#D6D0C6"
+ }
+}

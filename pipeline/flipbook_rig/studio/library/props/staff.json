@@ -1,0 +1,40 @@
+{
+ "name": "Walking staff",
+ "kind": "shape",
+ "category": "tool",
+ "hold": 180,
+ "colors": {},
+ "attach": {
+  "grip": [
+   0,
+   0
+  ],
+  "grip2": [
+   -0.25,
+   0
+  ],
+  "tip": [
+   0.85,
+   0
+  ],
+  "mount": "back"
+ },
+ "parts": [
+  {
+   "type": "haft",
+   "x0": -0.5,
+   "x1": 0.75,
+   "w": 0.018,
+   "color": "wood"
+  },
+  {
+   "type": "circle",
+   "x": 0.76,
+   "y": 0,
+   "r": 0.018,
+   "color": "wood"
+  }
+ ],
+ "size": 1.25,
+ "skeleton": "item"
+}

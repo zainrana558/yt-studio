@@ -1,0 +1,54 @@
+{
+ "skeleton": "beast",
+ "name": "Cat",
+ "size": 0.3,
+ "body": {
+  "len": 0.6,
+  "chest_r": 0.18,
+  "hip_r": 0.17,
+  "height": 0.55,
+  "hip_height": 0.58,
+  "belly": 0.0
+ },
+ "legs": {
+  "fore": [
+   0.26,
+   0.24,
+   0.1
+  ],
+  "hind": [
+   0.28,
+   0.25,
+   0.17
+  ],
+  "w": 0.065,
+  "foot": "paw"
+ },
+ "neck": {
+  "len": 0.18,
+  "angle": 50,
+  "w": 0.12
+ },
+ "head": {
+  "r": 0.16,
+  "snout_len": 0.05,
+  "snout_r": 0.06,
+  "snout_drop": 0.03,
+  "ears": "pointy",
+  "ear_size": 0.9,
+  "eye": 1.2
+ },
+ "tail": {
+  "type": "thin",
+  "len": 0.6,
+  "lift": 0.95,
+  "w": 0.045
+ },
+ "coat": {
+  "base": "#D08A3E",
+  "shade": "#8A5420",
+  "belly": "#F2DDB8",
+  "pattern": "stripes",
+  "pattern_col": "#A0612A"
+ }
+}

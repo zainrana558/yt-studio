@@ -1,0 +1,70 @@
+{
+ "name": "Waterskin",
+ "kind": "shape",
+ "category": "prop/food",
+ "hold": 90,
+ "attach": {
+  "grip": [
+   0,
+   0
+  ],
+  "mount": "hip"
+ },
+ "parts": [
+  {
+   "type": "line",
+   "pts": [
+    [
+     0,
+     0
+    ],
+    [
+     0.04,
+     0
+    ]
+   ],
+   "w": 0.008,
+   "color": "leather"
+  },
+  {
+   "type": "poly",
+   "smooth": true,
+   "pts": [
+    [
+     0.04,
+     -0.015
+    ],
+    [
+     0.1,
+     -0.06
+    ],
+    [
+     0.2,
+     -0.05
+    ],
+    [
+     0.23,
+     0.0
+    ],
+    [
+     0.2,
+     0.05
+    ],
+    [
+     0.1,
+     0.06
+    ],
+    [
+     0.04,
+     0.015
+    ]
+   ],
+   "color": "hide"
+  }
+ ],
+ "colors": {
+  "hide": "#8E6A46"
+ },
+ "size": 0.24,
+ "skeleton": "item"
+}

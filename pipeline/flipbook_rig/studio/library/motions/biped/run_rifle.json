@@ -1,0 +1,30 @@
+{
+ "duration": 0.62,
+ "loop": true,
+ "proc": {
+  "type": "run",
+  "hold": "port_arms"
+ },
+ "root": {
+  "speed": 1.4
+ },
+ "events": [
+  {
+   "t": 0.0,
+   "type": "plant",
+   "foot": "l"
+  },
+  {
+   "t": 0.31,
+   "type": "plant",
+   "foot": "r"
+  }
+ ],
+ "tags": [
+  "locomotion",
+  "cycle",
+  "weapon"
+ ],
+ "note": "a rifle or long gun at port arms",
+ "skeleton": "biped"
+}

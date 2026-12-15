@@ -1,0 +1,37 @@
+{
+ "skeleton": "bird",
+ "name": "Vulture",
+ "size": 0.3,
+ "body": {
+  "len": 0.55,
+  "r": 0.24
+ },
+ "head": {
+  "r": 0.1,
+  "beak": 0.12,
+  "beak_w": 0.07,
+  "beak_curve": 0.6,
+  "ruff": true
+ },
+ "legs": {
+  "len": 0.25,
+  "w": 0.04
+ },
+ "tail": {
+  "type": "fan",
+  "len": 0.3
+ },
+ "wing": {
+  "len": 1.1,
+  "w": 0.42,
+  "fingers": true
+ },
+ "coat": {
+  "base": "#3A322E",
+  "shade": "#1E1816",
+  "beak": "#C8C0B0",
+  "legs": "#9A8E84",
+  "head": "#D8A498",
+  "ruff": "#E8E0D2"
+ }
+}

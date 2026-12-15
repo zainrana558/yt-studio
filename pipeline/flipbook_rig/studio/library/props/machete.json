@@ -1,0 +1,83 @@
+{
+ "name": "Machete",
+ "kind": "shape",
+ "category": "tool",
+ "hold": 90,
+ "colors": {},
+ "attach": {
+  "grip": [
+   0,
+   0
+  ],
+  "grip2": [
+   -0.064,
+   0
+  ],
+  "tip": [
+   0.325,
+   0
+  ],
+  "mount": "hip"
+ },
+ "parts": [
+  {
+   "type": "blade",
+   "x0": 0.025,
+   "x1": 0.325,
+   "w": 0.05,
+   "tip": "round",
+   "curve": 0.0,
+   "edge": "one",
+   "fuller": false,
+   "color": "steel"
+  },
+  {
+   "type": "haft",
+   "x0": -0.08,
+   "x1": 0.012,
+   "w": 0.022,
+   "color": "leather",
+   "hilt": true
+  },
+  {
+   "type": "bands",
+   "x0": -0.08,
+   "x1": 0.0,
+   "n": 4,
+   "w": 0.022,
+   "color": "leather",
+   "hilt": true
+  }
+ ],
+ "sheath": [
+  {
+   "type": "blade",
+   "x0": 0.02,
+   "x1": 0.32999999999999996,
+   "w": 0.065,
+   "tip": "round",
+   "curve": 0.0,
+   "color": "leather"
+  },
+  {
+   "type": "rect",
+   "x": 0.04,
+   "y": 0,
+   "w": 0.03,
+   "h": 0.07150000000000001,
+   "r": 0.004,
+   "color": "brass"
+  },
+  {
+   "type": "rect",
+   "x": 0.30999999999999994,
+   "y": 0.0,
+   "w": 0.03,
+   "h": 0.0585,
+   "r": 0.006,
+   "color": "brass"
+  }
+ ],
+ "size": 0.38,
+ "skeleton": "item"
+}

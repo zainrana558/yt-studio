@@ -1,0 +1,8 @@
+{
+ "duration": 0.7,
+ "loop": true,
+ "proc": {
+  "action": "peck"
+ },
+ "skeleton": "bird"
+}

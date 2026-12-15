@@ -1,0 +1,30 @@
+{
+ "duration": 2.0,
+ "loop": true,
+ "root": {
+  "speed": 4.0,
+  "y": [
+   [
+    0,
+    1.3
+   ],
+   [
+    2.0,
+    1.3
+   ]
+  ]
+ },
+ "bob": [
+  0.04,
+  2.0,
+  2.0
+ ],
+ "state": {
+  "prop": 25
+ },
+ "tags": [
+  "move",
+  "air"
+ ],
+ "skeleton": "vehicle"
+}

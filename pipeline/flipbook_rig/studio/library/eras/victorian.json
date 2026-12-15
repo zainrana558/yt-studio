@@ -1,0 +1,231 @@
+{
+ "name": "Victorian",
+ "skin": [
+  "light",
+  "medium"
+ ],
+ "hair_tone": [
+  "dark",
+  "brown",
+  "fair",
+  "grey"
+ ],
+ "palette": {
+  "cloth": [
+   "#2A2424",
+   "#3E4A6E",
+   "#4A3A2E",
+   "#5E3A4A",
+   "#3E5A3A"
+  ],
+  "light": [
+   "#E6DCC6",
+   "#EFE6D2"
+  ],
+  "dark": [
+   "#2A2424",
+   "#3A3630"
+  ],
+  "trim": [
+   "#C9A54E",
+   "#E6DCC6"
+  ]
+ },
+ "roles": {
+  "gentleman": {
+   "bodies": [
+    "average",
+    "slim",
+    "heavy",
+    "tall",
+    "elder"
+   ],
+   "parts": {
+    "helmet": {
+     "pick": [
+      "top_hat",
+      "bowler"
+     ]
+    },
+    "hair": {
+     "pick": [
+      "swept",
+      "crop",
+      "balding"
+     ]
+    },
+    "facial_hair": {
+     "pick": [
+      "chinstrap",
+      "curled_mustache",
+      "bushy_mustache",
+      "full_beard"
+     ],
+     "chance": 0.7
+    },
+    "coat": {
+     "kind": "buttons",
+     "n": 5,
+     "lapels": true
+    },
+    "collar": "high_collar",
+    "legwear": "trousers"
+   },
+   "colors": {
+    "shirt": "cloth",
+    "pants": "dark",
+    "hat_col": "dark",
+    "trim": "trim"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "book",
+      "telescope",
+      "lantern"
+     ],
+     "chance": 0.4
+    }
+   },
+   "skirt_len": 0.26
+  },
+  "lady": {
+   "bodies": [
+    "woman",
+    "woman_tall"
+   ],
+   "parts": {
+    "hair": {
+     "pick": [
+      "bob",
+      "swept",
+      "curly"
+     ]
+    },
+    "hair_back": {
+     "pick": [
+      "bun",
+      "braid"
+     ]
+    },
+    "helmet": {
+     "pick": [
+      "bowler",
+      "straw_hat"
+     ],
+     "chance": 0.3
+    },
+    "coat": {
+     "kind": "buttons",
+     "n": 6
+    },
+    "collar": "high_collar",
+    "shoulder": {
+     "pick": [
+      "puff"
+     ],
+     "chance": 0.6
+    },
+    "waist": "sash_knot",
+    "legwear": "trousers"
+   },
+   "colors": {
+    "shirt": "cloth",
+    "pants": "cloth",
+    "sash": "trim",
+    "hat_col": "light"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "book",
+      "cup",
+      "basket"
+     ],
+     "chance": 0.5
+    }
+   },
+   "skirt_len": 0.46
+  },
+  "worker": {
+   "bodies": [
+    "average",
+    "slim",
+    "heavy",
+    "stocky",
+    "tall",
+    "muscular",
+    "elder"
+   ],
+   "parts": {
+    "helmet": {
+     "pick": [
+      "flat_cap",
+      "beanie"
+     ]
+    },
+    "hair": {
+     "pick": [
+      "crop",
+      "short",
+      "swept",
+      "curly",
+      "fringe",
+      "balding",
+      "spiky"
+     ]
+    },
+    "facial_hair": {
+     "pick": [
+      "full_beard",
+      "short_beard",
+      "stubble",
+      "goatee",
+      "chinstrap",
+      "long_beard",
+      "bushy_mustache",
+      "curled_mustache"
+     ],
+     "chance": 0.65
+    },
+    "coat": {
+     "pick": [
+      "vest",
+      "apron",
+      "plain"
+     ]
+    },
+    "legwear": {
+     "pick": [
+      "trousers",
+      "puttees"
+     ]
+    },
+    "bracer": {
+     "pick": [
+      "bare_forearm"
+     ],
+     "chance": 0.5
+    }
+   },
+   "colors": {
+    "shirt": "light",
+    "pants": "dark",
+    "hat_col": "dark",
+    "apron": "light"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "shovel",
+      "hammer",
+      "pickaxe",
+      "bucket",
+      "lantern"
+     ]
+    }
+   },
+   "skirt_len": 0.1
+  }
+ }
+}

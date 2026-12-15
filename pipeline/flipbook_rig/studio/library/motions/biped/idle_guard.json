@@ -1,0 +1,33 @@
+{
+ "duration": 1.6,
+ "loop": true,
+ "mask": "full",
+ "keys": [
+  {
+   "t": 0,
+   "pose": "guard",
+   "ease": "inout"
+  },
+  {
+   "t": 0.8,
+   "pose": {
+    "use": "guard",
+    "bob": -0.012,
+    "l_el": 114.6,
+    "r_el": 126.1
+   },
+   "ease": "inout"
+  },
+  {
+   "t": 1.6,
+   "pose": "guard",
+   "ease": "inout"
+  }
+ ],
+ "tags": [
+  "idle",
+  "fight",
+  "cycle"
+ ],
+ "skeleton": "biped"
+}

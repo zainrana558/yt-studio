@@ -1,0 +1,35 @@
+{
+ "duration": 1.4,
+ "keys": [
+  {
+   "t": 0,
+   "pose": "stand",
+   "ease": "inout"
+  },
+  {
+   "t": 0.35,
+   "pose": "hands_up",
+   "ease": "out"
+  },
+  {
+   "t": 0.9,
+   "pose": {
+    "use": "hands_up",
+    "r_sh_ab": 37.2,
+    "l_sh_ab": 31.5
+   },
+   "ease": "inout"
+  },
+  {
+   "t": 1.4,
+   "pose": "hands_up",
+   "ease": "inout"
+  }
+ ],
+ "hold_end": true,
+ "tags": [
+  "gesture",
+  "reaction"
+ ],
+ "skeleton": "biped"
+}

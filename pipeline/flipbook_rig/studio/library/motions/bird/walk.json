@@ -1,0 +1,11 @@
+{
+ "duration": 0.6,
+ "loop": true,
+ "proc": {
+  "action": "walk"
+ },
+ "root": {
+  "speed": 0.35
+ },
+ "skeleton": "bird"
+}

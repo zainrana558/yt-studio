@@ -1,4 +1,95 @@
-# studio: reusable 2D character pipeline
+# studio: universal flipbook library
+
+Code-drawn characters, animals, weapons, props and their movements (pycairo). Everything is plain Python and
+JSON on a few fixed skeletons; no GPU, no AI model. See PLAN.md for the design.
+
+## Quick start
+
+```
+pip install pycairo numpy pillow
+python3 check.py                                   # check the whole library (about 10 s); --no-draw is faster
+python3 testsheet.py catalog --out sheets          # contact sheets of everything
+python3 testsheet.py character medieval knight 3   # one generated person
+python3 testsheet.py prop sword_arming             # one item: angles, held through a swing, worn
+python3 testsheet.py species dog                   # one animal: every move
+python3 testsheet.py motion sword_slash            # one move on three bodies
+python3 tools/motion_check.py                      # every body clip: foot slide, ground contact, joint limits
+python3 tools/preview.py walk run stagger          # short mp4 per move (needs ffmpeg); --grid, --vehicles
+```
+
+In code:
+
+```python
+from generate import Generator
+from motionlib import Motions
+g, m = Generator(), Motions()
+knight = g.character("medieval", "knight", seed=3, scale=380)   # same seed = same person
+clip = m.clip("biped", "sword_slash")
+pose, root = m.sample(clip, t)                                   # t in seconds
+knight.draw(ctx, x, y, t, pose, yaw=1.15, rot=root["rot"], squash=root["squash"])
+legs_walk_arms_slash = m.layer(m.sample(m.clip("biped", "walk"), t)[0], pose, "upper")
+react_at = m.react_start(clip, start, m.clip("biped", "hit_head"))  # reaction lands on the impact frame
+```
+
+Animals: `beast.Beast(lib.raw("species", "dog"))` or `bird.Bird(...)`, posed with `m.drive(rig, clip, t)`.
+
+Vehicles: `import vehicles as VH`; `st, root = VH.sample(clip, t, spec)` gives the moving parts (wheels, tracks,
+propeller, gun recoil, oars), `VH.seat(spec, name)` where a rider sits and in which pose, `VH.hitch(spec)` where
+a horse pulls. Draw by layer (ground_back, body, ground, front) so riders sit inside the hull.
+See `draw_vehicle_scene` in testsheet.py for a full example with riders and a horse.
+
+## Library folders
+
+```
+library/skeletons/  biped, beast, bird, horse, item, vehicle: joint names, attach points, channels and limits
+library/bodies/     11 builds (slim, heavy, stocky, tall, elder, youth, woman, child ...)
+library/eras/       20 eras, 60 roles: wardrobe pools, palettes, hand and worn items
+library/looks/      hand-made characters ("extends" another look and change a few keys)
+library/species/    beasts and birds: proportions, ears, horns, tail, foot, pattern, colours
+library/props/      102 weapons, props and set pieces (chair, table, barrel): shape parts + grip, tip, mount
+library/vehicles/   11: tank, biplane, jeep, cart, chariot, cannon, rowboat, bicycle, motorcycle,
+                    helicopter, longship: parts by layer, channels, seats (sit, stand, pedal, ride), hitch
+library/motions/    biped/_poses.json (named poses) and clips per skeleton
+tools/              make_*.py write the library files; edit the script or the JSON, then run check.py
+```
+
+## Conventions (read before writing a motion)
+
+- Angles in files are degrees; in code, radians. Side view: yaw pi/2 faces right; sheets use yaw 1.15.
+- `sh_sw` swings the arm from the torso, so the arm's world angle is about `sh_sw + lean`. 90 = straight out
+  in front of the chest.
+- `twist` + brings the left shoulder forward, - the right. A right punch or slash uses twist -.
+- `r_grip` / `l_grip`: the held item's angle against the forearm (90 = fist grip, 0 = continues the forearm).
+  `r_aim` / `l_aim`: the item's absolute direction (0 = forward, + = up), for rifles and throws. Both have no
+  rest value: unset means the item's own `hold`.
+- A pose named in a clip key is a whole pose (missing channels at rest); a key without `use` only changes
+  channels on top of the previous key.
+- Root motion is in body heights. Events: `impact` (hits sync to it), `plant` (feet), `release` (thrown item;
+  add `"thrown": true` and `Motions.thrown(clip, t)` tells the drawer which hand is now empty), `click`.
+- Walks and runs use gait IK (feet follow a stride curve). Keyed clips use a foot lock: a planted foot stays
+  put and the body travels only as far as the legs carry it, so a stepping move needs keys that lift a foot.
+  `tools/motion_check.py` fails a clip whose feet slide or sink.
+- Headgear that covers the face (a closed helmet) sets `ch._face_hidden = True`, so brows and mouth are skipped.
+
+## Add an asset
+
+- Person type: add a role to an era file (`bodies`, wardrobe pools, `colors`, `hands`, `worn`), then
+  `python3 testsheet.py character <era> <role> 1`.
+- Item: copy a prop JSON with the same category, change the shape parts and points, then `testsheet.py prop <name>`.
+- Animal: copy a species JSON on the same skeleton (beast or bird), change numbers and enums, then
+  `testsheet.py species <name>`.
+- Move: add a clip to `library/motions/<skeleton>/` (or to `tools/make_motions.py`), then `testsheet.py motion <name>`,
+  `tools/motion_check.py` and `tools/preview.py <name>`.
+- Vehicle: copy a file in `library/vehicles/` (or edit `tools/make_vehicles.py`); parts name a layer and a channel.
+- Always finish with `python3 check.py`: it names the file, the key and the fix, with did-you-mean hints.
+
+---
+
+# Older parts: the horse-duel scene pipeline
+
+`motions.py`, `scene.py`, `sheets.py`, `scenes/` and `rig/quadruped.py` are the earlier mounted-duel tools. They
+still work and are kept for the horse; the sections below describe them.
+
 
 Code-drawn characters, animals and props (pycairo), driven by a shot list, rendered to layered PNGs and alpha video
 that drop into Blender over a separate background. Everything is plain Python and JSON; no GPU, no AI model.

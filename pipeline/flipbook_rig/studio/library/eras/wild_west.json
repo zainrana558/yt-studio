@@ -1,0 +1,208 @@
+{
+ "name": "Wild West",
+ "skin": [
+  "light",
+  "medium",
+  "tan",
+  "brown",
+  "dark"
+ ],
+ "hair_tone": [
+  "dark",
+  "brown",
+  "fair",
+  "grey"
+ ],
+ "palette": {
+  "cloth": [
+   "#8E5A3A",
+   "#5B6E8C",
+   "#C8BC9C",
+   "#8E2B26"
+  ],
+  "light": [
+   "#E6DCC6"
+  ],
+  "dark": [
+   "#3A3630",
+   "#2A2424",
+   "#4B3A2C"
+  ],
+  "leather": [
+   "#7A5D42",
+   "#5A3E2A"
+  ],
+  "hat": [
+   "#6E4A2E",
+   "#3A3630",
+   "#C8BC9C"
+  ]
+ },
+ "roles": {
+  "cowboy": {
+   "bodies": [
+    "average",
+    "slim",
+    "heavy",
+    "stocky",
+    "tall",
+    "muscular",
+    "woman",
+    "woman_tall"
+   ],
+   "parts": {
+    "helmet": "wide_brim",
+    "hair": {
+     "pick": [
+      "crop",
+      "short",
+      "swept",
+      "curly",
+      "fringe",
+      "balding",
+      "spiky"
+     ]
+    },
+    "facial_hair": {
+     "pick": [
+      "full_beard",
+      "short_beard",
+      "stubble",
+      "goatee",
+      "chinstrap",
+      "long_beard",
+      "bushy_mustache",
+      "curled_mustache"
+     ],
+     "chance": 0.65
+    },
+    "coat": {
+     "pick": [
+      "vest",
+      "plain",
+      {
+       "kind": "buttons",
+       "n": 4
+      }
+     ]
+    },
+    "waist": "belt_buckle",
+    "legwear": {
+     "pick": [
+      "tall_boots",
+      "trousers"
+     ]
+    },
+    "collar": {
+     "pick": [
+      "high_collar"
+     ],
+     "chance": 0.2
+    },
+    "bracer": {
+     "pick": [
+      "cuff"
+     ],
+     "chance": 0.4
+    }
+   },
+   "colors": {
+    "shirt": "cloth",
+    "pants": "dark",
+    "hat_col": "hat",
+    "leather": "leather",
+    "boots": "leather"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "pistol",
+      "rifle",
+      "lantern",
+      "bottle"
+     ],
+     "chance": 0.7
+    }
+   },
+   "worn": {
+    "hip_r": {
+     "pick": [
+      "pistol"
+     ],
+     "chance": 0.7
+    }
+   },
+   "skirt_len": 0.08
+  },
+  "townsfolk": {
+   "bodies": [
+    "average",
+    "slim",
+    "heavy",
+    "stocky",
+    "tall",
+    "muscular",
+    "woman",
+    "woman_tall",
+    "elder"
+   ],
+   "parts": {
+    "helmet": {
+     "pick": [
+      "bowler",
+      "top_hat",
+      "flat_cap"
+     ],
+     "chance": 0.6
+    },
+    "hair": {
+     "pick": [
+      "swept",
+      "crop",
+      "bob",
+      "balding"
+     ]
+    },
+    "facial_hair": {
+     "pick": [
+      "chinstrap",
+      "bushy_mustache",
+      "goatee"
+     ],
+     "chance": 0.5
+    },
+    "coat": {
+     "pick": [
+      {
+       "kind": "buttons",
+       "n": 4,
+       "lapels": true
+      },
+      "vest",
+      "apron"
+     ]
+    },
+    "legwear": "trousers"
+   },
+   "colors": {
+    "shirt": "cloth",
+    "pants": "dark",
+    "hat_col": "dark",
+    "apron": "light"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "book",
+      "bottle",
+      "broom",
+      "bucket",
+      "lantern"
+     ],
+     "chance": 0.6
+    }
+   },
+   "skirt_len": 0.14
+  }
+ }
+}

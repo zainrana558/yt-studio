@@ -1,0 +1,24 @@
+{
+ "duration": 1.0,
+ "loop": true,
+ "proc": {
+  "gait": "walk",
+  "speed": 0.9
+ },
+ "root": {
+  "speed": 0.9
+ },
+ "events": [
+  {
+   "t": 0.0,
+   "type": "plant",
+   "foot": "hl"
+  },
+  {
+   "t": 0.5,
+   "type": "plant",
+   "foot": "hr"
+  }
+ ],
+ "skeleton": "beast"
+}

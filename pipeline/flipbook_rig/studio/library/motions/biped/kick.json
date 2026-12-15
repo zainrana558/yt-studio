@@ -1,0 +1,43 @@
+{
+ "duration": 0.9,
+ "base": "guard",
+ "keys": [
+  {
+   "t": 0,
+   "pose": "guard",
+   "ease": "inout"
+  },
+  {
+   "t": 0.2,
+   "pose": "kick_chamber",
+   "ease": "inout"
+  },
+  {
+   "t": 0.32,
+   "pose": "kick_out",
+   "ease": "out"
+  },
+  {
+   "t": 0.5,
+   "pose": "kick_chamber",
+   "ease": "inout"
+  },
+  {
+   "t": 0.9,
+   "pose": "guard",
+   "ease": "inout"
+  }
+ ],
+ "events": [
+  {
+   "t": 0.32,
+   "type": "impact",
+   "part": "r_ankle"
+  }
+ ],
+ "tags": [
+  "fight",
+  "attack"
+ ],
+ "skeleton": "biped"
+}

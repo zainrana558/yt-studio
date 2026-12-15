@@ -1,0 +1,27 @@
+{
+  "topic": "Night Camp Hand-to-Hand Duel (10s Cinematic Showcase)",
+  "question": "Who wins when a hot-headed brawler swings first against a calm counter-fighter?",
+  "facts": [
+    {
+      "id": "f01",
+      "claim": "Original fictional martial-arts choreography showcase demonstrating anticipation, slip-parry counter, and uppercut KO.",
+      "date": "2026",
+      "place": "Lantern-lit night camp",
+      "sources": [
+        {
+          "title": "YT-Studio Choreography Brief",
+          "url": "https://github.com/zainrana558/yt-studio",
+          "type": "production"
+        },
+        {
+          "title": "Flipbook Animator Craft Rules",
+          "url": "https://github.com/zainrana558/yt-studio",
+          "type": "production"
+        }
+      ],
+      "confidence": "high",
+      "visual_potential": 5
+    }
+  ],
+  "myths_to_avoid": []
+}

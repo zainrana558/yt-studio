@@ -1,0 +1,61 @@
+{
+ "skeleton": "beast",
+ "name": "Wild boar",
+ "size": 0.6,
+ "body": {
+  "len": 0.66,
+  "chest_r": 0.26,
+  "hip_r": 0.21,
+  "height": 0.74,
+  "hip_height": 0.72,
+  "belly": 0.03,
+  "hump": 0.06,
+  "hump_pos": 0.85
+ },
+ "legs": {
+  "fore": [
+   0.16,
+   0.16,
+   0.08
+  ],
+  "hind": [
+   0.17,
+   0.16,
+   0.1
+  ],
+  "w": 0.065,
+  "foot": "cloven",
+  "hind_hock": 0.4
+ },
+ "neck": {
+  "len": 0.12,
+  "angle": 10,
+  "w": 0.2,
+  "mane_neck": 0.5
+ },
+ "head": {
+  "r": 0.14,
+  "snout_len": 0.16,
+  "snout_r": 0.06,
+  "snout_drop": 0.03,
+  "ears": "pointy",
+  "ear_size": 0.7,
+  "nose_size": 1.3,
+  "tusks": true,
+  "angle": -25,
+  "lid": 0.4
+ },
+ "tail": {
+  "type": "tuft",
+  "len": 0.15,
+  "lift": -0.1,
+  "w": 0.02
+ },
+ "coat": {
+  "base": "#4E3E32",
+  "shade": "#2A201A",
+  "nose": "#3A2E28",
+  "mane": "#2A201A",
+  "horn": "#F0E8D6"
+ }
+}

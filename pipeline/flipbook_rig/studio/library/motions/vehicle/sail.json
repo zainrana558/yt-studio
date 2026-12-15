@@ -1,0 +1,21 @@
+{
+ "duration": 3.0,
+ "loop": true,
+ "bob": [
+  0.03,
+  3.0,
+  2.0
+ ],
+ "root": {
+  "speed": 1.2
+ },
+ "state": {
+  "oars": -55
+ },
+ "tags": [
+  "move",
+  "water"
+ ],
+ "note": "oars shipped up, the sail does the work",
+ "skeleton": "vehicle"
+}

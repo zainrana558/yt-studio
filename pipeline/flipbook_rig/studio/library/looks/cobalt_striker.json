@@ -1,0 +1,73 @@
+{
+  "name": "Cobalt Striker",
+  "skeleton": "biped",
+  "notes": "lean, poised counter-fighter: alert wide eyes, arched brows, cobalt split-hem coat, sash, hand wraps",
+  "build": {
+    "belly": 0.9,
+    "head_w": 0.98,
+    "head_h": 1.06,
+    "scale_vs_horse": 1.6,
+    "proportions": {
+      "thigh": 0.215,
+      "shin": 0.21,
+      "spine": 0.275,
+      "upper": 0.178,
+      "fore": 0.172,
+      "hip_w": 0.045,
+      "sh_w": 0.066,
+      "head_r": 0.132
+    }
+  },
+  "face": {
+    "style": "A",
+    "lid": 0.12,
+    "tweak": {
+      "rx": 0.172,
+      "ry": 0.165,
+      "pr": 0.056,
+      "lid": 0.12,
+      "brow_w": 0.075,
+      "brow_gap": 0.095,
+      "mw": 1.0
+    }
+  },
+  "colors": {
+    "shirt": "#224B6E",
+    "shirt_sh": "#14314A",
+    "pants": "#252C38",
+    "pants_sh": "#151A22",
+    "boots": "#262220",
+    "puttee": "#262220",
+    "leather": "#5A4634",
+    "leather_sh": "#34281E",
+    "brass": "#D4AF37",
+    "hair": "#231E20",
+    "hair_sh": "#120F10",
+    "steel": "#A8B2BC",
+    "steel_sh": "#66707A",
+    "plume": "#D4AF37",
+    "fur": "#35404E",
+    "hat_col": "#1F2A38",
+    "hat_sh": "#111720",
+    "wrap": "#2E4E8C",
+    "wrap_sh": "#1A2D55",
+    "lacing": "#2E4E8C",
+    "sash": "#D4AF37"
+  },
+  "parts": {
+    "hair_back": "braid",
+    "coat": "split_hem",
+    "waist": "sash_knot",
+    "collar": "high_collar",
+    "shoulder": "cloth_wrap",
+    "bracer": "steel",
+    "legwear": {
+      "kind": "riding_boots",
+      "upturned_toe": false,
+      "width": 1.25,
+      "thigh": 0.042
+    }
+  },
+  "hands": {},
+  "hat": "none"
+}

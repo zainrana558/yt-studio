@@ -1,0 +1,307 @@
+{
+ "name": "Second World War",
+ "skin": [
+  "light",
+  "medium",
+  "tan",
+  "brown",
+  "dark"
+ ],
+ "hair_tone": [
+  "dark",
+  "brown",
+  "fair"
+ ],
+ "palette": {
+  "olive": [
+   "#6E7048",
+   "#7A7A52"
+  ],
+  "khaki": [
+   "#A59C7C",
+   "#9C9273"
+  ],
+  "field_grey": [
+   "#6E7262"
+  ],
+  "steel": [
+   "#5E6448",
+   "#6A6E62"
+  ],
+  "leather": [
+   "#5A3E2A"
+  ],
+  "dark": [
+   "#3A3630"
+  ]
+ },
+ "roles": {
+  "gi": {
+   "bodies": [
+    "average",
+    "slim",
+    "heavy",
+    "stocky",
+    "tall",
+    "muscular"
+   ],
+   "parts": {
+    "helmet": {
+     "kind": "pot_helm"
+    },
+    "hair": "crop",
+    "facial_hair": {
+     "pick": [
+      "stubble"
+     ],
+     "chance": 0.4
+    },
+    "coat": {
+     "kind": "buttons",
+     "n": 4
+    },
+    "armour": {
+     "pick": [
+      "cross_belt"
+     ],
+     "chance": 0.6
+    },
+    "waist": "belt_buckle",
+    "legwear": {
+     "pick": [
+      "puttees",
+      "tall_boots"
+     ]
+    },
+    "back": {
+     "pick": [
+      "pack"
+     ],
+     "chance": 0.6
+    }
+   },
+   "colors": {
+    "shirt": "olive",
+    "pants": "olive",
+    "puttee": "khaki",
+    "hat_col": "steel",
+    "boots": "leather"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "rifle",
+      "rifle_bayonet",
+      "pistol"
+     ]
+    }
+   },
+   "worn": {
+    "hip_l": {
+     "pick": [
+      "canteen"
+     ],
+     "chance": 0.6
+    }
+   },
+   "skirt_len": 0.08
+  },
+  "british": {
+   "bodies": [
+    "average",
+    "slim",
+    "heavy",
+    "stocky",
+    "tall",
+    "muscular"
+   ],
+   "parts": {
+    "helmet": {
+     "pick": [
+      {
+       "kind": "combat_helmet",
+       "flare": true
+      },
+      "beret"
+     ],
+     "w": [
+      3,
+      1
+     ]
+    },
+    "hair": "crop",
+    "facial_hair": {
+     "pick": [
+      "bushy_mustache",
+      "stubble"
+     ],
+     "chance": 0.35
+    },
+    "coat": {
+     "kind": "buttons",
+     "n": 4
+    },
+    "armour": "cross_belt",
+    "waist": "belt_buckle",
+    "legwear": "puttees",
+    "back": {
+     "pick": [
+      "pack"
+     ],
+     "chance": 0.6
+    }
+   },
+   "colors": {
+    "shirt": "khaki",
+    "pants": "khaki",
+    "puttee": "khaki",
+    "hat_col": "steel",
+    "steel": "steel",
+    "leather": "leather"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "rifle",
+      "rifle_bayonet",
+      "smg",
+      "binoculars"
+     ],
+     "w": [
+      3,
+      2,
+      2,
+      1
+     ]
+    }
+   },
+   "worn": {
+    "hip_l": {
+     "pick": [
+      "canteen",
+      "grenade"
+     ],
+     "chance": 0.5
+    }
+   },
+   "skirt_len": 0.08
+  },
+  "german": {
+   "bodies": [
+    "average",
+    "slim",
+    "heavy",
+    "stocky",
+    "tall",
+    "muscular"
+   ],
+   "parts": {
+    "helmet": {
+     "pick": [
+      {
+       "kind": "combat_helmet"
+      },
+      "peaked_cap"
+     ],
+     "w": [
+      3,
+      1
+     ]
+    },
+    "hair": "crop",
+    "coat": {
+     "kind": "buttons",
+     "n": 5
+    },
+    "armour": {
+     "pick": [
+      "cross_belt"
+     ],
+     "chance": 0.7
+    },
+    "waist": "belt_buckle",
+    "legwear": "tall_boots",
+    "back": {
+     "pick": [
+      "pack"
+     ],
+     "chance": 0.5
+    }
+   },
+   "colors": {
+    "shirt": "field_grey",
+    "pants": "field_grey",
+    "hat_col": "field_grey",
+    "steel": "steel",
+    "boots": "dark",
+    "leather": "leather"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "rifle",
+      "smg",
+      "stick_grenade",
+      "machine_gun"
+     ],
+     "w": [
+      3,
+      2,
+      1,
+      1
+     ]
+    }
+   },
+   "skirt_len": 0.1
+  },
+  "officer": {
+   "bodies": [
+    "average",
+    "tall",
+    "slim"
+   ],
+   "parts": {
+    "helmet": {
+     "kind": "peaked_cap"
+    },
+    "hair": {
+     "pick": [
+      "crop",
+      "swept"
+     ]
+    },
+    "facial_hair": {
+     "pick": [
+      "bushy_mustache"
+     ],
+     "chance": 0.3
+    },
+    "coat": {
+     "kind": "buttons",
+     "n": 4
+    },
+    "armour": "cross_belt",
+    "waist": "belt_buckle",
+    "legwear": "riding_boots"
+   },
+   "colors": {
+    "shirt": "olive",
+    "pants": "khaki",
+    "hat_col": "olive",
+    "boots": "leather",
+    "leather": "leather"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "pistol",
+      "binoculars",
+      "map",
+      "radio"
+     ]
+    }
+   },
+   "skirt_len": 0.08
+  }
+ }
+}

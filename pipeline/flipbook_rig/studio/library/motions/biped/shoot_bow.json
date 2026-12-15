@@ -1,0 +1,51 @@
+{
+ "duration": 1.6,
+ "keys": [
+  {
+   "t": 0,
+   "pose": "stand",
+   "ease": "inout"
+  },
+  {
+   "t": 0.35,
+   "pose": "bow_nock",
+   "ease": "inout"
+  },
+  {
+   "t": 0.8,
+   "pose": "bow_draw",
+   "ease": "inout"
+  },
+  {
+   "t": 1.05,
+   "pose": "bow_draw",
+   "ease": "inout"
+  },
+  {
+   "t": 1.1,
+   "pose": {
+    "use": "bow_draw",
+    "r_el": 108.9,
+    "r_sh_sw": 74.5
+   },
+   "ease": "out"
+  },
+  {
+   "t": 1.6,
+   "pose": "stand",
+   "ease": "inout"
+  }
+ ],
+ "events": [
+  {
+   "t": 1.08,
+   "type": "release",
+   "part": "r_wrist"
+  }
+ ],
+ "tags": [
+  "fight",
+  "ranged"
+ ],
+ "skeleton": "biped"
+}

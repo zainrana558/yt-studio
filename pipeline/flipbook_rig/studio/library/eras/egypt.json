@@ -1,0 +1,275 @@
+{
+ "name": "Ancient Egypt",
+ "skin": [
+  "tan",
+  "brown",
+  "medium"
+ ],
+ "hair_tone": [
+  "dark"
+ ],
+ "palette": {
+  "linen": [
+   "#EFE6D2",
+   "#E6DCC6",
+   "#F4EEDD"
+  ],
+  "gold": [
+   "#D2A93E",
+   "#C99A3B"
+  ],
+  "blue": [
+   "#2E5A9E",
+   "#3A6AAE"
+  ],
+  "dark": [
+   "#3A2A20",
+   "#2A1E18"
+  ],
+  "leather": [
+   "#8A6A48",
+   "#7A5D42"
+  ],
+  "metal": [
+   "#B87A3E",
+   "#C9A54E"
+  ]
+ },
+ "roles": {
+  "pharaoh": {
+   "bodies": [
+    "average",
+    "tall",
+    "slim"
+   ],
+   "parts": {
+    "helmet": {
+     "kind": "nemes"
+    },
+    "hair": "shaved",
+    "collar": "high_collar",
+    "coat": {
+     "kind": "robe_trim"
+    },
+    "waist": "sash_knot",
+    "legwear": "sandals",
+    "bracer": "leather"
+   },
+   "colors": {
+    "shirt": "linen",
+    "trim": "gold",
+    "sash": "blue",
+    "pants": "linen",
+    "hat_col": "gold",
+    "leather": "gold"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "staff",
+      "khopesh",
+      "scroll"
+     ]
+    }
+   },
+   "skirt_len": 0.24
+  },
+  "soldier": {
+   "bodies": [
+    "average",
+    "slim",
+    "heavy",
+    "stocky",
+    "tall",
+    "muscular"
+   ],
+   "parts": {
+    "helmet": {
+     "pick": [
+      "headscarf"
+     ],
+     "chance": 0.5
+    },
+    "hair": {
+     "pick": [
+      "crop",
+      "shaved"
+     ]
+    },
+    "armour": {
+     "pick": [
+      "scale_vest",
+      "cross_belt"
+     ],
+     "chance": 0.6
+    },
+    "coat": "plain",
+    "waist": "belt_buckle",
+    "legwear": "sandals",
+    "bracer": "leather"
+   },
+   "colors": {
+    "shirt": "linen",
+    "pants": "linen",
+    "hat_col": "linen",
+    "wrap": "linen",
+    "leather": "leather",
+    "steel": "metal"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "khopesh",
+      "spear_leaf",
+      "bow_recurve",
+      "axe_battle"
+     ]
+    },
+    "l": {
+     "pick": [
+      "dhal"
+     ],
+     "chance": 0.5
+    }
+   },
+   "skirt_len": 0.14
+  },
+  "worker": {
+   "bodies": [
+    "average",
+    "slim",
+    "heavy",
+    "stocky",
+    "tall",
+    "muscular",
+    "child",
+    "elder"
+   ],
+   "parts": {
+    "helmet": {
+     "pick": [
+      "headscarf"
+     ],
+     "chance": 0.3
+    },
+    "hair": {
+     "pick": [
+      "crop",
+      "shaved",
+      "short"
+     ]
+    },
+    "coat": "plain",
+    "waist": "rope_belt",
+    "legwear": {
+     "pick": [
+      "sandals",
+      "bare"
+     ]
+    },
+    "bracer": {
+     "pick": [
+      "bare_forearm"
+     ],
+     "chance": 0.6
+    }
+   },
+   "colors": {
+    "shirt": "linen",
+    "pants": "linen",
+    "hat_col": "linen",
+    "wrap": "linen"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "amphora",
+      "basket",
+      "hammer",
+      "shovel",
+      "bowl",
+      "gourd"
+     ]
+    }
+   },
+   "skirt_len": 0.14
+  },
+  "priest": {
+   "bodies": [
+    "average",
+    "heavy",
+    "elder"
+   ],
+   "parts": {
+    "hair": "shaved",
+    "coat": {
+     "kind": "robe_trim",
+     "wrap": true
+    },
+    "collar": "high_collar",
+    "waist": "sash_knot",
+    "legwear": "sandals"
+   },
+   "colors": {
+    "shirt": "linen",
+    "trim": "gold",
+    "sash": "gold",
+    "pants": "linen"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "scroll",
+      "oil_lamp",
+      "prayer_beads",
+      "staff"
+     ]
+    }
+   },
+   "skirt_len": 0.4
+  },
+  "noblewoman": {
+   "bodies": [
+    "woman",
+    "woman_tall"
+   ],
+   "parts": {
+    "hair": {
+     "pick": [
+      "long",
+      "bob"
+     ]
+    },
+    "helmet": {
+     "pick": [
+      "crown"
+     ],
+     "chance": 0.3
+    },
+    "collar": "high_collar",
+    "coat": {
+     "kind": "robe_trim"
+    },
+    "waist": "sash_knot",
+    "legwear": "sandals"
+   },
+   "colors": {
+    "shirt": "linen",
+    "trim": "gold",
+    "sash": "blue",
+    "pants": "linen",
+    "hat_col": "gold"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "cup",
+      "bowl"
+     ],
+     "chance": 0.4
+    }
+   },
+   "skirt_len": 0.45
+  }
+ }
+}

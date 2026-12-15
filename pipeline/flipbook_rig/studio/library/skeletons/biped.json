@@ -1,0 +1,217 @@
+{
+ "about": "people of any era and build (rig2d -> biped.Biped). Side or 3/4 view; yaw +pi/2 faces right.",
+ "joints": [
+  "hip",
+  "neck",
+  "head",
+  "l_hip",
+  "r_hip",
+  "l_knee",
+  "r_knee",
+  "l_ankle",
+  "r_ankle",
+  "l_toe",
+  "r_toe",
+  "l_sh",
+  "r_sh",
+  "l_elbow",
+  "r_elbow",
+  "l_wrist",
+  "r_wrist"
+ ],
+ "attach": {
+  "hand_r": "r_wrist",
+  "hand_l": "l_wrist",
+  "back": "neck",
+  "hip_l": "hip",
+  "hip_r": "hip",
+  "belt": "hip",
+  "head_top": "head",
+  "seat": "hip"
+ },
+ "channels": {
+  "lean": [
+   -100,
+   100
+  ],
+  "spine": [
+   -60,
+   60
+  ],
+  "twist": [
+   -60,
+   60
+  ],
+  "tilt": [
+   -40,
+   40
+  ],
+  "head_pitch": [
+   -70,
+   70
+  ],
+  "head_yaw": [
+   -80,
+   80
+  ],
+  "head_tilt": [
+   -80,
+   80
+  ],
+  "bob": [
+   -0.6,
+   0.6
+  ],
+  "brow": [
+   -1,
+   1
+  ],
+  "eyes_open": [
+   0,
+   1
+  ],
+  "pupil_x": [
+   -1,
+   1
+  ],
+  "pupil_y": [
+   -1,
+   1
+  ],
+  "hat_jig": [
+   -1,
+   1
+  ],
+  "hat_lift": [
+   0,
+   1
+  ],
+  "hem": [
+   -1,
+   1
+  ],
+  "l_sh_sw": [
+   -200,
+   200
+  ],
+  "l_sh_ab": [
+   -30,
+   180
+  ],
+  "l_el": [
+   -5,
+   175
+  ],
+  "l_el_ab": [
+   -180,
+   180
+  ],
+  "l_el_abw": [
+   0,
+   1
+  ],
+  "l_grip": [
+   -180,
+   180
+  ],
+  "l_aim": [
+   -90,
+   90
+  ],
+  "l_hip_sw": [
+   -90,
+   150
+  ],
+  "l_hip_ab": [
+   -30,
+   80
+  ],
+  "l_knee": [
+   -5,
+   170
+  ],
+  "r_sh_sw": [
+   -200,
+   200
+  ],
+  "r_sh_ab": [
+   -30,
+   180
+  ],
+  "r_el": [
+   -5,
+   175
+  ],
+  "r_el_ab": [
+   -180,
+   180
+  ],
+  "r_el_abw": [
+   0,
+   1
+  ],
+  "r_grip": [
+   -180,
+   180
+  ],
+  "r_aim": [
+   -90,
+   90
+  ],
+  "r_hip_sw": [
+   -90,
+   150
+  ],
+  "r_hip_ab": [
+   -30,
+   80
+  ],
+  "r_knee": [
+   -5,
+   170
+  ]
+ },
+ "unitless": [
+  "bob",
+  "brow",
+  "eyes_open",
+  "pupil_x",
+  "pupil_y",
+  "l_el_abw",
+  "r_el_abw",
+  "hat_jig",
+  "hat_lift",
+  "hem"
+ ],
+ "notes": {
+  "sh_sw": "arm swing from the torso: 90 = straight out in front of the chest, 150 = overhead, - = behind",
+  "twist": "+ turns the chest so the left shoulder leads, - so the right shoulder leads",
+  "grip": "a held item's angle against the forearm (90 = fist grip, 0 = continues the forearm)",
+  "aim": "a held item's own direction whatever the arm does (0 = forward, + = up)",
+  "bob": "in body heights; the feet stay on the ground unless the clip moves the root"
+ },
+ "part_slots": [
+  "helmet",
+  "hair",
+  "hair_back",
+  "facial_hair",
+  "coat",
+  "armour",
+  "collar",
+  "waist",
+  "legwear",
+  "bracer",
+  "shoulder",
+  "back"
+ ],
+ "masks": [
+  "full",
+  "upper",
+  "lower",
+  "arms",
+  "r_arm",
+  "l_arm",
+  "head"
+ ],
+ "name": "biped"
+}

@@ -1,0 +1,88 @@
+{
+ "name": "Submachine gun (1920s to WW2)",
+ "kind": "shape",
+ "category": "weapon/firearm",
+ "hold": 180,
+ "attach": {
+  "grip": [
+   0,
+   0
+  ],
+  "grip2": [
+   0.22,
+   0
+  ],
+  "tip": [
+   0.42,
+   -0.01
+  ],
+  "mount": "back"
+ },
+ "parts": [
+  {
+   "type": "poly",
+   "pts": [
+    [
+     -0.24,
+     -0.01
+    ],
+    [
+     -0.02,
+     -0.014
+    ],
+    [
+     -0.02,
+     0.02
+    ],
+    [
+     -0.22,
+     0.05
+    ]
+   ],
+   "color": "wood"
+  },
+  {
+   "type": "rect",
+   "x": 0.08,
+   "y": -0.016,
+   "w": 0.22,
+   "h": 0.04,
+   "r": 0.006,
+   "color": "iron"
+  },
+  {
+   "type": "haft",
+   "x0": 0.18,
+   "x1": 0.42,
+   "w": 0.016,
+   "color": "iron"
+  },
+  {
+   "type": "bands",
+   "x0": 0.24,
+   "x1": 0.36,
+   "n": 6,
+   "w": 0.022,
+   "color": "iron"
+  },
+  {
+   "type": "rect",
+   "x": 0.02,
+   "y": 0.025,
+   "w": 0.03,
+   "h": 0.06,
+   "r": 0.006,
+   "ang": -12,
+   "color": "wood"
+  },
+  {
+   "type": "circle",
+   "x": 0.12,
+   "y": 0.05,
+   "r": 0.045,
+   "color": "iron"
+  }
+ ],
+ "size": 0.6699999999999999,
+ "skeleton": "item"
+}

@@ -1,0 +1,53 @@
+{
+ "skeleton": "beast",
+ "name": "Pig",
+ "size": 0.55,
+ "body": {
+  "len": 0.7,
+  "chest_r": 0.25,
+  "hip_r": 0.24,
+  "height": 0.6,
+  "hip_height": 0.6,
+  "belly": 0.06
+ },
+ "legs": {
+  "fore": [
+   0.16,
+   0.16,
+   0.08
+  ],
+  "hind": [
+   0.17,
+   0.16,
+   0.1
+  ],
+  "w": 0.07,
+  "foot": "cloven",
+  "hind_hock": 0.4
+ },
+ "neck": {
+  "len": 0.12,
+  "angle": 15,
+  "w": 0.2
+ },
+ "head": {
+  "r": 0.15,
+  "snout_len": 0.1,
+  "snout_r": 0.07,
+  "snout_drop": 0.0,
+  "ears": "floppy",
+  "ear_size": 0.8,
+  "nose_size": 1.6,
+  "angle": -15
+ },
+ "tail": {
+  "type": "curl",
+  "len": 0.12,
+  "w": 0.025
+ },
+ "coat": {
+  "base": "#E8B0A8",
+  "shade": "#B07068",
+  "nose": "#D88E86"
+ }
+}

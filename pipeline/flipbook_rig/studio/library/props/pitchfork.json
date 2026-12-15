@@ -1,0 +1,86 @@
+{
+ "name": "Pitchfork",
+ "kind": "shape",
+ "category": "tool",
+ "hold": 90,
+ "colors": {},
+ "attach": {
+  "grip": [
+   0,
+   0
+  ],
+  "grip2": [
+   -0.25,
+   0
+  ],
+  "tip": [
+   0.95,
+   0
+  ],
+  "mount": "back"
+ },
+ "parts": [
+  {
+   "type": "haft",
+   "x0": -0.3,
+   "x1": 0.85,
+   "w": 0.018,
+   "color": "wood"
+  },
+  {
+   "type": "rect",
+   "x": 0.86,
+   "y": 0,
+   "w": 0.014,
+   "h": 0.07,
+   "color": "iron"
+  },
+  {
+   "type": "line",
+   "pts": [
+    [
+     0.86,
+     -0.03
+    ],
+    [
+     1.0,
+     -0.035
+    ]
+   ],
+   "w": 0.008,
+   "color": "iron"
+  },
+  {
+   "type": "line",
+   "pts": [
+    [
+     0.86,
+     0.0
+    ],
+    [
+     1.0,
+     0.0
+    ]
+   ],
+   "w": 0.008,
+   "color": "iron"
+  },
+  {
+   "type": "line",
+   "pts": [
+    [
+     0.86,
+     0.03
+    ],
+    [
+     1.0,
+     0.035
+    ]
+   ],
+   "w": 0.008,
+   "color": "iron"
+  }
+ ],
+ "size": 1.15,
+ "skeleton": "item"
+}

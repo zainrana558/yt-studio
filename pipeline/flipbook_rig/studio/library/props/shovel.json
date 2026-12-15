@@ -1,0 +1,60 @@
+{
+ "name": "Shovel (trench spade)",
+ "kind": "shape",
+ "category": "tool",
+ "hold": 90,
+ "colors": {},
+ "attach": {
+  "grip": [
+   0,
+   0
+  ],
+  "grip2": [
+   -0.12,
+   0
+  ],
+  "tip": [
+   0.6,
+   0
+  ],
+  "mount": "back"
+ },
+ "parts": [
+  {
+   "type": "haft",
+   "x0": -0.15,
+   "x1": 0.5,
+   "w": 0.018,
+   "color": "wood"
+  },
+  {
+   "type": "poly",
+   "smooth": true,
+   "pts": [
+    [
+     0.48,
+     -0.05
+    ],
+    [
+     0.62,
+     -0.055
+    ],
+    [
+     0.7,
+     0.0
+    ],
+    [
+     0.62,
+     0.055
+    ],
+    [
+     0.48,
+     0.05
+    ]
+   ],
+   "color": "iron"
+  }
+ ],
+ "size": 0.65,
+ "skeleton": "item"
+}

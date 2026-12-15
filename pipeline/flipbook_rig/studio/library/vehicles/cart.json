@@ -1,0 +1,196 @@
+{
+ "name": "Two-wheel farm cart (horse or ox drawn)",
+ "category": "vehicle/animal_drawn",
+ "era": [
+  "medieval",
+  "mughal",
+  "victorian",
+  "wild_west",
+  "ottoman",
+  "steppe"
+ ],
+ "size": [
+  2.6,
+  1.2
+ ],
+ "colors": {
+  "wood": "#8A6340",
+  "wood2": "#6B4A2E",
+  "dark": "#2E2C28"
+ },
+ "body_pivot": [
+  -0.2,
+  -0.5
+ ],
+ "attach": {
+  "seats": {
+   "driver": {
+    "at": [
+     0.45,
+     -0.98
+    ],
+    "pose": "sit"
+   }
+  },
+  "hitch": [
+   1.85,
+   -0.78
+  ]
+ },
+ "clips": [
+  "roll",
+  "idle_cart"
+ ],
+ "parts": [
+  {
+   "type": "poly",
+   "pts": [
+    [
+     -1.0,
+     -0.72
+    ],
+    [
+     0.65,
+     -0.72
+    ],
+    [
+     0.65,
+     -0.96
+    ],
+    [
+     -1.0,
+     -0.96
+    ]
+   ],
+   "color": "wood"
+  },
+  {
+   "type": "line",
+   "pts": [
+    [
+     -1.0,
+     -0.84
+    ],
+    [
+     0.65,
+     -0.84
+    ]
+   ],
+   "w": 0.008,
+   "color": "wood2",
+   "ink": 0
+  },
+  {
+   "type": "line",
+   "pts": [
+    [
+     -0.95,
+     -1.1
+    ],
+    [
+     0.6,
+     -1.1
+    ]
+   ],
+   "w": 0.025,
+   "color": "wood2"
+  },
+  {
+   "type": "line",
+   "pts": [
+    [
+     -0.9,
+     -0.96
+    ],
+    [
+     -0.9,
+     -1.1
+    ]
+   ],
+   "w": 0.02,
+   "color": "wood2"
+  },
+  {
+   "type": "line",
+   "pts": [
+    [
+     -0.2,
+     -0.96
+    ],
+    [
+     -0.2,
+     -1.1
+    ]
+   ],
+   "w": 0.02,
+   "color": "wood2"
+  },
+  {
+   "type": "line",
+   "pts": [
+    [
+     0.55,
+     -0.96
+    ],
+    [
+     0.55,
+     -1.1
+    ]
+   ],
+   "w": 0.02,
+   "color": "wood2"
+  },
+  {
+   "type": "rect",
+   "x": 0.45,
+   "y": -0.92,
+   "w": 0.3,
+   "h": 0.06,
+   "r": 0.02,
+   "color": "wood2"
+  },
+  {
+   "type": "line",
+   "pts": [
+    [
+     0.6,
+     -0.74
+    ],
+    [
+     1.85,
+     -0.78
+    ]
+   ],
+   "w": 0.035,
+   "color": "wood"
+  },
+  {
+   "type": "line",
+   "pts": [
+    [
+     -1.0,
+     -0.72
+    ],
+    [
+     -1.25,
+     -0.05
+    ]
+   ],
+   "w": 0.03,
+   "color": "wood2"
+  },
+  {
+   "type": "wheel",
+   "x": -0.2,
+   "y": -0.5,
+   "r": 0.5,
+   "on": "ground",
+   "spokes": 10,
+   "tire": "wood2",
+   "rim": "wood",
+   "rim_k": 0.86
+  }
+ ],
+ "skeleton": "vehicle",
+ "kind": "vehicle"
+}

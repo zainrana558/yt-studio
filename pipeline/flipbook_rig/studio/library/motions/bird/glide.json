@@ -1,0 +1,11 @@
+{
+ "duration": 2.0,
+ "loop": true,
+ "proc": {
+  "action": "glide"
+ },
+ "root": {
+  "speed": 2.4
+ },
+ "skeleton": "bird"
+}

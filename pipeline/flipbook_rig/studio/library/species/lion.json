@@ -1,0 +1,54 @@
+{
+ "skeleton": "beast",
+ "name": "Lion",
+ "size": 1.0,
+ "body": {
+  "len": 0.75,
+  "chest_r": 0.24,
+  "hip_r": 0.19,
+  "height": 0.78,
+  "hip_height": 0.74,
+  "belly": 0.0
+ },
+ "legs": {
+  "fore": [
+   0.27,
+   0.26,
+   0.1
+  ],
+  "hind": [
+   0.28,
+   0.26,
+   0.16
+  ],
+  "w": 0.095,
+  "foot": "paw"
+ },
+ "neck": {
+  "len": 0.22,
+  "angle": 30,
+  "w": 0.18
+ },
+ "head": {
+  "r": 0.16,
+  "snout_len": 0.1,
+  "snout_r": 0.08,
+  "snout_drop": 0.03,
+  "ears": "round",
+  "ear_size": 0.8,
+  "mane": 1.0,
+  "lid": 0.4
+ },
+ "tail": {
+  "type": "tuft",
+  "len": 0.55,
+  "lift": 0.2,
+  "w": 0.04
+ },
+ "coat": {
+  "base": "#D2A45C",
+  "shade": "#8E6A30",
+  "belly": "#EED6A6",
+  "mane": "#8A4E22"
+ }
+}

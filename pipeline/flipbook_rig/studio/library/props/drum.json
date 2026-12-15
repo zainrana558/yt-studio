@@ -1,0 +1,57 @@
+{
+ "name": "Drum (marching)",
+ "kind": "shape",
+ "category": "prop/music",
+ "hold": 0,
+ "attach": {
+  "grip": [
+   0,
+   0
+  ],
+  "mount": "hip"
+ },
+ "parts": [
+  {
+   "type": "rect",
+   "x": 0.0,
+   "y": 0.06,
+   "w": 0.18,
+   "h": 0.12,
+   "r": 0.01,
+   "color": "cloth"
+  },
+  {
+   "type": "line",
+   "pts": [
+    [
+     -0.09,
+     0.0
+    ],
+    [
+     -0.03,
+     0.12
+    ],
+    [
+     0.03,
+     0.0
+    ],
+    [
+     0.09,
+     0.12
+    ]
+   ],
+   "w": 0.004,
+   "color": "white"
+  },
+  {
+   "type": "ellipse",
+   "x": 0.0,
+   "y": 0.0,
+   "rx": 0.09,
+   "ry": 0.02,
+   "color": "paper"
+  }
+ ],
+ "size": 0.2,
+ "skeleton": "item"
+}

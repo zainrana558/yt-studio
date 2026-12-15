@@ -1,0 +1,158 @@
+{
+  "meta": {
+    "slug": "hand_fight_10s",
+    "title": "Never Blink First \u2014 10s Hand-to-Hand Fight",
+    "format": "short",
+    "aspect": "16:9",
+    "wps": 3.0,
+    "target_s": 10.0,
+    "min_s": 8.0,
+    "max_s": 12.0,
+    "loop": false
+  },
+  "characters": [
+    {
+      "id": "narrator",
+      "role": "narrator",
+      "name": "Narrator",
+      "want": "deliver punchy play-by-play tension",
+      "quirk": "dry wit",
+      "speaks": true,
+      "voice": {
+        "gender": "male",
+        "age": "adult",
+        "accent": "neutral",
+        "delivery": "dramatic",
+        "pace": "brisk"
+      }
+    },
+    {
+      "id": "brawler",
+      "role": "rival",
+      "name": "Crimson Brawler",
+      "want": "knock out his rival with one heavy swing",
+      "quirk": "telegraphs punches when angry",
+      "speaks": false,
+      "voice": {}
+    },
+    {
+      "id": "striker",
+      "role": "lead",
+      "name": "Cobalt Striker",
+      "want": "read the opening and finish in two clean counters",
+      "quirk": "calm smirk before every counter",
+      "speaks": false,
+      "voice": {}
+    }
+  ],
+  "locations": [
+    {
+      "id": "night_camp",
+      "name": "Lantern-lit Night Camp",
+      "era": "timeless",
+      "time_of_day": "night"
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01",
+      "act": "hook",
+      "connector": "HOOK",
+      "purpose": "Establish the two rivals squared off in flickering lantern light.",
+      "fact_ids": [
+        "f01"
+      ],
+      "location": "night_camp",
+      "visual": "Wide low-angle shot: Crimson Brawler on the left and Cobalt Striker on the right bounce in fighting stances between glowing lanterns and rising embers.",
+      "lines": [
+        {
+          "id": "l01",
+          "speaker": "narrator",
+          "kind": "vo",
+          "text": "Two rivals. Dark camp. Zero rules.",
+          "delivery": "dramatic"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "act": "setup",
+      "connector": "THEREFORE",
+      "purpose": "Brawler chambers and throws an aggressive jab-cross combination.",
+      "fact_ids": [
+        "f01"
+      ],
+      "location": "night_camp",
+      "visual": "Medium close-up: Crimson Brawler narrows his eyes, coils back, and lunges forward with a snappy jab-cross while Cobalt Striker stays cool.",
+      "lines": [
+        {
+          "id": "l02",
+          "speaker": "narrator",
+          "kind": "vo",
+          "text": "First swing, telegraphed from miles away.",
+          "delivery": "urgent"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "act": "turn",
+      "connector": "BUT",
+      "purpose": "Striker slips the cross, parries, and lands a crisp counter body blow.",
+      "fact_ids": [
+        "f01"
+      ],
+      "location": "night_camp",
+      "visual": "Low-angle medium full shot: Cobalt Striker ducks under the punch, parries with a spark, and drives a counter hook straight into Brawler's ribs.",
+      "lines": [
+        {
+          "id": "l03",
+          "speaker": "narrator",
+          "kind": "vo",
+          "text": "Slip, parry, straight to the ribs!",
+          "delivery": "excited"
+        }
+      ]
+    },
+    {
+      "id": "b04",
+      "act": "climax",
+      "connector": "THEREFORE",
+      "purpose": "Decisive rising uppercut with 2-frame hit-stop sends Brawler reeling.",
+      "fact_ids": [
+        "f01"
+      ],
+      "location": "night_camp",
+      "visual": "Dutch-angle close-up: Cobalt Striker coils low and blasts a rising uppercut; impact starburst flashes as Brawler's hat pops sky-high in shock.",
+      "lines": [
+        {
+          "id": "l04",
+          "speaker": "narrator",
+          "kind": "vo",
+          "text": "One rising uppercut.",
+          "delivery": "dramatic"
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "act": "payoff",
+      "connector": "PAYOFF",
+      "purpose": "Brawler slumps dazed on the dirt while Striker stands tall.",
+      "fact_ids": [
+        "f01"
+      ],
+      "location": "night_camp",
+      "visual": "Wide pullback: Crimson Brawler sits dazed with circling stars in the dust; Cobalt Striker lowers his guard with a calm smirk as embers drift past.",
+      "lines": [
+        {
+          "id": "l05",
+          "speaker": "narrator",
+          "kind": "vo",
+          "text": "Rule one: never blink first.",
+          "delivery": "sarcastic"
+        }
+      ]
+    }
+  ]
+}

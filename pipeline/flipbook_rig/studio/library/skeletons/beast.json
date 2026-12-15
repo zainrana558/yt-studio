@@ -1,0 +1,125 @@
+{
+ "about": "every four-legged animal but the horse (rig/beast.py). Units: shoulder height.",
+ "joints": [
+  "hip",
+  "chest",
+  "neck_base",
+  "head",
+  "snout",
+  "tail_base",
+  "tail_tip",
+  "fl_top",
+  "fl_knee",
+  "fl_ankle",
+  "fl_foot",
+  "fr_top",
+  "fr_knee",
+  "fr_ankle",
+  "fr_foot",
+  "hl_top",
+  "hl_knee",
+  "hl_ankle",
+  "hl_foot",
+  "hr_top",
+  "hr_knee",
+  "hr_ankle",
+  "hr_foot"
+ ],
+ "attach": {
+  "saddle": "chest",
+  "pack": "hip",
+  "mouth": "snout",
+  "head_top": "head"
+ },
+ "gaits": [
+  "stand",
+  "walk",
+  "trot",
+  "run"
+ ],
+ "extras": {
+  "sit": [
+   0,
+   1
+  ],
+  "lie": [
+   0,
+   1
+  ],
+  "rear": [
+   0,
+   1
+  ],
+  "graze": [
+   0,
+   1
+  ],
+  "head_pitch": [
+   -1.5,
+   1.5
+  ],
+  "jaw": [
+   0,
+   1
+  ],
+  "ear": [
+   -1,
+   1
+  ],
+  "tail": [
+   -1,
+   1
+  ],
+  "pitch": [
+   -0.6,
+   0.6
+  ],
+  "bob": [
+   -0.3,
+   0.3
+  ]
+ },
+ "species_enums": {
+  "head.ears": [
+   "pointy",
+   "small",
+   "round",
+   "floppy",
+   "long",
+   "side",
+   "elephant",
+   "none"
+  ],
+  "head.horns": [
+   "none",
+   "cow",
+   "ox",
+   "goat",
+   "ram",
+   "antlers"
+  ],
+  "tail.type": [
+   "thin",
+   "bushy",
+   "fluffy",
+   "tuft",
+   "curl",
+   "stub",
+   "none"
+  ],
+  "legs.foot": [
+   "paw",
+   "hoof",
+   "cloven",
+   "pad"
+  ],
+  "coat.pattern": [
+   "none",
+   "patches",
+   "spots",
+   "stripes",
+   "wool"
+  ]
+ },
+ "name": "beast"
+}

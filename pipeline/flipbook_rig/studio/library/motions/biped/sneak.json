@@ -1,0 +1,28 @@
+{
+ "duration": 1.4,
+ "loop": true,
+ "proc": {
+  "type": "sneak",
+  "intensity": 0.7
+ },
+ "root": {
+  "speed": 0.3
+ },
+ "events": [
+  {
+   "t": 0.0,
+   "type": "plant",
+   "foot": "l"
+  },
+  {
+   "t": 0.7,
+   "type": "plant",
+   "foot": "r"
+  }
+ ],
+ "tags": [
+  "locomotion",
+  "cycle"
+ ],
+ "skeleton": "biped"
+}

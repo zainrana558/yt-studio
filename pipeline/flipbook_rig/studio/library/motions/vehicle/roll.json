@@ -1,0 +1,12 @@
+{
+ "duration": 1.0,
+ "loop": true,
+ "shake": 0.005,
+ "root": {
+  "speed": 1.1
+ },
+ "tags": [
+  "move"
+ ],
+ "skeleton": "vehicle"
+}

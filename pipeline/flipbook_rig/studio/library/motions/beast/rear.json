@@ -1,0 +1,39 @@
+{
+ "duration": 1.4,
+ "keys": [
+  {
+   "t": 0,
+   "gait": "stand",
+   "extra": {}
+  },
+  {
+   "t": 0.5,
+   "gait": "stand",
+   "extra": {
+    "rear": 1.0,
+    "head_pitch": -0.3
+   }
+  },
+  {
+   "t": 0.9,
+   "gait": "stand",
+   "extra": {
+    "rear": 1.0,
+    "head_pitch": -0.4
+   }
+  },
+  {
+   "t": 1.4,
+   "gait": "stand",
+   "extra": {}
+  }
+ ],
+ "events": [
+  {
+   "t": 1.4,
+   "type": "plant",
+   "foot": "fl"
+  }
+ ],
+ "skeleton": "beast"
+}

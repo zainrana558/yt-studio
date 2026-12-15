@@ -1,0 +1,58 @@
+{
+ "skeleton": "beast",
+ "name": "Elephant",
+ "size": 1.9,
+ "body": {
+  "len": 0.75,
+  "chest_r": 0.34,
+  "hip_r": 0.3,
+  "height": 0.95,
+  "hip_height": 0.92,
+  "belly": 0.03
+ },
+ "legs": {
+  "fore": [
+   0.22,
+   0.22,
+   0.06
+  ],
+  "hind": [
+   0.22,
+   0.22,
+   0.07
+  ],
+  "w": 0.16,
+  "foot": "pad",
+  "taper": 0.95,
+  "hind_hock": 0.0
+ },
+ "neck": {
+  "len": 0.12,
+  "angle": 25,
+  "w": 0.24
+ },
+ "head": {
+  "r": 0.27,
+  "snout_len": 0.06,
+  "snout_r": 0.12,
+  "snout_drop": 0.06,
+  "ears": "elephant",
+  "ear_size": 1.2,
+  "trunk": 0.8,
+  "tusks": true,
+  "angle": -10,
+  "lid": 0.45,
+  "muzzle": false
+ },
+ "tail": {
+  "type": "tuft",
+  "len": 0.4,
+  "lift": -0.2,
+  "w": 0.025
+ },
+ "coat": {
+  "base": "#9C9894",
+  "shade": "#5E5A56",
+  "horn": "#F0E8D6"
+ }
+}

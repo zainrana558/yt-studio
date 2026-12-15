@@ -1,0 +1,47 @@
+{
+ "name": "Sling",
+ "kind": "shape",
+ "category": "weapon/ranged",
+ "hold": 90,
+ "attach": {
+  "grip": [
+   0,
+   0
+  ],
+  "tip": [
+   0.3,
+   0
+  ],
+  "mount": "belt"
+ },
+ "parts": [
+  {
+   "type": "line",
+   "pts": [
+    [
+     0,
+     0
+    ],
+    [
+     0.14,
+     -0.01
+    ],
+    [
+     0.28,
+     0
+    ]
+   ],
+   "w": 0.006,
+   "color": "rope"
+  },
+  {
+   "type": "circle",
+   "x": 0.3,
+   "y": 0,
+   "r": 0.016,
+   "color": "stone"
+  }
+ ],
+ "size": 0.3,
+ "skeleton": "item"
+}

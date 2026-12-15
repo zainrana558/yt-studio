@@ -1,0 +1,54 @@
+{
+ "skeleton": "beast",
+ "name": "Leopard / jaguar",
+ "size": 0.8,
+ "body": {
+  "len": 0.72,
+  "chest_r": 0.2,
+  "hip_r": 0.17,
+  "height": 0.84,
+  "hip_height": 0.84,
+  "belly": 0.0
+ },
+ "legs": {
+  "fore": [
+   0.25,
+   0.24,
+   0.1
+  ],
+  "hind": [
+   0.26,
+   0.24,
+   0.16
+  ],
+  "w": 0.08,
+  "foot": "paw"
+ },
+ "neck": {
+  "len": 0.2,
+  "angle": 28,
+  "w": 0.14
+ },
+ "head": {
+  "r": 0.14,
+  "snout_len": 0.08,
+  "snout_r": 0.07,
+  "snout_drop": 0.03,
+  "ears": "round",
+  "ear_size": 0.7,
+  "lid": 0.4
+ },
+ "tail": {
+  "type": "thin",
+  "len": 0.7,
+  "lift": 0.3,
+  "w": 0.04
+ },
+ "coat": {
+  "base": "#D8AA5C",
+  "shade": "#8E6A2E",
+  "belly": "#F2E6D2",
+  "pattern": "spots",
+  "pattern_col": "#2E241C"
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "skeleton": "beast",
+ "name": "Sheep",
+ "size": 0.55,
+ "body": {
+  "len": 0.6,
+  "chest_r": 0.25,
+  "hip_r": 0.24,
+  "height": 0.72,
+  "hip_height": 0.72,
+  "belly": 0.03
+ },
+ "legs": {
+  "fore": [
+   0.24,
+   0.24,
+   0.12
+  ],
+  "hind": [
+   0.25,
+   0.24,
+   0.16
+  ],
+  "w": 0.055,
+  "foot": "cloven"
+ },
+ "neck": {
+  "len": 0.18,
+  "angle": 40,
+  "w": 0.13
+ },
+ "head": {
+  "r": 0.11,
+  "snout_len": 0.1,
+  "snout_r": 0.055,
+  "snout_drop": 0.03,
+  "ears": "side",
+  "ear_size": 0.8,
+  "angle": -25,
+  "muzzle": false
+ },
+ "tail": {
+  "type": "stub",
+  "len": 0.08,
+  "lift": 0.1,
+  "w": 0.06
+ },
+ "coat": {
+  "base": "#F2EEE4",
+  "shade": "#B8B0A2",
+  "pattern": "wool",
+  "nose": "#3A3230",
+  "face": "#3A3230"
+ }
+}

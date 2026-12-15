@@ -1,0 +1,53 @@
+{
+ "skeleton": "beast",
+ "name": "Fox",
+ "size": 0.4,
+ "body": {
+  "len": 0.58,
+  "chest_r": 0.17,
+  "hip_r": 0.14,
+  "height": 0.62,
+  "hip_height": 0.62,
+  "belly": -0.02
+ },
+ "legs": {
+  "fore": [
+   0.22,
+   0.22,
+   0.09
+  ],
+  "hind": [
+   0.23,
+   0.22,
+   0.14
+  ],
+  "w": 0.055,
+  "foot": "paw"
+ },
+ "neck": {
+  "len": 0.2,
+  "angle": 40,
+  "w": 0.11
+ },
+ "head": {
+  "r": 0.12,
+  "snout_len": 0.17,
+  "snout_r": 0.045,
+  "snout_drop": 0.03,
+  "ears": "pointy",
+  "ear_size": 1.2,
+  "lid": 0.4
+ },
+ "tail": {
+  "type": "bushy",
+  "len": 0.42,
+  "lift": 0.35,
+  "w": 0.06
+ },
+ "coat": {
+  "base": "#C8642A",
+  "shade": "#7A3A16",
+  "belly": "#F2EEE4",
+  "socks": "#2E2420"
+ }
+}

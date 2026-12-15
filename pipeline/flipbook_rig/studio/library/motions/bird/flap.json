@@ -1,0 +1,8 @@
+{
+ "duration": 0.3,
+ "loop": true,
+ "proc": {
+  "action": "flap"
+ },
+ "skeleton": "bird"
+}

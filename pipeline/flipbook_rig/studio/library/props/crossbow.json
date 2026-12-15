@@ -1,0 +1,70 @@
+{
+ "name": "Crossbow",
+ "kind": "shape",
+ "category": "weapon/ranged",
+ "hold": 0,
+ "attach": {
+  "grip": [
+   0,
+   0
+  ],
+  "grip2": [
+   0.16,
+   0
+  ],
+  "tip": [
+   0.34,
+   0
+  ],
+  "mount": "back"
+ },
+ "parts": [
+  {
+   "type": "haft",
+   "x0": -0.14,
+   "x1": 0.34,
+   "w": 0.03,
+   "color": "wood"
+  },
+  {
+   "type": "line",
+   "pts": [
+    [
+     0.31,
+     -0.17
+    ],
+    [
+     0.12,
+     0
+    ],
+    [
+     0.31,
+     0.17
+    ]
+   ],
+   "w": 0.003,
+   "color": "white"
+  },
+  {
+   "type": "line",
+   "pts": [
+    [
+     0.31,
+     -0.17
+    ],
+    [
+     0.34,
+     0
+    ],
+    [
+     0.31,
+     0.17
+    ]
+   ],
+   "w": 0.012,
+   "color": "iron"
+  }
+ ],
+ "size": 0.5,
+ "skeleton": "item"
+}

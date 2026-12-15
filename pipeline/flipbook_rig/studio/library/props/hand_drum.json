@@ -1,0 +1,36 @@
+{
+ "name": "Frame drum / daf",
+ "kind": "shape",
+ "category": "prop/music",
+ "hold": 0,
+ "attach": {
+  "grip": [
+   0,
+   0
+  ],
+  "mount": "hip"
+ },
+ "parts": [
+  {
+   "type": "ellipse",
+   "x": 0.0,
+   "y": -0.05,
+   "rx": 0.025,
+   "ry": 0.1,
+   "color": "wood"
+  },
+  {
+   "type": "ellipse",
+   "x": 0.006,
+   "y": -0.05,
+   "rx": 0.016,
+   "ry": 0.088,
+   "color": "hide"
+  }
+ ],
+ "colors": {
+  "hide": "#E6D4AE"
+ },
+ "size": 0.2,
+ "skeleton": "item"
+}

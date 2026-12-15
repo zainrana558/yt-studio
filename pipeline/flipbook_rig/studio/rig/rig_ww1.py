@@ -146,6 +146,20 @@ class WW1Character(T.ToonCharacter):
         sarge = lk.get("rank") == "sergeant"
         facing = 1 if sy >= 0 else -1
         parts = []
+        far_arm = {}
+        # keep the shoulder joints inside the torso outline, so an upper arm never floats off the body
+        nk = pts["neck"]
+        tw0 = P.get("twist", 0.0)
+        half = sc * (0.088 * abs(math.cos(yaw + tw0)) + 0.064 * abs(math.sin(yaw + tw0))) * 0.82
+        for sd in ("l", "r"):
+            shp = pts[f"{sd}_sh"]
+            dx = shp[0] - nk[0]
+            if abs(dx) > half:
+                k = half / abs(dx)
+                ddx = dx * (1 - k)
+                for j in ("sh", "elbow", "wrist"):
+                    q = pts[f"{sd}_{j}"]
+                    pts[f"{sd}_{j}"] = (q[0] - ddx, q[1])
 
         for side in ("l", "r"):
             dl = (S[f"{side}_hip"][2] + S[f"{side}_ankle"][2]) / 2
@@ -234,21 +248,30 @@ class WW1Character(T.ToonCharacter):
                     ctx.stroke()
                     ctx.restore()
             parts.append((da + 0.002, arm))
+            fns = [arm]
             if hasattr(self, "_kit_hand_prop"):
-                parts.append((da + 0.003, lambda side=side: self._kit_hand_prop(ctx, side, pts, sc, lw, t, yaw)))
+                hp_fn = (lambda side=side: self._kit_hand_prop(ctx, side, pts, sc, lw, t, yaw))
+                parts.append((da + 0.003, hp_fn))
+                fns.append(hp_fn)
+            far_arm[side] = fns if not near_arm else None
 
         def torso():
             hx_, hy_ = pts["hip"]
             nx_, ny_ = pts["neck"]
             L = math.dist((hx_, hy_), (nx_, ny_))
             ang = math.atan2(nx_ - hx_, -(ny_ - hy_))
-            wt = sc * (0.088 * abs(cy) + 0.064 * abs(sy))                 # shoulders
+            tw_ = P.get("twist", 0.0)
+            cyc, syc = math.cos(yaw + tw_), math.sin(yaw + tw_)
+            wt = sc * (0.088 * abs(cyc) + 0.064 * abs(syc))               # shoulders (follow the chest twist)
             ww = sc * (0.06 * abs(cy) + 0.056 * abs(sy)) * belly ** 1.6    # waist at the belt
             wb = sc * (0.07 * abs(cy) + 0.064 * abs(sy)) * belly           # skirt hem
             ctx.save()
             ctx.translate(hx_, hy_)
             ctx.rotate(ang)
-            skirt = 0.08 * sc
+            skirt = lk.get("skirt_len", 0.08) * sc          # tunic skirt; long values make robes and gowns
+            if lk.get("skirt_len", 0.08) > 0.12:
+                spread = abs(pts["l_ankle"][0] - pts["r_ankle"][0]) * 0.5
+                wb = max(wb * lk.get("hem_flare", 1.25), spread + 0.03 * sc)
             bulge = facing * abs(sy) * (belly - 1.0) * 0.6 * sc * 0.1
 
             # spine: >0 rounds the back (curls forward), <0 arches it; hem: >0 the tunic skirt trails back
@@ -421,6 +444,8 @@ class WW1Character(T.ToonCharacter):
             ctx.stroke()
             ctx.restore()
         parts.append((0.0, torso))
+        if hasattr(self, "_kit_back"):
+            parts.append((-0.2 * math.cos(yaw) - 0.001, lambda: self._kit_back(ctx, pts, sc, lw, t, yaw)))
 
         def neck():
             n0 = pts["neck"]
@@ -431,11 +456,32 @@ class WW1Character(T.ToonCharacter):
         parts.append((0.006, neck))
 
         def head():
-            self._draw_head(ctx, pts["head"], head_r * sc, yaw + P["head_yaw"], P, t, viseme, None, None, lw, None)
+            self._draw_head(ctx, pts["head"], head_r * sc, yaw + P.get("twist", 0.0) + P["head_yaw"], P, t, viseme,
+                            None, None, lw, None)
         parts.append((0.012, head))
 
         for _, fn in sorted(parts, key=lambda p: p[0]):
             fn()
+        # Cartoon cheat for the big head: a far arm thrown forward (a punch, a thrust, a reach) is really in
+        # front of the face, but its depth sorts it behind the head. Redraw that arm's outer part on top,
+        # clipped to the space ahead of the face, so the fist never comes out from behind the skull.
+        hc = pts["head"]
+        hr_px = head_r * sc
+        if abs(sy) > 0.35:
+            for side in ("l", "r"):
+                if far_arm.get(side) is None:
+                    continue
+                wr = pts[f"{side}_wrist"]
+                ahead = (wr[0] - hc[0]) * facing
+                if ahead > 0.55 * hr_px and wr[1] < hc[1] + 1.6 * hr_px:
+                    ctx.save()
+                    edge = hc[0] + facing * 0.45 * hr_px
+                    big = 10 * sc
+                    ctx.rectangle(edge if facing > 0 else edge - big, hc[1] - big / 2, big, big)
+                    ctx.clip()
+                    for fn in far_arm[side]:
+                        fn()
+                    ctx.restore()
         return pts
 
     # ------------------------------------------------------------------ head
@@ -767,6 +813,7 @@ class WW1Character(T.ToonCharacter):
         ctx.translate(0, 0.36 * r - P.get("hat_lift", 0.0) * r)
         hc, hsh = _rgb(lk, "hat_col"), _rgb(lk, "hat_sh")
         brim_cx = syaw * 0.1 * r
+        self._face_hidden = False
         if hasattr(self, "_kit_hat") and lk["hat"] not in ("brodie", "campaign"):
             spec_x, spec_y = self._kit_hat(ctx, sph, r, syaw, cyaw, P, pitch, t, lw, lw_in, brim_cx)
         elif lk["hat"] == "brodie":
@@ -879,6 +926,8 @@ class WW1Character(T.ToonCharacter):
         ctx.set_source(g)
         ctx.fill()
         ctx.restore()
+        if getattr(self, "_face_hidden", False):
+            face_post, brows = None, []
         if face_post:
             face_post()
         for (bx0, by0, bx1, by1) in brows:

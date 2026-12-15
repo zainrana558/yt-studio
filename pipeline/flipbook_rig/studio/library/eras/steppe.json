@@ -1,0 +1,112 @@
+{
+ "name": "Steppe horsemen",
+ "skin": [
+  "medium",
+  "tan"
+ ],
+ "hair_tone": [
+  "dark"
+ ],
+ "palette": {
+  "cloth": [
+   "#3E5A8E",
+   "#8E2B26",
+   "#C99A3B",
+   "#3E6A42"
+  ],
+  "dark": [
+   "#3A2A20",
+   "#4B3A2C"
+  ],
+  "metal": [
+   "#9AA0A4"
+  ],
+  "leather": [
+   "#6E4A2E"
+  ],
+  "fur": [
+   "#4A3A2E",
+   "#8A6E4E"
+  ],
+  "trim": [
+   "#C9A54E"
+  ]
+ },
+ "roles": {
+  "horse_archer": {
+   "bodies": [
+    "average",
+    "stocky",
+    "slim"
+   ],
+   "parts": {
+    "helmet": {
+     "pick": [
+      "spiked_wrap",
+      {
+       "kind": "pot_helm"
+      },
+      "fez"
+     ]
+    },
+    "hair": "crop",
+    "hair_back": {
+     "pick": [
+      "braid"
+     ],
+     "chance": 0.6
+    },
+    "facial_hair": {
+     "pick": [
+      "curled_mustache",
+      "goatee",
+      "chinstrap"
+     ],
+     "chance": 0.7
+    },
+    "coat": "split_hem",
+    "armour": {
+     "pick": [
+      "lamellar"
+     ],
+     "chance": 0.5
+    },
+    "collar": {
+     "pick": [
+      "fur",
+      "high_collar"
+     ]
+    },
+    "waist": "sash_knot",
+    "legwear": {
+     "kind": "riding_boots",
+     "upturned_toe": true
+    },
+    "bracer": "leather",
+    "back": "quiver"
+   },
+   "colors": {
+    "shirt": "cloth",
+    "trim": "trim",
+    "pants": "dark",
+    "fur": "fur",
+    "wrap": "cloth",
+    "sash": "trim",
+    "hat_col": "fur",
+    "steel": "metal"
+   },
+   "hands": {
+    "l": "bow_recurve"
+   },
+   "worn": {
+    "hip_r": {
+     "pick": [
+      "sabre"
+     ],
+     "chance": 0.6
+    }
+   },
+   "skirt_len": 0.18
+  }
+ }
+}

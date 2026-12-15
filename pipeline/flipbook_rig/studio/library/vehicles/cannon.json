@@ -1,0 +1,157 @@
+{
+ "name": "Field cannon (1600s to 1860s)",
+ "category": "vehicle/artillery",
+ "era": [
+  "napoleonic",
+  "pirate",
+  "ottoman",
+  "mughal",
+  "wild_west"
+ ],
+ "size": [
+  2.6,
+  1.0
+ ],
+ "colors": {
+  "wood": "#6B4A2E",
+  "wood2": "#8A6340",
+  "bronze": "#B9853F",
+  "dark": "#2E2C28"
+ },
+ "body_pivot": [
+  0.0,
+  -0.45
+ ],
+ "attach": {
+  "muzzle": "barrel"
+ },
+ "clips": [
+  "aim",
+  "fire_cannon"
+ ],
+ "parts": [
+  {
+   "type": "poly",
+   "pts": [
+    [
+     0.15,
+     -0.5
+    ],
+    [
+     0.15,
+     -0.68
+    ],
+    [
+     -0.3,
+     -0.62
+    ],
+    [
+     -1.35,
+     -0.06
+    ],
+    [
+     -1.4,
+     0.0
+    ],
+    [
+     -1.25,
+     0.0
+    ]
+   ],
+   "color": "wood"
+  },
+  {
+   "type": "group",
+   "pivot": [
+    0.0,
+    -0.66
+   ],
+   "rot": "elevation",
+   "shift": "recoil",
+   "shift_len": 0.12,
+   "name": "barrel",
+   "tip": [
+    1.15,
+    -0.66
+   ],
+   "parts": [
+    {
+     "type": "poly",
+     "pts": [
+      [
+       -0.55,
+       -0.58
+      ],
+      [
+       -0.55,
+       -0.74
+      ],
+      [
+       1.1,
+       -0.71
+      ],
+      [
+       1.1,
+       -0.61
+      ]
+     ],
+     "color": "bronze"
+    },
+    {
+     "type": "circle",
+     "x": -0.6,
+     "y": -0.66,
+     "r": 0.07,
+     "color": "bronze"
+    },
+    {
+     "type": "rect",
+     "x": 1.08,
+     "y": -0.66,
+     "w": 0.08,
+     "h": 0.14,
+     "r": 0.02,
+     "color": "bronze"
+    },
+    {
+     "type": "rect",
+     "x": 0.1,
+     "y": -0.66,
+     "w": 0.05,
+     "h": 0.17,
+     "r": 0.01,
+     "color": "bronze"
+    },
+    {
+     "type": "flash",
+     "x": 1.32,
+     "y": -0.66,
+     "r": 0.18
+    },
+    {
+     "type": "smoke",
+     "x": 1.35,
+     "y": -0.66,
+     "r": 0.1,
+     "dir": 10,
+     "n": 6,
+     "life": 1.4,
+     "default": 0
+    }
+   ]
+  },
+  {
+   "type": "wheel",
+   "x": 0.0,
+   "y": -0.45,
+   "r": 0.45,
+   "on": "ground",
+   "spokes": 12,
+   "tire": "dark",
+   "rim": "wood2",
+   "rim_k": 0.88
+  }
+ ],
+ "skeleton": "vehicle",
+ "kind": "vehicle"
+}

@@ -71,6 +71,32 @@ EXPR = [("calm", dict(brow=0.0, viseme="rest")), ("war cry", dict(brow=-1.0, vis
         ("scared", dict(brow=1.0, viseme="O")), ("alarmed", dict(brow=0.8, viseme="small"))]
 
 
+def characters(out, names):
+    lib = Library()
+    W, H = 2200, 920 * len(names)
+    s, c = canvas(W, H)
+    for row, name in enumerate(names):
+        y0 = row * 920
+        label(c, 30, y0 + 44, name.replace("_", " "), 34)
+        for i, yaw in enumerate((1.12, 0.45, -1.12)):
+            r = lib.character(name, scale=560, seed=2)
+            r.facing_dir = 1 if yaw > 0 else -1
+            r.draw(c, 190 + i * 310, y0 + 830, 1.7, {"lean": 0.06, "l_hip_sw": -0.22, "r_hip_sw": 0.22, "l_knee": 0.28, "r_knee": 0.26}, yaw)
+        for i, (ename, f) in enumerate(EXPR):
+            cx, cy = 1280 + (i % 3) * 300, y0 + 340 + (i // 3) * 410
+            c.save()
+            c.rectangle(cx - 135, cy - 270, 270, 300)
+            c.clip()
+            r2 = lib.character(name, scale=900, seed=2, equip=False)
+            pose = {"lean": 0.0, "brow": f["brow"], "eyes_open": f.get("eyes_open", 1.0)}
+            S2, _, _ = r2.solve(pose, 0.55)
+            r2.draw(c, cx - S2["neck"][0] * 900, cy + S2["neck"][1] * 900 - 0.02 * 900, 1.7, pose, 0.55,
+                    viseme=f["viseme"], ground=False)
+            c.restore()
+            label(c, cx - 110, cy + 50, ename, 20)
+    s.write_to_png(out)
+
+
 def riders(out, pairs):
     lib = Library()
     W, H = 2400, 1000 * len(pairs)
@@ -118,8 +144,8 @@ def board(out, scene_path):
     import scene as SC
     sc = SC.Scene(scene_path)
     shots = sc.d["shots"]
-    tw, th = 360, 640
-    cols = 6
+    tw, th = (640, 360) if sc.W >= sc.H else (360, 640)
+    cols = 3 if sc.W >= sc.H else 6
     rows = math.ceil(len(shots) / cols)
     s, c = canvas(cols * (tw + 12) + 12, rows * (th + 64) + 12)
     for i, sh in enumerate(shots):
@@ -141,4 +167,4 @@ def board(out, scene_path):
 
 if __name__ == "__main__":
     kind, out = sys.argv[1], sys.argv[2]
-    {"horses": horses, "riders": riders, "board": lambda o, a: board(o, a[0])}[kind](out, sys.argv[3:])
+    {"horses": horses, "riders": riders, "characters": characters, "board": lambda o, a: board(o, a[0])}[kind](out, sys.argv[3:])

@@ -1,0 +1,40 @@
+{
+ "name": "Canteen / water flask",
+ "kind": "shape",
+ "category": "prop/food",
+ "hold": 90,
+ "attach": {
+  "grip": [
+   0,
+   0
+  ],
+  "mount": "hip"
+ },
+ "parts": [
+  {
+   "type": "line",
+   "pts": [
+    [
+     0,
+     0
+    ],
+    [
+     0.04,
+     0
+    ]
+   ],
+   "w": 0.006,
+   "color": "leather"
+  },
+  {
+   "type": "ellipse",
+   "x": 0.1,
+   "y": 0,
+   "rx": 0.06,
+   "ry": 0.05,
+   "color": "canvas"
+  }
+ ],
+ "size": 0.16,
+ "skeleton": "item"
+}

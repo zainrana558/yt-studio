@@ -270,6 +270,8 @@ def draw_shield(pr, st, ch, ctx, wrist, elbow, sc, t, lw):
     ctx.restore()
 
 
+import items as IT  # noqa: E402
+
 def draw_sabre(pr, st, ch, ctx, wrist, elbow, sc, t, lw):
     """Curved cavalry sabre with brass D-guard, tapered blade, fuller, and pommel tassel."""
     a = st["ang"]
@@ -340,21 +342,27 @@ def draw_sabre(pr, st, ch, ctx, wrist, elbow, sc, t, lw):
     ctx.set_line_width(lw * 0.35)
     ctx.stroke()
 
-
-KINDS = {"spear": draw_spear, "shield": draw_shield, "sabre": draw_sabre}
+KINDS = {"spear": draw_spear, "shield": draw_shield, "sabre": draw_sabre, "shape": IT.draw_shape}
 
 
 class Prop:
     def __init__(self, spec):
         self.spec = dict(spec)
         self.kind = spec["kind"]
-        self.state = {"ang": 0.0, "grip": spec.get("grip", 0.35), "k": 0.55}
+        self.state = {"ang": None if self.kind == "shape" else 0.0, "grip": spec.get("grip", 0.35), "k": 0.55}
 
     def draw(self, ch, ctx, wrist, elbow, sc, t, lw):
         if self.state.get("hidden"):
             return
         KINDS[self.kind](self.spec, self.state, ch, ctx, wrist, elbow, sc, t, lw)
 
-    def tip(self, wrist, sc):
-        """spear: (butt, head) in screen space for the given grip point"""
+    def tip(self, wrist, sc, elbow=None, facing=1):
+        """spear: (butt, head) in screen space for the given grip point; shape items: the tip point"""
+        if self.kind == "shape":
+            return IT.tip_point(self.spec, self.state, wrist, elbow or wrist, sc, facing)
         return spear_points(self.spec, self.state, wrist, sc)
+
+    def draw_worn(self, ch, ctx, bk, where):
+        """an item hung on the body (sword at the hip, rifle on the back); only shape items can be worn"""
+        if self.kind == "shape" and not self.state.get("hidden"):
+            IT.draw_worn(self.spec, ch, ctx, bk, where)

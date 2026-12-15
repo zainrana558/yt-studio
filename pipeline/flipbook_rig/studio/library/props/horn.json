@@ -1,0 +1,48 @@
+{
+ "name": "War horn",
+ "kind": "shape",
+ "category": "prop/music",
+ "hold": 0,
+ "attach": {
+  "grip": [
+   0,
+   0
+  ],
+  "mount": "hip"
+ },
+ "parts": [
+  {
+   "type": "poly",
+   "smooth": true,
+   "pts": [
+    [
+     -0.05,
+     -0.008
+    ],
+    [
+     0.1,
+     -0.02
+    ],
+    [
+     0.2,
+     -0.06
+    ],
+    [
+     0.22,
+     0.0
+    ],
+    [
+     0.1,
+     0.02
+    ],
+    [
+     -0.05,
+     0.008
+    ]
+   ],
+   "color": "bone"
+  }
+ ],
+ "size": 0.25,
+ "skeleton": "item"
+}

@@ -28,6 +28,19 @@ def _merge(a, b):
     return out
 
 
+# colours every part may read; a look only needs to set the ones it changes
+DEFAULT_COLORS = {
+    "shirt": "#9C9273", "shirt_sh": "#5F5844", "pants": "#5E5C45", "pants_sh": "#36352A",
+    "boots": "#3E3029", "puttee": "#77705A", "leather": "#7A5D42", "leather_sh": "#4A3828",
+    "brass": "#C9A54E", "steel": "#B5BBC0", "steel_sh": "#6A7176", "hair": "#4A3526", "hair_sh": "#2A1D15",
+    "hat_col": "#5E5D45", "hat_sh": "#33322A", "wrap": "#8E3B2E", "wrap_sh": "#552219", "sash": "#C99A3B",
+    "plume": "#B3322B", "fur": "#8A6E4E", "straw": "#D9B868", "straw_sh": "#9C7E3C", "lacquer": "#3A2A2A",
+    "lacquer_sh": "#1C1414", "cloak": "#5B4A6E", "cloak_sh": "#332944", "leaf": "#5E7F3A", "lacing": "#8E2B26",
+    "trim": "#C9A54E", "apron": "#D8CFB8", "apron_sh": "#A89E86", "cloth2": "#5B6E8C", "cloth2_sh": "#36445A",
+    "web": "#5D5C47", "web_sh": "#3B3A2E",
+}
+
+
 class Library:
     def __init__(self, root=None):
         self.root = root or os.path.join(HERE, "library")
@@ -47,8 +60,12 @@ class Library:
 
     # ------------------------------------------------------------ characters (biped skeleton)
     def look(self, name):
-        d = self.raw("looks", name)
+        return self.look_from(self.raw("looks", name), name)
+
+    def look_from(self, d, name="custom"):
+        """build the rig's look dict from a look description (a file or the generator's output)"""
         lk = dict(W.PRIVATE)
+        lk.update(DEFAULT_COLORS)
         lk.update({"mustache": False, "freckles": False, "rank": "kit"})
         b = d.get("build", {})
         prop = dict(W.WW1_PROP)
@@ -58,7 +75,14 @@ class Library:
         f = d.get("face", {})
         lk.update(face=f.get("style", "A"), lid=f.get("lid", 0.3), face_tweak=f.get("tweak", {}))
         lk.update(d.get("colors", {}))
+        for k in ("skin_tone", "skin_tone_sh", "skirt_len", "hem_flare"):
+            if k in d.get("build", {}):
+                lk[k] = d["build"][k]
+            if k in d:
+                lk[k] = d[k]
+        lk["height"] = b.get("height", 1.0)
         lk["parts"] = d.get("parts", {})
+        lk["worn"] = d.get("worn", {})
         lk["hands"] = d.get("hands", {})
         lk["name"] = d.get("name", name)
         lk["scale_vs_horse"] = b.get("scale_vs_horse", 1.6)
@@ -66,11 +90,18 @@ class Library:
 
     def character(self, name, scale=430.0, seed=0, equip=True):
         import biped
-        lk = self.look(name)
+        if isinstance(name, dict):
+            lk = self.look_from(name, name.get("name", "generated"))
+            name = lk["name"]
+        else:
+            lk = self.look(name)
         ch = biped.Biped(name, lk, scale=scale, seed=seed)
         if equip:
             for side, pname in lk["hands"].items():
-                ch.equip(side, self.prop(pname))
+                if pname:
+                    ch.equip(side, self.prop(pname))
+            for where, pname in lk.get("worn", {}).items():
+                ch.worn[where] = self.prop(pname)
         return ch
 
     # ------------------------------------------------------------ animals (quadruped skeleton)

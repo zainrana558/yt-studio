@@ -33,7 +33,7 @@ from rig2d import clamp, hexrgb, lerp
 
 INK = W.INK
 REGISTRY = {}
-AFTER_FACE = {"bushy_mustache", "curled_mustache", "goatee"}   # facial hair drawn over the face features
+AFTER_FACE = {"bushy_mustache", "curled_mustache", "goatee", "full_beard", "short_beard", "long_beard", "chinstrap"}   # facial hair drawn over the face features
 
 
 def part(slot, name):
@@ -229,6 +229,64 @@ def scale_vest(ch, ctx, tf, opt):
     ctx.rectangle(-wt * 1.6, bot - 0.002 * sc, wt * 3.2, 0.004 * sc)
     ctx.set_source_rgba(*INK, 0.8)
     ctx.fill()
+
+
+@part("armour", "plate_carrier")
+def plate_carrier(ch, ctx, tf, opt):
+    """modern body armour: a padded vest with a row of magazine pouches and shoulder straps"""
+    sc, L, wt, B = tf.sc, tf.L, tf.wt, tf.B
+    top, bot = -L * 0.9, -L * 0.08
+    col = ch.col(opt.get("col", "steel"))
+    sh = ch.col("steel_sh") if "steel_sh" in ch.look else R.shade(col, 0.6)
+
+    def quad(x0, y0, x1, y1, rad=0.01):
+        pts = [B(x0, y0), B(x1, y0), B(x1, y1), B(x0, y1)]
+        ctx.new_path()
+        ctx.move_to(*pts[0])
+        for p in pts[1:]:
+            ctx.line_to(*p)
+        ctx.close_path()
+
+    ctx.save()
+    ctx.rectangle(-wt * 1.6, top, wt * 3.2, bot - top)
+    ctx.clip()
+    # the vest panel, lit across the chest
+    for k in range(12):
+        x0 = tf.ox - wt * 1.5 + k * wt * 0.25
+        quad(x0, top, x0 + wt * 0.26, bot)
+        lit = _lit(x0 + wt * 0.12, tf)
+        ctx.set_source_rgb(*[lerp(a, b, lit) for a, b in zip(sh, light(col, 0.15))])
+        ctx.fill()
+    # pouches across the belly
+    pw = wt * 0.42
+    for k in (-1, 0, 1):
+        xx = tf.ox + k * pw * 1.08 - pw / 2
+        quad(xx, -L * 0.42, xx + pw, -L * 0.12)
+        lit = _lit(xx + pw / 2, tf)
+        ctx.set_source_rgb(*[lerp(a, b, lit) for a, b in zip(R.shade(sh, 0.9), col)])
+        ctx.fill_preserve()
+        ctx.set_source_rgba(*INK, 0.8)
+        ctx.set_line_width(tf.lw_in * 0.5)
+        ctx.stroke()
+        quad(xx, -L * 0.42, xx + pw, -L * 0.34)
+        ctx.set_source_rgba(*INK, 0.25)
+        ctx.fill()
+    ctx.restore()
+    # outline of the vest and the shoulder straps
+    ctx.new_path()
+    ctx.rectangle(-wt * 1.6, top - 0.002 * sc, wt * 3.2, 0.004 * sc)
+    ctx.rectangle(-wt * 1.6, bot - 0.002 * sc, wt * 3.2, 0.004 * sc)
+    ctx.set_source_rgba(*INK, 0.8)
+    ctx.fill()
+    for k in (-1, 1):
+        xx = tf.ox + k * wt * 0.55
+        a, b = B(xx, -L * 1.0), B(xx, top)
+        ctx.new_path()
+        ctx.move_to(*a)
+        ctx.line_to(*b)
+        ctx.set_source_rgb(*sh)
+        ctx.set_line_width(0.022 * sc)
+        ctx.stroke()
 
 
 @part("armour", "lamellar")
@@ -708,6 +766,26 @@ def spiked_wrap(ch, ctx, hd, opt):
     return ox - 0.3 * r, by - 0.6 * r
 
 
+STRICT = False      # check.py and tests set this; renders skip an unknown part with one warning
+_WARNED = set()
+
+
+def known(slot):
+    return sorted(n for s, n in REGISTRY if s == slot)
+
+
+def get(slot, name):
+    fn = REGISTRY.get((slot, name))
+    if fn is None:
+        msg = f"no part '{name}' in slot '{slot}'. Known: " + ", ".join(known(slot))
+        if STRICT:
+            raise KeyError(msg)
+        if (slot, name) not in _WARNED:
+            _WARNED.add((slot, name))
+            print("warning:", msg, "(skipped)")
+        return lambda *a, **k: None
+    return fn
+
 @part("hair_back", "flowing_cape")
 def flowing_cape(ch, ctx, hd, opt):
     """Dynamic velocity-trailed rider's scarf/cloak billowing behind the neck."""
@@ -860,4 +938,3 @@ def get(slot, name):
         raise KeyError(f"no part '{name}' in slot '{slot}'. Known: "
                        + ", ".join(n for s, n in REGISTRY if s == slot))
     return fn
-

@@ -1,0 +1,36 @@
+{
+ "skeleton": "bird",
+ "name": "Eagle",
+ "size": 0.32,
+ "body": {
+  "len": 0.55,
+  "r": 0.22
+ },
+ "head": {
+  "r": 0.13,
+  "beak": 0.14,
+  "beak_w": 0.08,
+  "beak_curve": 0.6,
+  "brow": true
+ },
+ "legs": {
+  "len": 0.25,
+  "w": 0.04
+ },
+ "tail": {
+  "type": "fan",
+  "len": 0.35
+ },
+ "wing": {
+  "len": 1.1,
+  "w": 0.4,
+  "fingers": true
+ },
+ "coat": {
+  "base": "#5A3A22",
+  "shade": "#2E1E12",
+  "beak": "#E8B83A",
+  "legs": "#E8B83A",
+  "head": "#F2EEE4"
+ }
+}

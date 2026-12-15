@@ -1,0 +1,57 @@
+{
+ "skeleton": "beast",
+ "name": "Cow",
+ "size": 1.0,
+ "body": {
+  "len": 0.85,
+  "chest_r": 0.27,
+  "hip_r": 0.25,
+  "height": 0.85,
+  "hip_height": 0.86,
+  "belly": 0.05
+ },
+ "legs": {
+  "fore": [
+   0.22,
+   0.22,
+   0.12
+  ],
+  "hind": [
+   0.24,
+   0.22,
+   0.16
+  ],
+  "w": 0.09,
+  "foot": "cloven",
+  "hind_hock": 0.6
+ },
+ "neck": {
+  "len": 0.2,
+  "angle": 15,
+  "w": 0.18
+ },
+ "head": {
+  "r": 0.15,
+  "snout_len": 0.15,
+  "snout_r": 0.09,
+  "snout_drop": 0.06,
+  "ears": "side",
+  "horns": "cow",
+  "angle": -30,
+  "nose_size": 1.3,
+  "lid": 0.35
+ },
+ "tail": {
+  "type": "tuft",
+  "len": 0.55,
+  "lift": -0.1,
+  "w": 0.03
+ },
+ "coat": {
+  "base": "#F0ECE4",
+  "shade": "#A9A296",
+  "nose": "#D8A49A",
+  "pattern": "patches",
+  "pattern_col": "#2E2A28"
+ }
+}

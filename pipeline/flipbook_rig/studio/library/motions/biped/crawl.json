@@ -1,0 +1,42 @@
+{
+ "duration": 1.4,
+ "loop": true,
+ "lock_feet": false,
+ "keys": [
+  {
+   "t": 0,
+   "pose": "prone_a",
+   "ease": "inout"
+  },
+  {
+   "t": 0.7,
+   "pose": "prone_b",
+   "ease": "inout"
+  },
+  {
+   "t": 1.4,
+   "pose": "prone_a",
+   "ease": "inout"
+  }
+ ],
+ "root": {
+  "speed": 0.22,
+  "rot": [
+   [
+    0,
+    74
+   ],
+   [
+    1.4,
+    74
+   ]
+  ]
+ },
+ "tags": [
+  "locomotion",
+  "cycle",
+  "body"
+ ],
+ "note": "on the belly; the body is rotated to lie flat",
+ "skeleton": "biped"
+}

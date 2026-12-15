@@ -1,0 +1,73 @@
+{
+ "name": "Battle axe",
+ "kind": "shape",
+ "category": "weapon/axe",
+ "hold": 90,
+ "colors": {},
+ "attach": {
+  "grip": [
+   0,
+   0
+  ],
+  "grip2": [
+   -0.096,
+   0
+  ],
+  "tip": [
+   0.52,
+   0
+  ],
+  "mount": "hip"
+ },
+ "parts": [
+  {
+   "type": "haft",
+   "x0": -0.12,
+   "x1": 0.42,
+   "w": 0.018,
+   "color": "wood"
+  },
+  {
+   "type": "poly",
+   "smooth": true,
+   "pts": [
+    [
+     0.34,
+     -0.012
+    ],
+    [
+     0.42,
+     -0.012
+    ],
+    [
+     0.47,
+     -0.06
+    ],
+    [
+     0.44,
+     0.08
+    ],
+    [
+     0.4,
+     0.1
+    ],
+    [
+     0.37,
+     0.05
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "type": "rect",
+   "x": 0.395,
+   "y": 0,
+   "w": 0.06,
+   "h": 0.026,
+   "r": 0.004,
+   "color": "iron"
+  }
+ ],
+ "size": 0.54,
+ "skeleton": "item"
+}

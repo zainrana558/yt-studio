@@ -1,0 +1,160 @@
+{
+ "name": "War chariot (Egyptian, Hittite, Roman racing)",
+ "category": "vehicle/animal_drawn",
+ "era": [
+  "egypt",
+  "greek",
+  "roman"
+ ],
+ "size": [
+  2.2,
+  1.0
+ ],
+ "colors": {
+  "wood": "#B8864E",
+  "gold": "#E0B84A",
+  "dark": "#2E2C28",
+  "cloth": "#8E2B26"
+ },
+ "body_pivot": [
+  0.0,
+  -0.34
+ ],
+ "attach": {
+  "seats": {
+   "driver": {
+    "at": [
+     0.02,
+     -0.86
+    ],
+    "pose": "stand"
+   }
+  },
+  "hitch": [
+   1.7,
+   -0.95
+  ]
+ },
+ "clips": [
+  "roll",
+  "gallop_chariot"
+ ],
+ "parts": [
+  {
+   "type": "line",
+   "pts": [
+    [
+     0.35,
+     -0.4
+    ],
+    [
+     1.0,
+     -0.55
+    ],
+    [
+     1.7,
+     -0.95
+    ]
+   ],
+   "w": 0.035,
+   "color": "wood"
+  },
+  {
+   "type": "poly",
+   "pts": [
+    [
+     -0.32,
+     -0.36
+    ],
+    [
+     0.45,
+     -0.36
+    ],
+    [
+     0.42,
+     -0.82
+    ],
+    [
+     0.3,
+     -0.98
+    ],
+    [
+     -0.28,
+     -0.72
+    ]
+   ],
+   "color": "cloth"
+  },
+  {
+   "type": "line",
+   "pts": [
+    [
+     -0.28,
+     -0.72
+    ],
+    [
+     0.3,
+     -0.98
+    ],
+    [
+     0.42,
+     -0.82
+    ]
+   ],
+   "w": 0.03,
+   "color": "gold"
+  },
+  {
+   "type": "line",
+   "pts": [
+    [
+     -0.34,
+     -0.36
+    ],
+    [
+     0.47,
+     -0.36
+    ]
+   ],
+   "w": 0.03,
+   "color": "wood"
+  },
+  {
+   "type": "poly",
+   "pts": [
+    [
+     0.05,
+     -0.38
+    ],
+    [
+     0.42,
+     -0.38
+    ],
+    [
+     0.38,
+     -0.84
+    ],
+    [
+     0.08,
+     -0.88
+    ]
+   ],
+   "color": "gold",
+   "shade": true,
+   "on": "front"
+  },
+  {
+   "type": "wheel",
+   "x": 0.0,
+   "y": -0.32,
+   "r": 0.32,
+   "on": "ground",
+   "spokes": 6,
+   "tire": "wood",
+   "rim": "wood",
+   "rim_k": 0.82
+  }
+ ],
+ "skeleton": "vehicle",
+ "kind": "vehicle"
+}

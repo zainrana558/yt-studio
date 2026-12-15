@@ -1,0 +1,44 @@
+{
+ "name": "Camera (press / modern)",
+ "kind": "shape",
+ "category": "prop/tool",
+ "hold": 0,
+ "attach": {
+  "grip": [
+   0,
+   0
+  ],
+  "mount": "belt"
+ },
+ "parts": [
+  {
+   "type": "rect",
+   "x": 0.02,
+   "y": -0.02,
+   "w": 0.12,
+   "h": 0.08,
+   "r": 0.01,
+   "color": "black"
+  },
+  {
+   "type": "circle",
+   "x": 0.06,
+   "y": -0.02,
+   "r": 0.03,
+   "color": "dark"
+  },
+  {
+   "type": "circle",
+   "x": 0.06,
+   "y": -0.02,
+   "r": 0.015,
+   "color": "glass"
+  }
+ ],
+ "colors": {
+  "black": "#3A3A38",
+  "dark": "#55534E"
+ },
+ "size": 0.15,
+ "skeleton": "item"
+}

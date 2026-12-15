@@ -1,0 +1,61 @@
+{
+ "name": "Pistol / revolver",
+ "kind": "shape",
+ "category": "weapon/firearm",
+ "hold": 0,
+ "attach": {
+  "grip": [
+   0,
+   0
+  ],
+  "tip": [
+   0.16,
+   -0.035
+  ],
+  "mount": "belt"
+ },
+ "parts": [
+  {
+   "type": "poly",
+   "pts": [
+    [
+     -0.012,
+     -0.03
+    ],
+    [
+     0.022,
+     -0.03
+    ],
+    [
+     0.01,
+     0.04
+    ],
+    [
+     -0.022,
+     0.04
+    ]
+   ],
+   "color": "wood"
+  },
+  {
+   "type": "rect",
+   "x": 0.08,
+   "y": -0.035,
+   "w": 0.16,
+   "h": 0.02,
+   "r": 0.004,
+   "color": "iron"
+  },
+  {
+   "type": "rect",
+   "x": 0.02,
+   "y": -0.03,
+   "w": 0.04,
+   "h": 0.03,
+   "r": 0.008,
+   "color": "iron"
+  }
+ ],
+ "size": 0.2,
+ "skeleton": "item"
+}

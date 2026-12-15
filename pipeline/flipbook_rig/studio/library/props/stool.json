@@ -1,0 +1,74 @@
+{
+ "name": "Three-leg stool",
+ "kind": "shape",
+ "category": "set/furniture",
+ "hold": 0,
+ "set": true,
+ "attach": {
+  "grip": [
+   0,
+   0
+  ],
+  "seat": [
+   0.0,
+   -0.27
+  ]
+ },
+ "parts": [
+  {
+   "type": "line",
+   "pts": [
+    [
+     -0.12,
+     0.0
+    ],
+    [
+     -0.05,
+     -0.25
+    ]
+   ],
+   "w": 0.022,
+   "color": "wood_dark"
+  },
+  {
+   "type": "line",
+   "pts": [
+    [
+     0.12,
+     0.0
+    ],
+    [
+     0.05,
+     -0.25
+    ]
+   ],
+   "w": 0.022,
+   "color": "wood_dark"
+  },
+  {
+   "type": "line",
+   "pts": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     -0.25
+    ]
+   ],
+   "w": 0.02,
+   "color": "wood"
+  },
+  {
+   "type": "ellipse",
+   "x": 0.0,
+   "y": -0.265,
+   "rx": 0.13,
+   "ry": 0.03,
+   "color": "wood"
+  }
+ ],
+ "size": 0.3,
+ "skeleton": "item"
+}

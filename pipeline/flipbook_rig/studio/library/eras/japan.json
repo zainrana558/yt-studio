@@ -1,0 +1,181 @@
+{
+ "name": "Feudal Japan",
+ "skin": [
+  "light",
+  "medium"
+ ],
+ "hair_tone": [
+  "dark"
+ ],
+ "palette": {
+  "cloth": [
+   "#3E4A6E",
+   "#8E2B26",
+   "#2E2A2A",
+   "#5B6E8C",
+   "#7A5A2E"
+  ],
+  "light": [
+   "#E6DCC6",
+   "#D8CFB8"
+  ],
+  "dark": [
+   "#2A2424",
+   "#3A3630"
+  ],
+  "lacquer": [
+   "#3A2A2A",
+   "#8E2B26",
+   "#1E1E2A"
+  ],
+  "metal": [
+   "#9AA0A4"
+  ],
+  "trim": [
+   "#C9A54E"
+  ]
+ },
+ "roles": {
+  "samurai": {
+   "bodies": [
+    "average",
+    "muscular",
+    "slim"
+   ],
+   "parts": {
+    "helmet": {
+     "pick": [
+      "kabuto"
+     ],
+     "chance": 0.6
+    },
+    "hair": "topknot",
+    "facial_hair": {
+     "pick": [
+      "curled_mustache",
+      "goatee",
+      "stubble"
+     ],
+     "chance": 0.5
+    },
+    "armour": {
+     "pick": [
+      "lamellar"
+     ],
+     "chance": 0.7
+    },
+    "coat": {
+     "pick": [
+      {
+       "kind": "robe_trim",
+       "wrap": true
+      },
+      "split_hem"
+     ]
+    },
+    "waist": "sash_knot",
+    "legwear": {
+     "pick": [
+      "trousers",
+      {
+       "kind": "trousers",
+       "wide": true
+      }
+     ]
+    },
+    "shoulder": {
+     "pick": [
+      "cloth_wrap"
+     ],
+     "chance": 0.5
+    }
+   },
+   "colors": {
+    "shirt": "cloth",
+    "pants": "dark",
+    "lacquer": "lacquer",
+    "sash": "trim",
+    "trim": "trim",
+    "hat_col": "lacquer"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "katana",
+      "naginata"
+     ],
+     "w": [
+      3,
+      1
+     ]
+    }
+   },
+   "worn": {
+    "hip_l": "katana"
+   },
+   "skirt_len": 0.16
+  },
+  "farmer": {
+   "bodies": [
+    "average",
+    "slim",
+    "heavy",
+    "stocky",
+    "tall",
+    "muscular",
+    "woman",
+    "woman_tall"
+   ],
+   "parts": {
+    "helmet": {
+     "pick": [
+      "coolie_hat",
+      "headscarf"
+     ],
+     "chance": 0.6
+    },
+    "hair": {
+     "pick": [
+      "topknot",
+      "crop",
+      "swept"
+     ]
+    },
+    "coat": {
+     "pick": [
+      {
+       "kind": "robe_trim",
+       "wrap": true
+      },
+      "plain"
+     ]
+    },
+    "waist": "rope_belt",
+    "legwear": {
+     "pick": [
+      "bare",
+      "trousers"
+     ]
+    }
+   },
+   "colors": {
+    "shirt": "light",
+    "pants": "dark",
+    "straw": null,
+    "trim": "cloth"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "sickle",
+      "basket",
+      "bucket",
+      "hammer",
+      "staff"
+     ]
+    }
+   },
+   "skirt_len": 0.16
+  }
+ }
+}

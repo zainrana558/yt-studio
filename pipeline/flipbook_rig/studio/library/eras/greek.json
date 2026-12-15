@@ -1,0 +1,217 @@
+{
+ "name": "Ancient Greece",
+ "skin": [
+  "light",
+  "medium",
+  "tan"
+ ],
+ "hair_tone": [
+  "dark",
+  "brown"
+ ],
+ "palette": {
+  "cloth": [
+   "#A8302A",
+   "#2E5A9E",
+   "#8E2B26"
+  ],
+  "light": [
+   "#EFE6D2",
+   "#E6DCC6"
+  ],
+  "bronze": [
+   "#C08A3E",
+   "#B87A3E",
+   "#C99A4E"
+  ],
+  "leather": [
+   "#7A5D42",
+   "#8A6A48"
+  ],
+  "dark": [
+   "#4B3A2C"
+  ],
+  "plume": [
+   "#A8302A",
+   "#2A2424",
+   "#E6DCC6"
+  ]
+ },
+ "roles": {
+  "hoplite": {
+   "bodies": [
+    "muscular",
+    "average",
+    "tall"
+   ],
+   "parts": {
+    "helmet": {
+     "kind": "corinthian"
+    },
+    "hair": "short",
+    "facial_hair": {
+     "pick": [
+      "full_beard",
+      "short_beard"
+     ]
+    },
+    "armour": {
+     "pick": [
+      {
+       "kind": "breastplate",
+       "muscle": true
+      },
+      "breastplate"
+     ]
+    },
+    "coat": "plain",
+    "waist": "belt_buckle",
+    "legwear": {
+     "pick": [
+      "greaves",
+      "sandals"
+     ]
+    },
+    "back": {
+     "pick": [
+      "cape"
+     ],
+     "chance": 0.4
+    }
+   },
+   "colors": {
+    "shirt": "cloth",
+    "pants": "cloth",
+    "steel": "bronze",
+    "brass": "bronze",
+    "plume": "plume",
+    "hat_col": "bronze",
+    "leather": "leather",
+    "cloak": "cloth"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "spear_leaf",
+      "xiphos"
+     ],
+     "w": [
+      3,
+      1
+     ]
+    },
+    "l": "shield_round"
+   },
+   "skirt_len": 0.12
+  },
+  "philosopher": {
+   "bodies": [
+    "elder",
+    "average",
+    "heavy"
+   ],
+   "parts": {
+    "hair": {
+     "pick": [
+      "balding",
+      "curly",
+      "short"
+     ]
+    },
+    "facial_hair": {
+     "pick": [
+      "long_beard",
+      "full_beard"
+     ]
+    },
+    "coat": {
+     "kind": "robe_trim",
+     "wrap": true
+    },
+    "legwear": "sandals"
+   },
+   "colors": {
+    "shirt": "light",
+    "trim": "cloth",
+    "pants": "light"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "scroll",
+      "staff",
+      "book"
+     ]
+    }
+   },
+   "skirt_len": 0.4
+  },
+  "citizen": {
+   "bodies": [
+    "average",
+    "slim",
+    "heavy",
+    "stocky",
+    "tall",
+    "muscular",
+    "woman",
+    "woman_tall",
+    "child"
+   ],
+   "parts": {
+    "hair": {
+     "pick": [
+      "curly",
+      "short",
+      "bob",
+      "long"
+     ]
+    },
+    "helmet": {
+     "pick": [
+      "wreath"
+     ],
+     "chance": 0.15
+    },
+    "facial_hair": {
+     "pick": [
+      "short_beard",
+      "stubble"
+     ],
+     "chance": 0.4
+    },
+    "coat": {
+     "pick": [
+      "plain",
+      "robe_trim"
+     ]
+    },
+    "waist": {
+     "pick": [
+      "rope_belt",
+      "sash_knot"
+     ]
+    },
+    "legwear": "sandals"
+   },
+   "colors": {
+    "shirt": "cloth",
+    "pants": "light",
+    "trim": "light",
+    "sash": "light"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "amphora",
+      "cup",
+      "bowl",
+      "basket"
+     ],
+     "chance": 0.5
+    }
+   },
+   "skirt_len": 0.3
+  }
+ }
+}

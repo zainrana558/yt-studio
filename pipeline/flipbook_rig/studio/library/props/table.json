@@ -1,0 +1,71 @@
+{
+ "name": "Table",
+ "kind": "shape",
+ "category": "set/furniture",
+ "hold": 0,
+ "set": true,
+ "attach": {
+  "grip": [
+   0,
+   0
+  ]
+ },
+ "parts": [
+  {
+   "type": "line",
+   "pts": [
+    [
+     -0.38,
+     0.0
+    ],
+    [
+     -0.38,
+     -0.4
+    ]
+   ],
+   "w": 0.03,
+   "color": "wood_dark"
+  },
+  {
+   "type": "line",
+   "pts": [
+    [
+     0.38,
+     0.0
+    ],
+    [
+     0.38,
+     -0.4
+    ]
+   ],
+   "w": 0.03,
+   "color": "wood_dark"
+  },
+  {
+   "type": "line",
+   "pts": [
+    [
+     -0.3,
+     0.0
+    ],
+    [
+     -0.3,
+     -0.38
+    ]
+   ],
+   "w": 0.024,
+   "color": "wood"
+  },
+  {
+   "type": "rect",
+   "x": 0.0,
+   "y": -0.42,
+   "w": 0.9,
+   "h": 0.05,
+   "r": 0.012,
+   "color": "wood"
+  }
+ ],
+ "size": 0.9,
+ "skeleton": "item"
+}

@@ -1,0 +1,11 @@
+{
+ "belly": 1.12,
+ "head_w": 1.05,
+ "prop": {
+  "thigh": 0.175,
+  "shin": 0.17,
+  "sh_w": 0.078,
+  "hip_w": 0.047
+ },
+ "skeleton": "biped"
+}

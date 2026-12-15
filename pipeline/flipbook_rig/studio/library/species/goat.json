@@ -1,0 +1,54 @@
+{
+ "skeleton": "beast",
+ "name": "Goat",
+ "size": 0.55,
+ "body": {
+  "len": 0.6,
+  "chest_r": 0.19,
+  "hip_r": 0.17,
+  "height": 0.7,
+  "hip_height": 0.72,
+  "belly": 0.02
+ },
+ "legs": {
+  "fore": [
+   0.26,
+   0.25,
+   0.12
+  ],
+  "hind": [
+   0.27,
+   0.25,
+   0.17
+  ],
+  "w": 0.06,
+  "foot": "cloven"
+ },
+ "neck": {
+  "len": 0.24,
+  "angle": 55,
+  "w": 0.1
+ },
+ "head": {
+  "r": 0.12,
+  "snout_len": 0.13,
+  "snout_r": 0.055,
+  "snout_drop": 0.04,
+  "ears": "side",
+  "horns": "goat",
+  "beard": true,
+  "angle": -25
+ },
+ "tail": {
+  "type": "stub",
+  "len": 0.1,
+  "lift": 0.9,
+  "w": 0.04
+ },
+ "coat": {
+  "base": "#E8E2D6",
+  "shade": "#A49C8C",
+  "mane": "#C8BFAE",
+  "nose": "#5A4A44"
+ }
+}

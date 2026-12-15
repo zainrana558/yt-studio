@@ -1,0 +1,197 @@
+{
+ "name": "Viking age",
+ "skin": [
+  "light"
+ ],
+ "hair_tone": [
+  "fair",
+  "red",
+  "brown"
+ ],
+ "palette": {
+  "cloth": [
+   "#5B6E8C",
+   "#7A5A2E",
+   "#3E6A42",
+   "#8E2B26"
+  ],
+  "dark": [
+   "#4B3A2C",
+   "#3A3630"
+  ],
+  "metal": [
+   "#9AA0A4"
+  ],
+  "leather": [
+   "#6E4A2E",
+   "#5A3E2A"
+  ],
+  "fur": [
+   "#8A6E4E",
+   "#4A3A2E",
+   "#B8A088"
+  ],
+  "light": [
+   "#C8BC9C"
+  ]
+ },
+ "roles": {
+  "raider": {
+   "bodies": [
+    "muscular",
+    "heavy",
+    "tall",
+    "stocky"
+   ],
+   "parts": {
+    "helmet": {
+     "pick": [
+      {
+       "kind": "spangenhelm",
+       "nasal": true
+      },
+      "pot_helm"
+     ],
+     "chance": 0.7
+    },
+    "hair": {
+     "pick": [
+      "long",
+      "swept",
+      "shaved",
+      "topknot"
+     ]
+    },
+    "hair_back": {
+     "pick": [
+      "braid",
+      "long_back"
+     ],
+     "chance": 0.6
+    },
+    "facial_hair": {
+     "pick": [
+      "full_beard",
+      "long_beard",
+      "short_beard",
+      "bushy_mustache"
+     ]
+    },
+    "armour": {
+     "pick": [
+      "mail",
+      "cross_belt"
+     ],
+     "chance": 0.7
+    },
+    "coat": "plain",
+    "collar": {
+     "pick": [
+      "fur"
+     ],
+     "chance": 0.6
+    },
+    "waist": "belt_buckle",
+    "legwear": {
+     "pick": [
+      "puttees",
+      "trousers"
+     ]
+    },
+    "bracer": "leather",
+    "back": {
+     "pick": [
+      "shield_on_back",
+      "cape"
+     ],
+     "chance": 0.4
+    }
+   },
+   "colors": {
+    "shirt": "cloth",
+    "pants": "dark",
+    "fur": "fur",
+    "puttee": "light",
+    "steel": "metal",
+    "hat_col": "metal",
+    "cloak": "cloth"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "axe_dane",
+      "axe_battle",
+      "sword_arming",
+      "spear_simple"
+     ]
+    },
+    "l": "dhal"
+   },
+   "skirt_len": 0.14
+  },
+  "shieldmaiden": {
+   "bodies": [
+    "woman",
+    "woman_tall"
+   ],
+   "parts": {
+    "helmet": {
+     "pick": [
+      {
+       "kind": "spangenhelm",
+       "nasal": true
+      }
+     ],
+     "chance": 0.4
+    },
+    "hair": {
+     "pick": [
+      "long",
+      "swept"
+     ]
+    },
+    "hair_back": {
+     "pick": [
+      "braid",
+      "ponytail"
+     ]
+    },
+    "armour": {
+     "pick": [
+      "mail",
+      "cross_belt"
+     ]
+    },
+    "coat": "plain",
+    "collar": {
+     "pick": [
+      "fur"
+     ],
+     "chance": 0.5
+    },
+    "waist": "belt_buckle",
+    "legwear": "puttees",
+    "bracer": "leather"
+   },
+   "colors": {
+    "shirt": "cloth",
+    "pants": "dark",
+    "fur": "fur",
+    "puttee": "light",
+    "steel": "metal",
+    "hat_col": "metal"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "spear_simple",
+      "axe_battle",
+      "sword_arming"
+     ]
+    },
+    "l": "dhal"
+   },
+   "skirt_len": 0.18
+  }
+ }
+}

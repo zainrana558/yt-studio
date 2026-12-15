@@ -1,0 +1,149 @@
+{
+ "name": "Arabian desert",
+ "skin": [
+  "tan",
+  "medium",
+  "brown"
+ ],
+ "hair_tone": [
+  "dark"
+ ],
+ "palette": {
+  "white": [
+   "#EFE9DC",
+   "#E6DCC6"
+  ],
+  "sand": [
+   "#C8AE80",
+   "#B89A6E",
+   "#D4BC90"
+  ],
+  "red": [
+   "#A8302A",
+   "#B84030"
+  ],
+  "dark": [
+   "#3A2A20",
+   "#2A2424"
+  ],
+  "leather": [
+   "#7A5D42"
+  ],
+  "metal": [
+   "#B5BBC0",
+   "#C9A54E"
+  ]
+ },
+ "roles": {
+  "bedouin": {
+   "bodies": [
+    "average",
+    "slim",
+    "heavy",
+    "stocky",
+    "tall",
+    "muscular",
+    "elder"
+   ],
+   "parts": {
+    "helmet": {
+     "kind": "keffiyeh"
+    },
+    "hair": "short",
+    "facial_hair": {
+     "pick": [
+      "full_beard",
+      "short_beard",
+      "goatee"
+     ]
+    },
+    "coat": {
+     "kind": "robe_trim",
+     "wrap": true
+    },
+    "waist": {
+     "pick": [
+      "sash_knot",
+      "belt_buckle"
+     ]
+    },
+    "legwear": "sandals"
+   },
+   "colors": {
+    "shirt": "white",
+    "trim": "sand",
+    "sash": "red",
+    "pants": "white",
+    "hat_col": "red",
+    "leather": "leather"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "scimitar",
+      "staff",
+      "musket",
+      "waterskin",
+      "spear_simple"
+     ]
+    }
+   },
+   "worn": {
+    "hip_l": {
+     "pick": [
+      "dagger",
+      "waterskin"
+     ],
+     "chance": 0.6
+    }
+   },
+   "skirt_len": 0.45
+  },
+  "merchant": {
+   "bodies": [
+    "average",
+    "heavy",
+    "elder"
+   ],
+   "parts": {
+    "helmet": {
+     "pick": [
+      "turban",
+      "keffiyeh"
+     ]
+    },
+    "hair": "short",
+    "facial_hair": {
+     "pick": [
+      "full_beard",
+      "long_beard"
+     ]
+    },
+    "coat": {
+     "kind": "robe_trim"
+    },
+    "waist": "sash_knot",
+    "legwear": "sandals"
+   },
+   "colors": {
+    "shirt": "sand",
+    "trim": "red",
+    "sash": "red",
+    "pants": "sand",
+    "hat_col": "white"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "coin_pouch",
+      "oil_lamp",
+      "basket",
+      "prayer_beads",
+      "scroll"
+     ]
+    }
+   },
+   "skirt_len": 0.42
+  }
+ }
+}

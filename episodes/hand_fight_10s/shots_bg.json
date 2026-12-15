@@ -1,0 +1,328 @@
+{
+  "title": "Never Blink First \u2014 10s Hand-to-Hand Fight",
+  "fps": 24,
+  "aspect": "16:9",
+  "resolution": [
+    1280,
+    720
+  ],
+  "total_frames": 240,
+  "cast": [],
+  "shots": [
+    {
+      "shot_index": 1,
+      "beat_id": "b01_standoff",
+      "scene_set": "night_camp_wide",
+      "lighting": "twilight_camp",
+      "frame_start": 1,
+      "frame_end": 43,
+      "lens_mm": 34.0,
+      "fstop": 2.4,
+      "roll_deg": 0.0,
+      "pos_keys": [
+        [
+          1,
+          [
+            0.0,
+            -5.2,
+            1.35
+          ]
+        ],
+        [
+          43,
+          [
+            0.0,
+            -4.4,
+            1.28
+          ]
+        ]
+      ],
+      "tgt_keys": [
+        [
+          1,
+          [
+            0.0,
+            0.25,
+            1.12
+          ]
+        ],
+        [
+          43,
+          [
+            0.0,
+            0.25,
+            1.14
+          ]
+        ]
+      ],
+      "lens_keys": [
+        [
+          1,
+          34.0
+        ],
+        [
+          43,
+          38.0
+        ]
+      ],
+      "recoil_frames": [],
+      "char_tracks": [],
+      "camera_name": "Cam_01",
+      "noise_seed": 17
+    },
+    {
+      "shot_index": 2,
+      "beat_id": "b02_jab_cross",
+      "scene_set": "night_camp_wide",
+      "lighting": "twilight_camp",
+      "frame_start": 44,
+      "frame_end": 94,
+      "lens_mm": 50.0,
+      "fstop": 2.0,
+      "roll_deg": 1.5,
+      "pos_keys": [
+        [
+          44,
+          [
+            -0.45,
+            -3.15,
+            1.28
+          ]
+        ],
+        [
+          94,
+          [
+            -0.25,
+            -2.75,
+            1.32
+          ]
+        ]
+      ],
+      "tgt_keys": [
+        [
+          44,
+          [
+            -0.55,
+            0.25,
+            1.18
+          ]
+        ],
+        [
+          94,
+          [
+            -0.3,
+            0.25,
+            1.2
+          ]
+        ]
+      ],
+      "lens_keys": [
+        [
+          44,
+          50.0
+        ],
+        [
+          94,
+          54.0
+        ]
+      ],
+      "recoil_frames": [],
+      "char_tracks": [],
+      "camera_name": "Cam_02",
+      "noise_seed": 34
+    },
+    {
+      "shot_index": 3,
+      "beat_id": "b03_slip_counter",
+      "scene_set": "night_camp_wide",
+      "lighting": "twilight_camp",
+      "frame_start": 95,
+      "frame_end": 146,
+      "lens_mm": 34.0,
+      "fstop": 2.2,
+      "roll_deg": -2.0,
+      "pos_keys": [
+        [
+          95,
+          [
+            0.15,
+            -3.85,
+            1.05
+          ]
+        ],
+        [
+          146,
+          [
+            -0.15,
+            -3.35,
+            1.15
+          ]
+        ]
+      ],
+      "tgt_keys": [
+        [
+          95,
+          [
+            0.05,
+            0.25,
+            1.12
+          ]
+        ],
+        [
+          146,
+          [
+            -0.05,
+            0.25,
+            1.15
+          ]
+        ]
+      ],
+      "lens_keys": [
+        [
+          95,
+          34.0
+        ],
+        [
+          146,
+          38.0
+        ]
+      ],
+      "recoil_frames": [
+        126
+      ],
+      "char_tracks": [],
+      "camera_name": "Cam_03",
+      "noise_seed": 51
+    },
+    {
+      "shot_index": 4,
+      "beat_id": "b04_uppercut_ko",
+      "scene_set": "firelight_chaos",
+      "lighting": "firelight_chaos",
+      "frame_start": 147,
+      "frame_end": 190,
+      "lens_mm": 54.0,
+      "fstop": 1.8,
+      "roll_deg": 6.0,
+      "pos_keys": [
+        [
+          147,
+          [
+            -0.05,
+            -2.95,
+            1.18
+          ]
+        ],
+        [
+          190,
+          [
+            -0.15,
+            -2.55,
+            1.32
+          ]
+        ]
+      ],
+      "tgt_keys": [
+        [
+          147,
+          [
+            -0.1,
+            0.25,
+            1.18
+          ]
+        ],
+        [
+          190,
+          [
+            -0.25,
+            0.25,
+            1.24
+          ]
+        ]
+      ],
+      "lens_keys": [
+        [
+          147,
+          54.0
+        ],
+        [
+          190,
+          60.0
+        ]
+      ],
+      "recoil_frames": [
+        163,
+        164
+      ],
+      "char_tracks": [],
+      "camera_name": "Cam_04",
+      "noise_seed": 68
+    },
+    {
+      "shot_index": 5,
+      "beat_id": "b05_payoff",
+      "scene_set": "night_camp_wide",
+      "lighting": "twilight_camp",
+      "frame_start": 191,
+      "frame_end": 240,
+      "lens_mm": 35.0,
+      "fstop": 2.4,
+      "roll_deg": 0.0,
+      "pos_keys": [
+        [
+          191,
+          [
+            0.0,
+            -4.3,
+            1.25
+          ]
+        ],
+        [
+          240,
+          [
+            0.0,
+            -5.2,
+            1.42
+          ]
+        ]
+      ],
+      "tgt_keys": [
+        [
+          191,
+          [
+            -0.15,
+            0.25,
+            1.05
+          ]
+        ],
+        [
+          240,
+          [
+            -0.1,
+            0.25,
+            1.08
+          ]
+        ]
+      ],
+      "lens_keys": [
+        [
+          191,
+          35.0
+        ],
+        [
+          240,
+          34.0
+        ]
+      ],
+      "recoil_frames": [],
+      "char_tracks": [],
+      "camera_name": "Cam_05",
+      "noise_seed": 85
+    }
+  ],
+  "res": [
+    1920,
+    1080
+  ],
+  "motion_blur_shutter": 0.45
+}

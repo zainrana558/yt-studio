@@ -1,0 +1,58 @@
+{
+ "name": "Briefcase (1900s to today)",
+ "kind": "shape",
+ "category": "prop/container",
+ "hold": 90,
+ "over_hand": true,
+ "attach": {
+  "grip": [
+   0,
+   0
+  ],
+  "mount": "hand"
+ },
+ "parts": [
+  {
+   "type": "line",
+   "pts": [
+    [
+     0.012,
+     -0.035
+    ],
+    [
+     -0.012,
+     -0.028
+    ],
+    [
+     -0.012,
+     0.028
+    ],
+    [
+     0.012,
+     0.035
+    ]
+   ],
+   "w": 0.01,
+   "color": "dark"
+  },
+  {
+   "type": "rect",
+   "x": 0.1,
+   "y": 0.0,
+   "w": 0.18,
+   "h": 0.24,
+   "r": 0.012,
+   "color": "leather"
+  },
+  {
+   "type": "rect",
+   "x": 0.03,
+   "y": 0.0,
+   "w": 0.012,
+   "h": 0.05,
+   "color": "brass"
+  }
+ ],
+ "size": 0.24,
+ "skeleton": "item"
+}

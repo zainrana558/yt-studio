@@ -1,0 +1,267 @@
+{
+ "name": "Mughal India",
+ "skin": [
+  "tan",
+  "brown",
+  "medium"
+ ],
+ "hair_tone": [
+  "dark"
+ ],
+ "palette": {
+  "cloth": [
+   "#E6DCC6",
+   "#C99A3B",
+   "#8E2B26",
+   "#3E6A42",
+   "#C8642E",
+   "#6E3A8E"
+  ],
+  "light": [
+   "#EFE6D2",
+   "#E6DCC6"
+  ],
+  "dark": [
+   "#3A2A20",
+   "#4B3A2C"
+  ],
+  "metal": [
+   "#9AA0A4",
+   "#C9A54E"
+  ],
+  "trim": [
+   "#C9A54E",
+   "#8E2B26"
+  ],
+  "leather": [
+   "#6E4A2E"
+  ]
+ },
+ "roles": {
+  "soldier": {
+   "bodies": [
+    "average",
+    "slim",
+    "heavy",
+    "stocky",
+    "tall",
+    "muscular"
+   ],
+   "parts": {
+    "helmet": {
+     "pick": [
+      "turban",
+      "spiked_wrap",
+      {
+       "kind": "pot_helm"
+      }
+     ]
+    },
+    "hair": "crop",
+    "facial_hair": {
+     "pick": [
+      "full_beard",
+      "curled_mustache",
+      "bushy_mustache",
+      "short_beard"
+     ]
+    },
+    "coat": {
+     "pick": [
+      {
+       "kind": "robe_trim",
+       "wrap": true
+      },
+      "split_hem",
+      "plain"
+     ]
+    },
+    "armour": {
+     "pick": [
+      "mail",
+      "breastplate"
+     ],
+     "chance": 0.5
+    },
+    "waist": "sash_knot",
+    "legwear": {
+     "pick": [
+      "trousers",
+      {
+       "kind": "riding_boots",
+       "upturned_toe": true
+      }
+     ]
+    },
+    "bracer": {
+     "pick": [
+      "steel",
+      "cuff"
+     ]
+    }
+   },
+   "colors": {
+    "shirt": "cloth",
+    "trim": "trim",
+    "sash": "trim",
+    "pants": "light",
+    "wrap": "cloth",
+    "steel": "metal",
+    "hat_col": "cloth"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "talwar",
+      "spear_simple",
+      "musket",
+      "lathi"
+     ]
+    },
+    "l": {
+     "pick": [
+      "dhal"
+     ],
+     "chance": 0.6
+    }
+   },
+   "worn": {
+    "hip_l": {
+     "pick": [
+      "dagger"
+     ],
+     "chance": 0.5
+    }
+   },
+   "skirt_len": 0.3
+  },
+  "noble": {
+   "bodies": [
+    "average",
+    "heavy",
+    "elder"
+   ],
+   "parts": {
+    "helmet": "turban",
+    "hair": "crop",
+    "facial_hair": {
+     "pick": [
+      "full_beard",
+      "long_beard",
+      "curled_mustache"
+     ]
+    },
+    "coat": {
+     "kind": "buttons",
+     "n": 6
+    },
+    "waist": "sash_knot",
+    "legwear": "trousers",
+    "collar": {
+     "pick": [
+      "high_collar"
+     ],
+     "chance": 0.5
+    }
+   },
+   "colors": {
+    "shirt": "cloth",
+    "trim": "trim",
+    "sash": "trim",
+    "pants": "light",
+    "wrap": "cloth"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "book",
+      "cup"
+     ],
+     "chance": 0.4
+    }
+   },
+   "worn": {
+    "hip_l": "talwar"
+   },
+   "skirt_len": 0.42
+  },
+  "villager": {
+   "bodies": [
+    "average",
+    "slim",
+    "heavy",
+    "stocky",
+    "tall",
+    "muscular",
+    "woman",
+    "woman_tall",
+    "elder"
+   ],
+   "parts": {
+    "helmet": {
+     "pick": [
+      "headscarf",
+      "turban"
+     ],
+     "chance": 0.6
+    },
+    "hair": {
+     "pick": [
+      "crop",
+      "swept",
+      "long"
+     ]
+    },
+    "facial_hair": {
+     "pick": [
+      "bushy_mustache",
+      "short_beard"
+     ],
+     "chance": 0.5
+    },
+    "coat": {
+     "pick": [
+      "plain",
+      {
+       "kind": "robe_trim",
+       "wrap": true
+      }
+     ]
+    },
+    "waist": {
+     "pick": [
+      "sash_knot",
+      "rope_belt"
+     ]
+    },
+    "legwear": {
+     "pick": [
+      "bare",
+      "sandals",
+      "trousers"
+     ]
+    }
+   },
+   "colors": {
+    "shirt": "light",
+    "trim": "cloth",
+    "sash": "cloth",
+    "pants": "light",
+    "wrap": "cloth"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "lathi",
+      "basket",
+      "bucket",
+      "sickle",
+      "bottle"
+     ],
+     "chance": 0.7
+    }
+   },
+   "skirt_len": 0.3
+  }
+ }
+}

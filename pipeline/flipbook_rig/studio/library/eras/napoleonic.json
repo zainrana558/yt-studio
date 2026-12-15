@@ -1,0 +1,180 @@
+{
+ "name": "Napoleonic wars",
+ "skin": [
+  "light",
+  "medium"
+ ],
+ "hair_tone": [
+  "dark",
+  "brown",
+  "fair"
+ ],
+ "palette": {
+  "coat": [
+   "#3E4A8E",
+   "#A8302A",
+   "#3E5A3A"
+  ],
+  "light": [
+   "#EFE6D2",
+   "#E6DCC6"
+  ],
+  "dark": [
+   "#2A2424"
+  ],
+  "metal": [
+   "#B5BBC0"
+  ],
+  "trim": [
+   "#C9A54E",
+   "#EFE6D2"
+  ],
+  "leather": [
+   "#2A2424",
+   "#EFE6D2"
+  ]
+ },
+ "roles": {
+  "infantry": {
+   "bodies": [
+    "average",
+    "slim",
+    "heavy",
+    "stocky",
+    "tall",
+    "muscular"
+   ],
+   "parts": {
+    "helmet": {
+     "pick": [
+      "kepi",
+      "bowler",
+      {
+       "kind": "tricorne"
+      }
+     ],
+     "w": [
+      3,
+      1,
+      1
+     ]
+    },
+    "hair": "crop",
+    "facial_hair": {
+     "pick": [
+      "bushy_mustache",
+      "chinstrap"
+     ],
+     "chance": 0.5
+    },
+    "coat": {
+     "kind": "buttons",
+     "n": 6,
+     "lapels": true
+    },
+    "armour": {
+     "kind": "cross_belt"
+    },
+    "waist": "belt_buckle",
+    "legwear": {
+     "pick": [
+      "tall_boots",
+      "puttees"
+     ]
+    },
+    "shoulder": {
+     "pick": [
+      "epaulette"
+     ],
+     "chance": 0.4
+    },
+    "back": {
+     "pick": [
+      "pack"
+     ],
+     "chance": 0.5
+    }
+   },
+   "colors": {
+    "shirt": "coat",
+    "trim": "trim",
+    "pants": "light",
+    "hat_col": "dark",
+    "leather": "leather",
+    "puttee": "light"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "rifle_bayonet",
+      "musket"
+     ]
+    }
+   },
+   "skirt_len": 0.2
+  },
+  "officer": {
+   "bodies": [
+    "average",
+    "tall",
+    "heavy"
+   ],
+   "parts": {
+    "helmet": {
+     "pick": [
+      "tricorne",
+      "kepi"
+     ]
+    },
+    "hair": {
+     "pick": [
+      "swept",
+      "crop"
+     ]
+    },
+    "facial_hair": {
+     "pick": [
+      "curled_mustache",
+      "chinstrap"
+     ],
+     "chance": 0.6
+    },
+    "coat": {
+     "kind": "buttons",
+     "n": 6,
+     "lapels": true
+    },
+    "waist": "sash_knot",
+    "legwear": "tall_boots",
+    "shoulder": "epaulette",
+    "back": {
+     "pick": [
+      "cape"
+     ],
+     "chance": 0.3
+    }
+   },
+   "colors": {
+    "shirt": "coat",
+    "trim": "trim",
+    "sash": "trim",
+    "pants": "light",
+    "hat_col": "dark",
+    "cloak": "coat"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "sabre",
+      "telescope",
+      "pistol"
+     ]
+    }
+   },
+   "worn": {
+    "hip_l": "sabre"
+   },
+   "skirt_len": 0.26
+  }
+ }
+}

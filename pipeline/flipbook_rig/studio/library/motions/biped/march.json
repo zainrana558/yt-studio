@@ -1,0 +1,28 @@
+{
+ "duration": 0.9,
+ "loop": true,
+ "proc": {
+  "type": "march",
+  "asym": 0.3
+ },
+ "root": {
+  "speed": 0.56
+ },
+ "events": [
+  {
+   "t": 0.0,
+   "type": "plant",
+   "foot": "l"
+  },
+  {
+   "t": 0.45,
+   "type": "plant",
+   "foot": "r"
+  }
+ ],
+ "tags": [
+  "locomotion",
+  "cycle"
+ ],
+ "skeleton": "biped"
+}

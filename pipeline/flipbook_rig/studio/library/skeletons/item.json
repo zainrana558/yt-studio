@@ -1,0 +1,36 @@
+{
+ "about": "weapons, tools and hand props (props.py kinds spear, shield, shape; shapes drawn by items.py).",
+ "points": {
+  "grip": "where the hand holds (required)",
+  "grip2": "second hand",
+  "tip": "where it hits",
+  "mount": "where it hangs when worn"
+ },
+ "mounts": [
+  "hip",
+  "hip_l",
+  "hip_r",
+  "back",
+  "belt",
+  "hand"
+ ],
+ "kinds": [
+  "spear",
+  "shield",
+  "shape"
+ ],
+ "shape_parts": [
+  "haft",
+  "blade",
+  "rect",
+  "circle",
+  "ellipse",
+  "poly",
+  "line",
+  "bands",
+  "bow",
+  "flame",
+  "cloth"
+ ],
+ "name": "item"
+}

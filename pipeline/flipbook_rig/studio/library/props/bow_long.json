@@ -1,0 +1,29 @@
+{
+ "name": "Longbow",
+ "kind": "shape",
+ "category": "weapon/ranged",
+ "hold": 0,
+ "attach": {
+  "grip": [
+   0,
+   0
+  ],
+  "tip": [
+   0.3,
+   0
+  ],
+  "mount": "back"
+ },
+ "parts": [
+  {
+   "type": "bow",
+   "len": 0.9,
+   "depth": 0.07,
+   "w": 0.014,
+   "color": "wood",
+   "pull": 0.3
+  }
+ ],
+ "size": 0.9,
+ "skeleton": "item"
+}

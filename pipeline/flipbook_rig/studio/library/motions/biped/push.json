@@ -1,0 +1,50 @@
+{
+ "duration": 1.2,
+ "loop": true,
+ "keys": [
+  {
+   "t": 0,
+   "pose": "push",
+   "ease": "inout"
+  },
+  {
+   "t": 0.6,
+   "pose": {
+    "use": "push",
+    "l_hip_sw": -17.2,
+    "r_hip_sw": 28.6,
+    "l_knee": 11.5,
+    "r_knee": 40.1
+   },
+   "ease": "inout"
+  },
+  {
+   "t": 1.2,
+   "pose": "push",
+   "ease": "inout"
+  }
+ ],
+ "root": {
+  "speed": 0.2
+ },
+ "gait": {
+  "type": "push"
+ },
+ "events": [
+  {
+   "t": 0.0,
+   "type": "plant",
+   "foot": "l"
+  },
+  {
+   "t": 0.6,
+   "type": "plant",
+   "foot": "r"
+  }
+ ],
+ "tags": [
+  "work",
+  "cycle"
+ ],
+ "skeleton": "biped"
+}

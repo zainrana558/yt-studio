@@ -1,0 +1,456 @@
+{
+  "title": "Never Blink First \u2014 10s Hand-to-Hand Fight",
+  "aspect": "16:9",
+  "fps": 24,
+  "cast": [
+    {
+      "id": "brawler",
+      "archetype": "humanoid",
+      "facing": "right",
+      "uniform_hex": "#8F2524",
+      "uniform_shadow_hex": "#5E1515",
+      "hat_hex": "#282226",
+      "hat_shadow_hex": "#161215",
+      "hair_hex": "#3B2417",
+      "mustache": true,
+      "glasses": false,
+      "hat": true,
+      "height_m": 1.84,
+      "start_x": -1.15,
+      "start_y": 0.25
+    },
+    {
+      "id": "striker",
+      "archetype": "humanoid",
+      "facing": "left",
+      "uniform_hex": "#224B6E",
+      "uniform_shadow_hex": "#14314A",
+      "hat_hex": "#1F2A38",
+      "hat_shadow_hex": "#111720",
+      "hair_hex": "#231E20",
+      "mustache": false,
+      "glasses": false,
+      "hat": false,
+      "height_m": 1.78,
+      "start_x": 1.15,
+      "start_y": 0.3
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01_standoff",
+      "start_s": 0.0,
+      "end_s": 1.8,
+      "scene_set": "night_camp_wide",
+      "lighting": "twilight_camp",
+      "vo": {
+        "text": "Two rivals. Dark camp. Zero rules.",
+        "delivery": "dramatic",
+        "pre_silence_s": 0.05,
+        "post_hold_s": 0.25
+      },
+      "acting": [
+        {
+          "char": "brawler",
+          "pose": "fight_stance",
+          "emotion": "angry",
+          "macro": "eye_dart_right",
+          "facing": "right",
+          "lip_sync_source": "none"
+        },
+        {
+          "char": "striker",
+          "pose": "fight_stance",
+          "emotion": "smug",
+          "macro": "strategic_blink",
+          "facing": "left",
+          "lip_sync_source": "none"
+        }
+      ],
+      "camera": {
+        "pos0": [
+          0.0,
+          -5.2,
+          1.35
+        ],
+        "pos1": [
+          0.0,
+          -4.4,
+          1.28
+        ],
+        "tgt0": [
+          0.0,
+          0.25,
+          1.12
+        ],
+        "tgt1": [
+          0.0,
+          0.25,
+          1.14
+        ],
+        "lens0": 34.0,
+        "lens1": 38.0,
+        "fstop": 2.4,
+        "roll_deg": 0.0
+      },
+      "char_tracks": [
+        {
+          "char": "brawler",
+          "pos0": [
+            -1.25,
+            0.25
+          ],
+          "pos1": [
+            -0.85,
+            0.25
+          ],
+          "visible": true
+        },
+        {
+          "char": "striker",
+          "pos0": [
+            1.25,
+            0.3
+          ],
+          "pos1": [
+            0.85,
+            0.3
+          ],
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "b02_jab_cross",
+      "start_s": 1.8,
+      "end_s": 3.9,
+      "scene_set": "night_camp_wide",
+      "lighting": "twilight_camp",
+      "vo": {
+        "text": "First swing, telegraphed from miles away.",
+        "delivery": "urgent",
+        "pre_silence_s": 0.05,
+        "post_hold_s": 0.2
+      },
+      "acting": [
+        {
+          "char": "brawler",
+          "pose": "fight_jab_cross",
+          "emotion": "angry",
+          "macro": "",
+          "facing": "right",
+          "lip_sync_source": "none"
+        },
+        {
+          "char": "striker",
+          "pose": "fight_stance",
+          "emotion": "smug",
+          "macro": "eye_dart_left",
+          "facing": "left",
+          "lip_sync_source": "none"
+        }
+      ],
+      "camera": {
+        "pos0": [
+          -0.45,
+          -3.15,
+          1.28
+        ],
+        "pos1": [
+          -0.25,
+          -2.75,
+          1.32
+        ],
+        "tgt0": [
+          -0.55,
+          0.25,
+          1.18
+        ],
+        "tgt1": [
+          -0.3,
+          0.25,
+          1.2
+        ],
+        "lens0": 50.0,
+        "lens1": 54.0,
+        "fstop": 2.0,
+        "roll_deg": 1.5
+      },
+      "char_tracks": [
+        {
+          "char": "brawler",
+          "pos0": [
+            -0.85,
+            0.25
+          ],
+          "pos1": [
+            -0.52,
+            0.25
+          ],
+          "visible": true
+        },
+        {
+          "char": "striker",
+          "pos0": [
+            0.85,
+            0.3
+          ],
+          "pos1": [
+            0.68,
+            0.3
+          ],
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "b03_slip_counter",
+      "start_s": 3.9,
+      "end_s": 6.1,
+      "scene_set": "night_camp_wide",
+      "lighting": "twilight_camp",
+      "vo": {
+        "text": "Slip, parry, straight to the ribs!",
+        "delivery": "excited",
+        "pre_silence_s": 0.05,
+        "post_hold_s": 0.2
+      },
+      "acting": [
+        {
+          "char": "brawler",
+          "pose": "fight_body_hit",
+          "emotion": "shock",
+          "macro": "",
+          "facing": "right",
+          "lip_sync_source": "none"
+        },
+        {
+          "char": "striker",
+          "pose": "fight_slip_counter",
+          "emotion": "angry",
+          "macro": "",
+          "facing": "left",
+          "lip_sync_source": "none"
+        }
+      ],
+      "camera": {
+        "pos0": [
+          0.15,
+          -3.85,
+          1.05
+        ],
+        "pos1": [
+          -0.15,
+          -3.35,
+          1.15
+        ],
+        "tgt0": [
+          0.05,
+          0.25,
+          1.12
+        ],
+        "tgt1": [
+          -0.05,
+          0.25,
+          1.15
+        ],
+        "lens0": 34.0,
+        "lens1": 38.0,
+        "fstop": 2.2,
+        "roll_deg": -2.0
+      },
+      "char_tracks": [
+        {
+          "char": "brawler",
+          "pos0": [
+            -0.52,
+            0.25
+          ],
+          "pos1": [
+            -0.72,
+            0.25
+          ],
+          "visible": true
+        },
+        {
+          "char": "striker",
+          "pos0": [
+            0.68,
+            0.3
+          ],
+          "pos1": [
+            0.38,
+            0.3
+          ],
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "b04_uppercut_ko",
+      "start_s": 6.1,
+      "end_s": 7.9,
+      "scene_set": "firelight_chaos",
+      "lighting": "firelight_chaos",
+      "vo": {
+        "text": "One rising uppercut.",
+        "delivery": "dramatic",
+        "pre_silence_s": 0.15,
+        "post_hold_s": 0.45
+      },
+      "acting": [
+        {
+          "char": "brawler",
+          "pose": "fight_stagger_ko",
+          "emotion": "shock",
+          "macro": "",
+          "facing": "right",
+          "lip_sync_source": "none"
+        },
+        {
+          "char": "striker",
+          "pose": "fight_uppercut_ko",
+          "emotion": "angry",
+          "macro": "",
+          "facing": "left",
+          "lip_sync_source": "none"
+        }
+      ],
+      "camera": {
+        "pos0": [
+          -0.05,
+          -2.95,
+          1.18
+        ],
+        "pos1": [
+          -0.15,
+          -2.55,
+          1.32
+        ],
+        "tgt0": [
+          -0.1,
+          0.25,
+          1.18
+        ],
+        "tgt1": [
+          -0.25,
+          0.25,
+          1.24
+        ],
+        "lens0": 54.0,
+        "lens1": 60.0,
+        "fstop": 1.8,
+        "roll_deg": 6.0
+      },
+      "char_tracks": [
+        {
+          "char": "brawler",
+          "pos0": [
+            -0.65,
+            0.25
+          ],
+          "pos1": [
+            -1.15,
+            0.25
+          ],
+          "visible": true
+        },
+        {
+          "char": "striker",
+          "pos0": [
+            0.38,
+            0.3
+          ],
+          "pos1": [
+            0.22,
+            0.3
+          ],
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "b05_payoff",
+      "start_s": 7.9,
+      "end_s": 10.0,
+      "scene_set": "night_camp_wide",
+      "lighting": "twilight_camp",
+      "vo": {
+        "text": "Rule one: never blink first.",
+        "delivery": "witty",
+        "pre_silence_s": 0.1,
+        "post_hold_s": 0.2
+      },
+      "acting": [
+        {
+          "char": "brawler",
+          "pose": "fight_ko_dazed",
+          "emotion": "shock",
+          "macro": "",
+          "facing": "right",
+          "lip_sync_source": "none"
+        },
+        {
+          "char": "striker",
+          "pose": "fight_victory",
+          "emotion": "smug",
+          "macro": "strategic_blink",
+          "facing": "left",
+          "lip_sync_source": "vo"
+        }
+      ],
+      "camera": {
+        "pos0": [
+          0.0,
+          -4.3,
+          1.25
+        ],
+        "pos1": [
+          0.0,
+          -5.2,
+          1.42
+        ],
+        "tgt0": [
+          -0.15,
+          0.25,
+          1.05
+        ],
+        "tgt1": [
+          -0.1,
+          0.25,
+          1.08
+        ],
+        "lens0": 35.0,
+        "lens1": 34.0,
+        "fstop": 2.4,
+        "roll_deg": 0.0
+      },
+      "char_tracks": [
+        {
+          "char": "brawler",
+          "pos0": [
+            -1.15,
+            0.25
+          ],
+          "pos1": [
+            -1.22,
+            0.25
+          ],
+          "visible": true
+        },
+        {
+          "char": "striker",
+          "pos0": [
+            0.28,
+            0.3
+          ],
+          "pos1": [
+            0.45,
+            0.3
+          ],
+          "visible": true
+        }
+      ]
+    }
+  ]
+}

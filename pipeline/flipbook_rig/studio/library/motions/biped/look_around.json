@@ -1,0 +1,42 @@
+{
+ "duration": 3.2,
+ "loop": true,
+ "mask": "upper",
+ "keys": [
+  {
+   "t": 0,
+   "pose": "stand",
+   "ease": "inout"
+  },
+  {
+   "t": 0.6,
+   "pose": "look_l",
+   "ease": "inout"
+  },
+  {
+   "t": 1.4,
+   "pose": "look_l",
+   "ease": "inout"
+  },
+  {
+   "t": 2.0,
+   "pose": "look_r",
+   "ease": "inout"
+  },
+  {
+   "t": 2.7,
+   "pose": "look_r",
+   "ease": "inout"
+  },
+  {
+   "t": 3.2,
+   "pose": "stand",
+   "ease": "inout"
+  }
+ ],
+ "tags": [
+  "idle",
+  "cycle"
+ ],
+ "skeleton": "biped"
+}

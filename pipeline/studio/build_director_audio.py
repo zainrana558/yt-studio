@@ -206,7 +206,14 @@ def main():
         vo_start = cursor_s
         words_abs = []
         if text:
-            wav_t = tts.generate(text, audio_prompt_path=ref_wav)
+            # Chatterbox-Turbo asserts audio_prompt > 5.0s; tile short refs (e.g. urgent_04_01.wav 4.4s) cleanly
+            ref_use = ref_wav
+            ry, rsr = sf.read(ref_wav, dtype="float32")
+            if len(ry) / float(rsr) <= 5.2:
+                reps = int(np.ceil((5.5 * rsr) / max(1, len(ry))))
+                ref_use = os.path.join(args.out_dir, f"_ref5s_{emo}.wav")
+                sf.write(ref_use, np.tile(ry, reps)[:int(5.6 * rsr)], rsr)
+            wav_t = tts.generate(text, audio_prompt_path=ref_use)
             y = wav_t.squeeze().cpu().numpy().astype(np.float32)
             # Trim outer silence cleanly
             nz = np.where(np.abs(y) > 0.006)[0]

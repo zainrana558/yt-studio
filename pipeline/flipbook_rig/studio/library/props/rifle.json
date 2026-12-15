@@ -1,0 +1,84 @@
+{
+ "name": "Bolt-action rifle (WW1, WW2)",
+ "kind": "shape",
+ "category": "weapon/firearm",
+ "hold": 180,
+ "attach": {
+  "grip": [
+   0,
+   0
+  ],
+  "grip2": [
+   0.22,
+   0
+  ],
+  "tip": [
+   0.7,
+   -0.008
+  ],
+  "mount": "back"
+ },
+ "parts": [
+  {
+   "type": "poly",
+   "pts": [
+    [
+     -0.22,
+     -0.016
+    ],
+    [
+     -0.01,
+     -0.012
+    ],
+    [
+     0.01,
+     0.028
+    ],
+    [
+     -0.2,
+     0.06
+    ]
+   ],
+   "color": "wood"
+  },
+  {
+   "type": "haft",
+   "x0": -0.01,
+   "x1": 0.6,
+   "w": 0.026,
+   "color": "wood"
+  },
+  {
+   "type": "haft",
+   "x0": 0.0,
+   "x1": 0.7,
+   "w": 0.012,
+   "color": "iron"
+  },
+  {
+   "type": "line",
+   "pts": [
+    [
+     0.06,
+     -0.012
+    ],
+    [
+     0.07,
+     -0.03
+    ]
+   ],
+   "w": 0.006,
+   "color": "iron"
+  },
+  {
+   "type": "rect",
+   "x": 0.69,
+   "y": -0.012,
+   "w": 0.008,
+   "h": 0.012,
+   "color": "iron"
+  }
+ ],
+ "size": 0.95,
+ "skeleton": "item"
+}

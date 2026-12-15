@@ -1,0 +1,65 @@
+{
+ "name": "Throwing dart / javelin (Aztec, Greek)",
+ "kind": "shape",
+ "category": "weapon/pole",
+ "hold": 90,
+ "colors": {
+  "obsidian": "#2A2630"
+ },
+ "attach": {
+  "grip": [
+   0,
+   0
+  ],
+  "grip2": [
+   -0.136,
+   0
+  ],
+  "tip": [
+   0.85,
+   0
+  ],
+  "mount": "back"
+ },
+ "parts": [
+  {
+   "type": "haft",
+   "x0": -0.17,
+   "x1": 0.75,
+   "w": 0.012,
+   "color": "wood"
+  },
+  {
+   "type": "blade",
+   "x0": 0.75,
+   "x1": 0.84,
+   "w": 0.03,
+   "tip": "point",
+   "color": "obsidian"
+  },
+  {
+   "type": "poly",
+   "pts": [
+    [
+     -0.16,
+     0.0
+    ],
+    [
+     -0.06,
+     -0.025
+    ],
+    [
+     -0.04,
+     0.0
+    ],
+    [
+     -0.06,
+     0.025
+    ]
+   ],
+   "color": "red"
+  }
+ ],
+ "size": 0.92,
+ "skeleton": "item"
+}

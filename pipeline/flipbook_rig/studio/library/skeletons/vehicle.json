@@ -1,0 +1,65 @@
+{
+ "about": "tanks, planes, cars, carts, chariots, cannons and boats (vehicles.py). Side view, facing right, origin on the ground under the middle, y down, units = body heights (a person is about 1.0).",
+ "layers": [
+  "ground_back",
+  "body",
+  "ground",
+  "front"
+ ],
+ "part_types": [
+  "wheel",
+  "track",
+  "propeller",
+  "smoke",
+  "flash",
+  "group",
+  "haft",
+  "blade",
+  "rect",
+  "circle",
+  "ellipse",
+  "poly",
+  "line",
+  "bands",
+  "flame",
+  "cloth"
+ ],
+ "channels": [
+  "roll",
+  "bounce",
+  "pitch",
+  "prop",
+  "fire",
+  "elevation",
+  "recoil",
+  "oars",
+  "flap",
+  "wobble",
+  "smoke",
+  "crank"
+ ],
+ "seat_poses": [
+  "sit",
+  "stand",
+  "hatch",
+  "pedal",
+  "ride"
+ ],
+ "attach": {
+  "seats": "name -> {at [x y] (rider hips), pose, facing, clip_below}",
+  "hitch": "[x y] where a horse's harness meets the shafts",
+  "muzzle": "group name with a tip"
+ },
+ "clip_keys": [
+  "duration",
+  "loop",
+  "root",
+  "channels",
+  "state",
+  "shake",
+  "bob",
+  "tags",
+  "note"
+ ],
+ "name": "vehicle"
+}

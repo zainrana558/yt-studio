@@ -1,0 +1,38 @@
+{
+ "skeleton": "bird",
+ "name": "Owl",
+ "size": 0.2,
+ "body": {
+  "len": 0.35,
+  "r": 0.27,
+  "upright": 1.0
+ },
+ "head": {
+  "r": 0.17,
+  "beak": 0.05,
+  "beak_w": 0.04,
+  "beak_curve": 0.8,
+  "disc": true,
+  "tufts": true,
+  "eye": 1.6
+ },
+ "legs": {
+  "len": 0.12,
+  "w": 0.04
+ },
+ "tail": {
+  "type": "fan",
+  "len": 0.15
+ },
+ "wing": {
+  "len": 0.8,
+  "w": 0.35
+ },
+ "coat": {
+  "base": "#8A6A48",
+  "shade": "#4E3A26",
+  "beak": "#C8B070",
+  "legs": "#C8B070",
+  "belly": "#D8C4A0"
+ }
+}

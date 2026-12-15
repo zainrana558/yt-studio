@@ -1,0 +1,25 @@
+{
+ "about": "the detailed horse rig (rig/quadruped.py), used for riders. Its moves live in motions.py.",
+ "joints": [
+  "withers",
+  "saddle",
+  "head",
+  "tail",
+  "fl_hoof",
+  "fr_hoof",
+  "hl_hoof",
+  "hr_hoof"
+ ],
+ "attach": {
+  "saddle": "saddle",
+  "mouth": "head",
+  "rein": "head"
+ },
+ "gaits": [
+  "stand",
+  "walk",
+  "trot",
+  "gallop"
+ ],
+ "name": "horse"
+}

@@ -1,0 +1,47 @@
+{
+ "name": "Binoculars",
+ "kind": "shape",
+ "category": "prop/tool",
+ "hold": 0,
+ "attach": {
+  "grip": [
+   0,
+   0
+  ],
+  "mount": "belt"
+ },
+ "parts": [
+  {
+   "type": "rect",
+   "x": 0.04,
+   "y": -0.022,
+   "w": 0.1,
+   "h": 0.04,
+   "r": 0.012,
+   "color": "black"
+  },
+  {
+   "type": "rect",
+   "x": 0.04,
+   "y": 0.022,
+   "w": 0.1,
+   "h": 0.04,
+   "r": 0.012,
+   "color": "black"
+  },
+  {
+   "type": "rect",
+   "x": 0.04,
+   "y": 0.0,
+   "w": 0.04,
+   "h": 0.03,
+   "color": "dark"
+  }
+ ],
+ "colors": {
+  "black": "#3A3A38",
+  "dark": "#55534E"
+ },
+ "size": 0.15,
+ "skeleton": "item"
+}

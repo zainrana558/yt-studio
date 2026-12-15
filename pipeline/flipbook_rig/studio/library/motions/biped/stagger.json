@@ -1,0 +1,87 @@
+{
+ "duration": 1.3,
+ "keys": [
+  {
+   "t": 0,
+   "pose": "stand",
+   "ease": "inout"
+  },
+  {
+   "t": 0.14,
+   "pose": "stumble_a",
+   "ease": "out"
+  },
+  {
+   "t": 0.3,
+   "pose": "stumble_mid",
+   "ease": "inout"
+  },
+  {
+   "t": 0.46,
+   "pose": "stumble_b",
+   "ease": "inout"
+  },
+  {
+   "t": 0.62,
+   "pose": "stumble_mid",
+   "ease": "inout"
+  },
+  {
+   "t": 0.78,
+   "pose": "stumble_a",
+   "ease": "inout"
+  },
+  {
+   "t": 0.95,
+   "pose": "stumble_mid",
+   "ease": "inout"
+  },
+  {
+   "t": 1.3,
+   "pose": "stand",
+   "ease": "inout"
+  }
+ ],
+ "events": [
+  {
+   "t": 0.0,
+   "type": "impact"
+  }
+ ],
+ "root": {
+  "x": [
+   [
+    0,
+    0
+   ],
+   [
+    0.12,
+    -0.07
+   ],
+   [
+    0.3,
+    -0.09
+   ],
+   [
+    0.45,
+    -0.17
+   ],
+   [
+    0.62,
+    -0.19
+   ],
+   [
+    0.75,
+    -0.25
+   ],
+   [
+    1.3,
+    -0.27
+   ]
+  ]
+ },
+ "tags": [
+  "reaction"
+ ],
+ "skeleton": "biped"
+}

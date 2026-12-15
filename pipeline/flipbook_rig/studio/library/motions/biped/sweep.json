@@ -1,0 +1,27 @@
+{
+ "duration": 1.2,
+ "loop": true,
+ "keys": [
+  {
+   "t": 0,
+   "pose": "sweep_a",
+   "ease": "inout"
+  },
+  {
+   "t": 0.6,
+   "pose": "sweep_b",
+   "ease": "inout"
+  },
+  {
+   "t": 1.2,
+   "pose": "sweep_a",
+   "ease": "inout"
+  }
+ ],
+ "tags": [
+  "work",
+  "cycle"
+ ],
+ "note": "with a broom in the right hand",
+ "skeleton": "biped"
+}

@@ -1,0 +1,70 @@
+{
+  "name": "Crimson Brawler",
+  "skeleton": "biped",
+  "notes": "broad and hot-headed bare-knuckle brawler: heavy low brows, hooded eyes, bushy mustache, crimson quilted coat, leather wraps",
+  "build": {
+    "belly": 1.16,
+    "head_w": 1.08,
+    "head_h": 0.98,
+    "scale_vs_horse": 1.6,
+    "proportions": {
+      "thigh": 0.2,
+      "shin": 0.19,
+      "spine": 0.27,
+      "upper": 0.175,
+      "fore": 0.165,
+      "hip_w": 0.052,
+      "sh_w": 0.086,
+      "head_r": 0.136
+    }
+  },
+  "face": {
+    "style": "A",
+    "lid": 0.3,
+    "tweak": {
+      "rx": 0.138,
+      "ry": 0.15,
+      "pr": 0.058,
+      "lid": 0.3,
+      "brow_w": 0.135,
+      "brow_gap": 0.035,
+      "mw": 0.95
+    }
+  },
+  "colors": {
+    "shirt": "#8F2524",
+    "shirt_sh": "#5E1515",
+    "pants": "#3E3228",
+    "pants_sh": "#241C16",
+    "boots": "#2D211A",
+    "puttee": "#2D211A",
+    "leather": "#6E4A2E",
+    "leather_sh": "#3E281A",
+    "brass": "#C9A13B",
+    "hair": "#3B2417",
+    "hair_sh": "#1E120B",
+    "steel": "#8C9298",
+    "steel_sh": "#545A60",
+    "plume": "#B3322B",
+    "fur": "#4A3A2E",
+    "hat_col": "#282226",
+    "hat_sh": "#161215"
+  },
+  "parts": {
+    "facial_hair": [
+      "full_beard",
+      "bushy_mustache"
+    ],
+    "coat": "quilted",
+    "waist": "belt_buckle",
+    "collar": "fur",
+    "bracer": "leather",
+    "legwear": {
+      "kind": "riding_boots",
+      "spur": false,
+      "width": 1.42,
+      "thigh": 0.048
+    }
+  },
+  "hands": {}
+}

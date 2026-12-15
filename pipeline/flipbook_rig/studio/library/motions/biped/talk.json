@@ -1,0 +1,37 @@
+{
+ "duration": 2.4,
+ "loop": true,
+ "mask": "upper",
+ "keys": [
+  {
+   "t": 0,
+   "pose": "stand",
+   "ease": "inout"
+  },
+  {
+   "t": 0.5,
+   "pose": "talk_a",
+   "ease": "inout"
+  },
+  {
+   "t": 1.1,
+   "pose": "talk_b",
+   "ease": "inout"
+  },
+  {
+   "t": 1.7,
+   "pose": "talk_a",
+   "ease": "inout"
+  },
+  {
+   "t": 2.4,
+   "pose": "stand",
+   "ease": "inout"
+  }
+ ],
+ "tags": [
+  "gesture",
+  "cycle"
+ ],
+ "skeleton": "biped"
+}

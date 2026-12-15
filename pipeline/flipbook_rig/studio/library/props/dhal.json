@@ -1,0 +1,56 @@
+{
+ "name": "Dhal (round hide shield, Mughal)",
+ "kind": "shape",
+ "category": "armour/shield",
+ "hold": 0,
+ "over_hand": false,
+ "attach": {
+  "grip": [
+   0,
+   0
+  ],
+  "mount": "back"
+ },
+ "parts": [
+  {
+   "type": "circle",
+   "x": 0,
+   "y": 0,
+   "r": 0.12,
+   "color": "leather"
+  },
+  {
+   "type": "circle",
+   "x": 0.04,
+   "y": -0.04,
+   "r": 0.012,
+   "color": "brass"
+  },
+  {
+   "type": "circle",
+   "x": -0.04,
+   "y": -0.04,
+   "r": 0.012,
+   "color": "brass"
+  },
+  {
+   "type": "circle",
+   "x": 0.04,
+   "y": 0.04,
+   "r": 0.012,
+   "color": "brass"
+  },
+  {
+   "type": "circle",
+   "x": -0.04,
+   "y": 0.04,
+   "r": 0.012,
+   "color": "brass"
+  }
+ ],
+ "colors": {
+  "leather": "#4A3424"
+ },
+ "size": 0.25,
+ "skeleton": "item"
+}

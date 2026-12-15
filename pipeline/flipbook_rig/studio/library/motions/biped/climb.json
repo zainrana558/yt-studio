@@ -1,0 +1,44 @@
+{
+ "duration": 1.4,
+ "loop": true,
+ "keys": [
+  {
+   "t": 0,
+   "pose": "reach_up",
+   "ease": "inout"
+  },
+  {
+   "t": 0.7,
+   "pose": "climb_pull",
+   "ease": "inout"
+  },
+  {
+   "t": 1.4,
+   "pose": "reach_up",
+   "ease": "inout"
+  }
+ ],
+ "root": {
+  "y": [
+   [
+    0,
+    0
+   ],
+   [
+    0.7,
+    0.25
+   ],
+   [
+    1.4,
+    0.5
+   ]
+  ]
+ },
+ "tags": [
+  "body",
+  "cycle"
+ ],
+ "lock_feet": false,
+ "note": "root y climbs 0.5 heights per cycle; for a ladder or wall",
+ "skeleton": "biped"
+}

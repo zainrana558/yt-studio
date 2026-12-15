@@ -1,0 +1,22 @@
+{
+ "duration": 1.0,
+ "loop": true,
+ "mask": "upper",
+ "keys": [
+  {
+   "t": 0,
+   "pose": "carry",
+   "ease": "inout"
+  },
+  {
+   "t": 1.0,
+   "pose": "carry",
+   "ease": "inout"
+  }
+ ],
+ "tags": [
+  "work"
+ ],
+ "note": "layer on walk with mask upper",
+ "skeleton": "biped"
+}

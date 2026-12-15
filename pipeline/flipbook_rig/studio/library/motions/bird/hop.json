@@ -1,0 +1,17 @@
+{
+ "duration": 0.5,
+ "loop": true,
+ "proc": {
+  "action": "hop"
+ },
+ "root": {
+  "speed": 0.5
+ },
+ "events": [
+  {
+   "t": 0.0,
+   "type": "plant"
+  }
+ ],
+ "skeleton": "bird"
+}

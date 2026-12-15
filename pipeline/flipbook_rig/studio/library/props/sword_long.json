@@ -1,0 +1,101 @@
+{
+ "name": "Longsword (two hands)",
+ "kind": "shape",
+ "category": "weapon/blade",
+ "hold": 90,
+ "colors": {},
+ "attach": {
+  "grip": [
+   0,
+   0
+  ],
+  "grip2": [
+   -0.096,
+   0
+  ],
+  "tip": [
+   0.545,
+   0
+  ],
+  "mount": "back"
+ },
+ "parts": [
+  {
+   "type": "blade",
+   "x0": 0.025,
+   "x1": 0.545,
+   "w": 0.034,
+   "tip": "point",
+   "curve": 0.0,
+   "edge": "both",
+   "fuller": true,
+   "color": "steel"
+  },
+  {
+   "type": "haft",
+   "x0": -0.12,
+   "x1": 0.012,
+   "w": 0.022,
+   "color": "leather",
+   "hilt": true
+  },
+  {
+   "type": "bands",
+   "x0": -0.12,
+   "x1": 0.0,
+   "n": 4,
+   "w": 0.022,
+   "color": "leather",
+   "hilt": true
+  },
+  {
+   "type": "rect",
+   "x": 0.02,
+   "y": 0,
+   "w": 0.016,
+   "h": 0.11,
+   "r": 0.006,
+   "color": "brass",
+   "hilt": true
+  },
+  {
+   "type": "circle",
+   "x": -0.1296,
+   "y": 0,
+   "r": 0.016,
+   "color": "brass",
+   "hilt": true
+  }
+ ],
+ "sheath": [
+  {
+   "type": "blade",
+   "x0": 0.02,
+   "x1": 0.55,
+   "w": 0.0442,
+   "tip": "round",
+   "curve": 0.0,
+   "color": "leather"
+  },
+  {
+   "type": "rect",
+   "x": 0.04,
+   "y": 0,
+   "w": 0.03,
+   "h": 0.04862000000000001,
+   "r": 0.004,
+   "color": "brass"
+  },
+  {
+   "type": "rect",
+   "x": 0.53,
+   "y": 0.0,
+   "w": 0.03,
+   "h": 0.03978,
+   "r": 0.006,
+   "color": "brass"
+  }
+ ],
+ "size": 0.64,
+ "skeleton": "item"
+}

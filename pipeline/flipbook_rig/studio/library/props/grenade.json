@@ -1,0 +1,84 @@
+{
+ "name": "Hand grenade (pineapple)",
+ "kind": "shape",
+ "category": "weapon/thrown",
+ "hold": 0,
+ "attach": {
+  "grip": [
+   0,
+   0
+  ],
+  "mount": "belt"
+ },
+ "parts": [
+  {
+   "type": "ellipse",
+   "x": 0.0,
+   "y": 0.0,
+   "rx": 0.034,
+   "ry": 0.042,
+   "color": "olive"
+  },
+  {
+   "type": "line",
+   "pts": [
+    [
+     -0.03,
+     0.0
+    ],
+    [
+     0.03,
+     0.0
+    ]
+   ],
+   "w": 0.003,
+   "color": "dark",
+   "ink": 0
+  },
+  {
+   "type": "line",
+   "pts": [
+    [
+     0.0,
+     -0.04
+    ],
+    [
+     0.0,
+     0.04
+    ]
+   ],
+   "w": 0.003,
+   "color": "dark",
+   "ink": 0
+  },
+  {
+   "type": "rect",
+   "x": 0.0,
+   "y": -0.05,
+   "w": 0.02,
+   "h": 0.02,
+   "r": 0.003,
+   "color": "iron"
+  },
+  {
+   "type": "line",
+   "pts": [
+    [
+     0.01,
+     -0.05
+    ],
+    [
+     0.04,
+     -0.02
+    ]
+   ],
+   "w": 0.006,
+   "color": "iron"
+  }
+ ],
+ "colors": {
+  "olive": "#5E6448"
+ },
+ "size": 0.1,
+ "skeleton": "item"
+}

@@ -1,0 +1,40 @@
+{
+ "duration": 1.4,
+ "keys": [
+  {
+   "t": 0,
+   "pose": "stand",
+   "ease": "inout"
+  },
+  {
+   "t": 0.5,
+   "pose": "pick_reach",
+   "ease": "inout"
+  },
+  {
+   "t": 0.7,
+   "pose": "pick_reach",
+   "ease": "inout"
+  },
+  {
+   "t": 1.4,
+   "pose": {
+    "use": "stand",
+    "r_sh_sw": 34.4,
+    "r_el": 80.2
+   },
+   "ease": "inout"
+  }
+ ],
+ "events": [
+  {
+   "t": 0.6,
+   "type": "grab",
+   "part": "r_wrist"
+  }
+ ],
+ "tags": [
+  "work"
+ ],
+ "skeleton": "biped"
+}

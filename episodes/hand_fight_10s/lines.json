@@ -1,0 +1,47 @@
+[
+  {
+    "id": "l01",
+    "speaker": "narrator",
+    "beat_type": "hook",
+    "delivery": "dramatic",
+    "display_text": "Two rivals. Dark camp. Zero rules.",
+    "spoken_text": "Two rivals. Dark camp. Zero rules.",
+    "pauses": []
+  },
+  {
+    "id": "l02",
+    "speaker": "narrator",
+    "beat_type": "setup",
+    "delivery": "urgent",
+    "display_text": "First swing, telegraphed from miles away.",
+    "spoken_text": "First swing, telegraphed from miles away.",
+    "pauses": []
+  },
+  {
+    "id": "l03",
+    "speaker": "narrator",
+    "beat_type": "turn",
+    "delivery": "excited",
+    "display_text": "Slip, parry, straight to the ribs!",
+    "spoken_text": "Slip, parry, straight to the ribs!",
+    "pauses": []
+  },
+  {
+    "id": "l04",
+    "speaker": "narrator",
+    "beat_type": "climax",
+    "delivery": "dramatic",
+    "display_text": "One rising uppercut.",
+    "spoken_text": "One rising uppercut.",
+    "pauses": []
+  },
+  {
+    "id": "l05",
+    "speaker": "narrator",
+    "beat_type": "payoff",
+    "delivery": "sarcastic",
+    "display_text": "Rule one: never blink first.",
+    "spoken_text": "Rule one: never blink first.",
+    "pauses": []
+  }
+]

@@ -1,0 +1,107 @@
+{
+ "name": "Ottoman and Persian",
+ "skin": [
+  "medium",
+  "tan"
+ ],
+ "hair_tone": [
+  "dark",
+  "brown"
+ ],
+ "palette": {
+  "cloth": [
+   "#8E2B26",
+   "#3E6A42",
+   "#3E4A8E",
+   "#C99A3B"
+  ],
+  "light": [
+   "#E6DCC6"
+  ],
+  "dark": [
+   "#3A2A20",
+   "#2A2424"
+  ],
+  "metal": [
+   "#B5BBC0"
+  ],
+  "trim": [
+   "#C9A54E"
+  ]
+ },
+ "roles": {
+  "janissary": {
+   "bodies": [
+    "average",
+    "slim",
+    "heavy",
+    "stocky",
+    "tall",
+    "muscular"
+   ],
+   "parts": {
+    "helmet": {
+     "pick": [
+      "fez",
+      "turban",
+      "spiked_wrap"
+     ]
+    },
+    "hair": "crop",
+    "facial_hair": {
+     "pick": [
+      "bushy_mustache",
+      "curled_mustache",
+      "full_beard"
+     ]
+    },
+    "coat": {
+     "pick": [
+      {
+       "kind": "buttons",
+       "n": 6
+      },
+      "split_hem"
+     ]
+    },
+    "waist": "sash_knot",
+    "legwear": {
+     "pick": [
+      {
+       "kind": "trousers",
+       "wide": true
+      },
+      {
+       "kind": "riding_boots",
+       "upturned_toe": true
+      }
+     ]
+    }
+   },
+   "colors": {
+    "shirt": "cloth",
+    "trim": "trim",
+    "sash": "trim",
+    "pants": "cloth",
+    "hat_col": "cloth",
+    "wrap": "light"
+   },
+   "hands": {
+    "r": {
+     "pick": [
+      "scimitar",
+      "musket",
+      "axe_battle"
+     ]
+    },
+    "l": {
+     "pick": [
+      "dhal"
+     ],
+     "chance": 0.4
+    }
+   },
+   "skirt_len": 0.3
+  }
+ }
+}
